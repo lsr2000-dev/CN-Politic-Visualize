@@ -27,6 +27,7 @@ class OfficerBrief(BaseModel):
 
 class Member(BaseModel):
     tenure_id: int
+    position_uid: str
     officer: OfficerBrief
     title: str
     category: Category
@@ -140,6 +141,9 @@ class OfficerEventOut(BaseModel):
     source_url: str | None = None
     source_title: str | None = None
     verified: bool = False
+    source_id: int | None = None
+    source_locator: str | None = None
+    investigation: dict[str, Any] | None = None
 
 
 class CareerContext(BaseModel):
@@ -218,6 +222,10 @@ class OfficerOut(BaseModel):
     degree: str | None = None
     school: str | None = None
     bio: str | None = None
+    birth_month: int | None = None
+    party_join_date_precision: str | None = None
+    work_start_date_precision: str | None = None
+    profile_evidence: list[dict[str, Any]] = Field(default_factory=list)
     portrait_url: str | None = None
     is_deceased: bool = False
 
@@ -235,7 +243,21 @@ class OfficerProfileResponse(BaseModel):
     coverage: Coverage
 
 
+class TenureSource(BaseModel):
+    event_date: date | None = None
+    published_at: date | None = None
+    id: int
+    title: str
+    publisher: str | None = None
+    url: str | None = None
+    confidence: str | None = None
+    locator: str | None = None
+
+
 class CareerSpan(Member):
+    end_source: TenureSource | None = None
+    source: TenureSource | None = None
+    end_precision: str | None = None
     lane_key: str
     officer_name: str
     officer_id: int

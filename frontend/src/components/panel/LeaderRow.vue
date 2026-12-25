@@ -4,7 +4,7 @@ import AppIcon from "../ui/AppIcon.vue";
 import { categoryColor, formatDuration, formatMonth, initials } from "@/utils/format";
 import type { Member } from "@/types";
 
-const props = defineProps<{ member: Member; lead?: boolean }>();
+const props = defineProps<{ member: Member; lead?: boolean; exactDates?: boolean }>();
 defineEmits<{ (event: "select", member: Member): void; (event: "history", member: Member): void }>();
 
 const color = computed(() => categoryColor(props.member.category));
@@ -12,6 +12,7 @@ const progress = computed(() => Math.min(100, (props.member.duration_days / 3650
 const snapshotDuration = computed(() => props.member.start_precision === "snapshot" && props.member.duration_days > 0);
 const durationText = computed(() => {
   if (props.member.is_future) return "—";
+  if (props.exactDates) return props.member.duration_days + " 天";
   if (props.member.start_precision === "snapshot" && props.member.duration_days <= 0) return "—";
   if (snapshotDuration.value) return `约 ${formatDuration(props.member.duration_days)}`;
   return formatDuration(props.member.duration_days);
@@ -83,7 +84,8 @@ const durationText = computed(() => {
             {{ member.rank_label }}
           </span>
           <span class="h-2.5 w-px shrink-0 bg-white/10" />
-          <span v-if="member.start_precision === 'snapshot' && member.duration_days > 0" class="shrink-0 text-gold">约 {{ formatMonth(member.start_date) }} 起</span>
+          <span v-if="exactDates" class="tabular-nums">任职 {{ member.start_date }} — {{ member.end_date ?? "至今" }}</span>
+          <span v-else-if="member.start_precision === 'snapshot' && member.duration_days > 0" class="shrink-0 text-gold">约 {{ formatMonth(member.start_date) }} 起</span>
           <span v-else-if="member.start_precision === 'snapshot'" class="shrink-0 text-gold">现任 · 起始待考</span>
           <span v-else class="shrink-0 tabular-nums">
             任职 {{ formatMonth(member.start_date) }} — {{ member.end_date ? formatMonth(member.end_date) : "至今" }}
@@ -92,7 +94,7 @@ const durationText = computed(() => {
             v-if="member.is_future"
             class="shrink-0 whitespace-nowrap rounded border border-dashed border-gold/35 px-1 py-px text-[8px] text-gold/80"
           >
-            尚未到任
+            {{ member.status_label }}
           </span>
         </div>
       </div>

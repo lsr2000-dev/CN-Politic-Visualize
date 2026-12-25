@@ -18,7 +18,7 @@ export const useMapStore = defineStore("map", () => {
   const selectedRegionCode = ref<string | null>(null);
   const hoveredRegionCode = ref<string | null>(null);
   const viewMode = useStorage<ViewMode>("polvis:view-mode", "sidebar");
-  const metric = useStorage<MetricKey>("polvis:metric", "party_days");
+  const metric = useStorage<MetricKey>("polvis:metric", "party_count");
   const pinnedRegions = useStorage<string[]>("polvis:pins", ["110000", "310000", "440000"]);
   const compareOpen = ref(false);
   const loadedDate = ref<string | null>(null);
@@ -56,10 +56,6 @@ export const useMapStore = defineStore("map", () => {
       snapshot.value = data;
       loadedDate.value = data.as_of;
       lastLoadedAt.value = Date.now();
-      if (!selectedRegionCode.value && data.regions.length > 0) {
-        // Keep an empty map first; user selects explicitly. This preserves the
-        // "点击省份下探" interaction instead of auto-opening a panel.
-      }
     } catch (caught) {
       if (axios.isCancel(caught)) return;
       if (seq !== requestSeq) return;
@@ -75,9 +71,6 @@ export const useMapStore = defineStore("map", () => {
 
   function setViewMode(mode: ViewMode): void {
     viewMode.value = mode;
-    if (mode === "fullscreen" && !selectedRegionCode.value) {
-      selectedRegionCode.value = "110000";
-    }
   }
 
   function togglePin(code: string): boolean {

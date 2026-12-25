@@ -1,19 +1,138 @@
 {
  "terms": [
-  {"ordinal": 17, "label": "十七届", "start": "2007-10-22", "end": "2012-11-14"},
-  {"ordinal": 18, "label": "十八届", "start": "2012-11-15", "end": "2017-10-24"},
-  {"ordinal": 19, "label": "十九届", "start": "2017-10-25", "end": "2022-10-15"},
-  {"ordinal": 20, "label": "二十届", "start": "2022-10-16", "end": "2026-10-29"}
+  {
+   "ordinal": 17,
+   "label": "十七届",
+   "start": "2007-10-22",
+   "end": "2012-11-14"
+  },
+  {
+   "ordinal": 18,
+   "label": "十八届",
+   "start": "2012-11-15",
+   "end": "2017-10-24"
+  },
+  {
+   "ordinal": 19,
+   "label": "十九届",
+   "start": "2017-10-25",
+   "end": "2022-10-22"
+  },
+  {
+   "ordinal": 20,
+   "label": "二十届",
+   "start": "2022-10-23",
+   "end": "2026-10-29"
+  }
  ],
+ "central_term_series": {
+  "party": [
+   {
+    "ordinal": 18,
+    "label": "十八届",
+    "start": "2012-11-15",
+    "end": "2017-10-24",
+    "anchor": "2012-11-15"
+   },
+   {
+    "ordinal": 19,
+    "label": "十九届",
+    "start": "2017-10-25",
+    "end": "2022-10-22",
+    "anchor": "2017-10-25"
+   },
+   {
+    "ordinal": 20,
+    "label": "二十届",
+    "start": "2022-10-23",
+    "end": null,
+    "anchor": "2022-10-23"
+   }
+  ],
+  "congress": [
+   {
+    "ordinal": 12,
+    "label": "十二届",
+    "start": "2013-03-05",
+    "end": "2018-03-04",
+    "anchor": "2013-03-17"
+   },
+   {
+    "ordinal": 13,
+    "label": "十三届",
+    "start": "2018-03-05",
+    "end": "2023-03-04",
+    "anchor": "2018-03-20"
+   },
+   {
+    "ordinal": 14,
+    "label": "十四届",
+    "start": "2023-03-05",
+    "end": null,
+    "anchor": "2023-03-13"
+   }
+  ],
+  "cppcc": [
+   {
+    "ordinal": 12,
+    "label": "十二届",
+    "start": "2013-03-03",
+    "end": "2018-03-02",
+    "anchor": "2013-03-11"
+   },
+   {
+    "ordinal": 13,
+    "label": "十三届",
+    "start": "2018-03-03",
+    "end": "2023-03-03",
+    "anchor": "2018-03-16"
+   },
+   {
+    "ordinal": 14,
+    "label": "十四届",
+    "start": "2023-03-04",
+    "end": null,
+    "anchor": "2023-03-12"
+   }
+  ]
+ },
+ "central_team_terms": {
+  "party": "party",
+  "congress": "congress",
+  "president": "congress",
+  "government": "congress",
+  "military": "party",
+  "cppcc": "cppcc"
+ },
  "identity_types": {
-  "politburo_standing": {"label": "中央政治局常委", "rank": "national_leader"},
-  "politburo_member": {"label": "中央政治局委员", "rank": "vice_national_leader"},
-  "secretariat_member": {"label": "中央书记处书记", "rank": "vice_national_leader"},
-  "discipline_secretary": {"label": "中央纪委书记", "rank": "vice_national_leader"}
+  "politburo_standing": {
+   "label": "中央政治局常委",
+   "rank": "national_leader"
+  },
+  "politburo_member": {
+   "label": "中央政治局委员",
+   "rank": "vice_national_leader"
+  },
+  "secretariat_member": {
+   "label": "中央书记处书记",
+   "rank": "vice_national_leader"
+  },
+  "discipline_secretary": {
+   "label": "中央纪委书记",
+   "rank": "vice_national_leader"
+  },
+  "discipline_member": {
+   "label": "纪委委员",
+   "rank": "unknown"
+  }
  },
  "committee_types": {
-  "member": {"label": "中央委员"},
-  "alternate": {"label": "中央候补委员"}
+  "member": {
+   "label": "中央委员"
+  },
+  "alternate": {
+   "label": "中央候补委员"
+  }
  },
  "party_categories": {
   "leadership": "中央领导机构",
@@ -25,40 +144,302 @@
   "subordinate": "中央直属机关下属机构"
  },
  "institution_types": {
-  "state_council_leadership": {"label": "国务院领导", "short": "国务院领导"},
-  "ministry": {"label": "国务院组成部门", "short": "组成部门"},
-  "ministry_group": {"label": "国务院组成部门", "short": "组成部门"},
-  "agency": {"label": "国务院直属机构", "short": "直属机构"},
-  "agency_group": {"label": "国务院直属机构", "short": "直属机构"},
-  "service": {"label": "国务院办事机构", "short": "办事机构"},
-  "institution": {"label": "国务院直属事业单位", "short": "直属事业单位"},
-  "special": {"label": "国务院特设机构", "short": "特设机构"},
-  "commission": {"label": "专门委员会", "short": "专门委员会"},
-  "group": {"label": "机构分组", "short": "机构分组"},
-  "admin_bureau": {"label": "部委管理的国家局", "short": "部委管理的国家局"},
-  "admin_bureau_group": {"label": "部委管理的国家局", "short": "部委管理的国家局"},
-  "outpost": {"label": "国务院派出机构", "short": "国务院派出机构"},
-  "outpost_group": {"label": "国务院派出机构", "short": "国务院派出机构"},
-  "administration": {"label": "国务院直属机构", "short": "直属机构"},
-  "office": {"label": "国务院办事机构", "short": "办事机构"},
-  "public_institution": {"label": "国务院直属事业单位", "short": "直属事业单位"},
-  "academy": {"label": "军事院校", "short": "军事院校"},
-  "armed_police": {"label": "武警部队", "short": "武警部队"},
-  "court": {"label": "人民法院", "short": "人民法院"},
-  "procuratorate": {"label": "人民检察院", "short": "人民检察院"},
-  "cppcc_committee": {"label": "政协专门委员会", "short": "政协专门委员会"},
-  "cppcc_leadership": {"label": "政协领导", "short": "政协领导"},
-  "deliberative_committee": {"label": "议事协调机构", "short": "议事协调机构"},
-  "deliberative_office": {"label": "议事协调办公室", "short": "议事协调办公室"},
-  "mass_organization": {"label": "群团组织", "short": "群团组织"},
-  "military_agency": {"label": "军委机关", "short": "军委机关"},
-  "military_leadership": {"label": "军委领导", "short": "军委领导"},
-  "npc_committee": {"label": "人大专门委员会", "short": "人大专门委员会"},
-  "npc_leadership": {"label": "全国人大领导", "short": "全国人大领导"},
-  "party_affiliate": {"label": "中央直属事业单位", "short": "中央直属事业单位"},
-  "party_outpost": {"label": "中央派出机关", "short": "中央派出机关"},
-  "party_affairs": {"label": "中央办事机构", "short": "中央办事机构"},
-  "party_subordinate": {"label": "中央直属机关下属机构", "short": "中央直属机关下属机构"}
+  "state_leadership": {
+   "label": "国家主席机构",
+   "short": "国家主席"
+  },
+  "state_council_leadership": {
+   "label": "国务院领导",
+   "short": "国务院领导"
+  },
+  "ministry": {
+   "label": "国务院组成部门",
+   "short": "组成部门"
+  },
+  "ministry_group": {
+   "label": "国务院组成部门",
+   "short": "组成部门"
+  },
+  "agency": {
+   "label": "国务院直属机构",
+   "short": "直属机构"
+  },
+  "agency_group": {
+   "label": "国务院直属机构",
+   "short": "直属机构"
+  },
+  "service": {
+   "label": "国务院办事机构",
+   "short": "办事机构"
+  },
+  "institution": {
+   "label": "国务院直属事业单位",
+   "short": "直属事业单位"
+  },
+  "special": {
+   "label": "国务院特设机构",
+   "short": "特设机构"
+  },
+  "commission": {
+   "label": "专门委员会",
+   "short": "专门委员会"
+  },
+  "group": {
+   "label": "机构分组",
+   "short": "机构分组"
+  },
+  "admin_bureau": {
+   "label": "部委管理的国家局",
+   "short": "部委管理的国家局"
+  },
+  "admin_bureau_group": {
+   "label": "部委管理的国家局",
+   "short": "部委管理的国家局"
+  },
+  "outpost": {
+   "label": "国务院派出机构",
+   "short": "国务院派出机构"
+  },
+  "outpost_group": {
+   "label": "国务院派出机构",
+   "short": "国务院派出机构"
+  },
+  "administration": {
+   "label": "国务院直属机构",
+   "short": "直属机构"
+  },
+  "office": {
+   "label": "国务院办事机构",
+   "short": "办事机构"
+  },
+  "public_institution": {
+   "label": "国务院直属事业单位",
+   "short": "直属事业单位"
+  },
+  "academy": {
+   "label": "军事院校",
+   "short": "军事院校"
+  },
+  "armed_police": {
+   "label": "武警部队",
+   "short": "武警部队"
+  },
+  "court": {
+   "label": "人民法院",
+   "short": "人民法院"
+  },
+  "procuratorate": {
+   "label": "人民检察院",
+   "short": "人民检察院"
+  },
+  "cppcc_organization": {
+   "label": "全国政协组织",
+   "short": "全国政协"
+  },
+  "cppcc_leadership_body": {
+   "label": "全国政协常务委员会",
+   "short": "常务委员会"
+  },
+  "cppcc_leader_position": {
+   "label": "全国政协领导职务",
+   "short": "领导职务"
+  },
+  "cppcc_members": {
+   "label": "全国政协常委会组成人员",
+   "short": "常委会组成人员"
+  },
+  "cppcc_session": {
+   "label": "全体会议（会议形式）",
+   "short": "全体会议"
+  },
+  "cppcc_deliberative": {
+   "label": "议事及工作协调机制",
+   "short": "议事协调"
+  },
+  "cppcc_general_office": {
+   "label": "全国政协办公厅",
+   "short": "办公厅"
+  },
+  "cppcc_office_general": {
+   "label": "办公厅综合业务机构",
+   "short": "综合业务机构"
+  },
+  "cppcc_office_committee_service": {
+   "label": "专门委员会办事机构",
+   "short": "专门委员会办公室"
+  },
+  "cppcc_office_party_service": {
+   "label": "机关党务及干部服务机构",
+   "short": "机关党务及干部服务"
+  },
+  "cppcc_public_institution": {
+   "label": "所属事业单位（事业类预算单位）",
+   "short": "所属事业单位"
+  },
+  "cppcc_enterprise": {
+   "label": "所属文化企业（中央文化企业）",
+   "short": "所属文化企业"
+  },
+  "cppcc_budget_other": {
+   "label": "纳入部门预算的其他团体（非内部机关）",
+   "short": "预算关联团体"
+  },
+  "cppcc_party_organization": {
+   "label": "中共党组织（单列）",
+   "short": "中共党组织"
+  },
+  "cppcc_temporary": {
+   "label": "临时性会议机构（非常设）",
+   "short": "临时会议机构"
+  },
+  "cppcc_committee": {
+   "label": "政协专门委员会",
+   "short": "政协专门委员会"
+  },
+  "cppcc_leadership": {
+   "label": "政协领导",
+   "short": "政协领导"
+  },
+  "deliberative_committee": {
+   "label": "议事协调机构",
+   "short": "议事协调机构"
+  },
+  "deliberative_office": {
+   "label": "议事协调办公室",
+   "short": "议事协调办公室"
+  },
+  "mass_organization": {
+   "label": "群团组织",
+   "short": "群团组织"
+  },
+  "military_agency": {
+   "label": "军委机关",
+   "short": "军委机关"
+  },
+  "military_leadership": {
+   "label": "军委领导",
+   "short": "军委领导"
+  },
+  "military_agency_group": {
+   "label": "军委职能部门",
+   "short": "军委职能部门"
+  },
+  "military_command_center": {
+   "label": "军委联指中心",
+   "short": "军委联指中心"
+  },
+  "theater_group": {
+   "label": "五大战区",
+   "short": "五大战区"
+  },
+  "service_group": {
+   "label": "军兵种",
+   "short": "军兵种"
+  },
+  "academy_group": {
+   "label": "军委直属单位",
+   "short": "军委直属单位"
+  },
+  "npc_authority": {
+   "label": "最高国家权力机关",
+   "short": "最高国家权力机关"
+  },
+  "npc_standing_committee": {
+   "label": "全国人大常委会（常设机关）",
+   "short": "常设机关"
+  },
+  "npc_committee": {
+   "label": "全国人大专门委员会",
+   "short": "专门委员会"
+  },
+  "npc_leadership": {
+   "label": "全国人大常委会领导职务",
+   "short": "常委会领导"
+  },
+  "npc_chairpersons_meeting": {
+   "label": "全国人大常委会委员长会议（议事机构）",
+   "short": "议事机构"
+  },
+  "npc_credentials_committee": {
+   "label": "全国人大常委会代表资格审查委员会（专门机构）",
+   "short": "专门机构"
+  },
+  "npc_general_office": {
+   "label": "全国人大常委会办公厅（办事机构）",
+   "short": "办事机构"
+  },
+  "npc_working_body": {
+   "label": "全国人大常委会工作机构",
+   "short": "工作机构"
+  },
+  "npc_temporary_body": {
+   "label": "会议期间临时机构（非常设）",
+   "short": "临时机构（非常设）"
+  },
+  "party_affiliate": {
+   "label": "中央直属事业单位",
+   "short": "中央直属事业单位"
+  },
+  "party_outpost": {
+   "label": "中央派出机关",
+   "short": "中央派出机关"
+  },
+  "party_affairs": {
+   "label": "中央办事机构",
+   "short": "中央办事机构"
+  },
+  "party_subordinate": {
+   "label": "中央直属机关下属机构",
+   "short": "中央直属机关下属机构"
+  },
+  "party_agency": {
+   "label": "党中央机构",
+   "short": "党中央机构"
+  },
+  "party_leadership": {
+   "label": "中央领导机构",
+   "short": "中央领导机构"
+  },
+  "supervision": {
+   "label": "纪检监察领导机构",
+   "short": "纪检监察领导机构"
+  },
+  "supervision_agency": {
+   "label": "纪检监察内设机构",
+   "short": "纪检监察内设机构"
+  },
+  "theater": {
+   "label": "战区",
+   "short": "战区"
+  },
+  "military_headquarters": {
+   "label": "军委总部",
+   "short": "军委总部"
+  },
+  "military_region": {
+   "label": "军区",
+   "short": "军区"
+  },
+  "military_arm": {
+   "label": "兵种",
+   "short": "兵种"
+  },
+  "provincial_party": {
+   "label": "省级党委",
+   "short": "省级党委"
+  },
+  "provincial_congress": {
+   "label": "省级人大常委会",
+   "short": "省级人大常委会"
+  },
+  "provincial_government": {
+   "label": "省级人民政府",
+   "short": "省级人民政府"
+  },
+  "provincial_cppcc": {
+   "label": "省级政协",
+   "short": "省级政协"
+  }
  },
  "group_labels": {
   "party": "党中央",
@@ -86,7 +467,43 @@
   "admin_bureau_group": "国务院部委管理的国家局",
   "admin_bureau": "国务院部委管理的国家局",
   "outpost_group": "国务院派出机构",
-  "outpost": "国务院派出机构"
+  "outpost": "国务院派出机构",
+  "military_leadership": "军委领导",
+  "military_agencies": "军委机关部门",
+  "military_ministries": "军委机关部委",
+  "military_direct_agencies": "军委直属机构",
+  "military_joint_command": "军委联指中心",
+  "military_theaters": "五大战区",
+  "military_services": "军兵种",
+  "military_armed_police": "武警部队",
+  "military_academies": "军委直属单位",
+  "military_headquarters": "军委总部",
+  "military_regions": "大军区",
+  "military_arms": "兵种",
+  "military_abolished": "已撤销机构",
+  "military_other": "其他军委机构",
+  "cppcc_leadership": "领导机构",
+  "cppcc_session": "全体会议（会议形式）",
+  "cppcc_deliberative": "议事及工作协调机制",
+  "cppcc_committee": "专门委员会",
+  "cppcc_general_office": "综合办事机构",
+  "cppcc_office_general": "综合业务机构（7个，按业务性质整理）",
+  "cppcc_office_committee_service": "专门委员会办事机构（10个办公室）",
+  "cppcc_office_party_service": "机关党务及干部服务机构（2个）",
+  "cppcc_public_institution": "所属事业单位（9个，事业类预算单位）",
+  "cppcc_enterprise": "所属文化企业（1个）",
+  "cppcc_budget_other": "纳入部门预算的其他团体（3个，非内部机关）",
+  "cppcc_party_organization": "中共党组织（单列，不计入常设机构数）",
+  "cppcc_temporary": "临时性会议机构（非常设，不计入常设机构数）",
+  "npc_authority": "最高国家权力机关",
+  "npc_standing": "常设机关",
+  "npc_leadership": "常委会领导职务",
+  "npc_meeting": "议事机构",
+  "npc_committee": "专门委员会",
+  "npc_special": "专门机构",
+  "npc_office": "办事机构",
+  "npc_working": "工作机构",
+  "npc_temporary": "会议期间临时机构（非常设，不计入常设机构数）"
  },
  "ranks": {
   "national_leader": "正国级",
@@ -96,6 +513,8 @@
   "provincial_principal": "正省部级",
   "provincial_deputy": "副省部级",
   "theater_principal": "正战区级",
+  "theater_deputy": "副战区级",
+  "corps_principal": "正军级",
   "departmental": "正厅级",
   "deputy_departmental": "副厅级",
   "bureau": "正厅级",
@@ -108,7 +527,8 @@
   "expelled": "已被开除",
   "deceased": "病逝",
   "left": "已离任",
-  "unknown": "待补充"
+  "unknown": "待补充",
+  "review_pending": "状态待核"
  },
  "tenure_status": {
   "active": "在任",
@@ -117,13 +537,120 @@
   "retired": "已退休",
   "deceased": "已故",
   "resigned": "已辞职",
-  "left": "已离任"
+  "left": "已离任",
+  "future": "尚未到任",
+  "uncertain": "边界待核"
  },
  "identity_status": {
   "active": "在任",
   "term_ended": "任期结束",
   "expelled": "已开除",
   "retired": "已退休",
-  "deceased": "已故"
+  "deceased": "已故",
+  "resigned": "已辞职",
+  "removed": "已撤职",
+  "promoted": "已递补",
+  "under_investigation": "审查中",
+  "review_pending": "待核验",
+  "suspension": "停职检查",
+  "probation": "留党察看",
+  "pending_confirmation": "处分待全会确认",
+  "dismissed": "已免职",
+  "recalled": "已罢免",
+  "terminated": "资格终止",
+  "role_changed": "身份变更"
+ },
+ "committee_roles": {
+  "member": "委员",
+  "alternate": "候补委员"
+ },
+ "committee_actions": {
+  "elect": "选举",
+  "reelect": "连任",
+  "appoint": "任命",
+  "co_opt": "增选",
+  "by_elect": "补选",
+  "promote": "递补",
+  "change_role": "身份变更",
+  "suspend": "暂停履职",
+  "resume": "恢复履职",
+  "leave": "离任"
+ },
+ "resume_kinds": {
+  "education": "教育",
+  "training": "培训",
+  "work": "工作",
+  "secondment": "借调",
+  "temporary_assignment": "挂职",
+  "personal_rank": "个人职级",
+  "other": "其他经历"
+ },
+ "experience_status": {
+  "active": "进行中",
+  "ended": "已结束",
+  "future": "尚未开始",
+  "uncertain": "边界待核"
+ },
+ "evidence_status": {
+  "verified": "已核验",
+  "provisional": "待核验",
+  "disputed": "有争议",
+  "withdrawn": "已撤回",
+  "unknown": "待补证"
+ },
+ "evidence_stance": {
+  "support": "支持",
+  "refute": "反证",
+  "withdraw": "撤回"
+ },
+ "organization_status": {
+  "active": "在设",
+  "future": "尚未设立",
+  "ended": "已撤销",
+  "uncertain": "存续待核"
+ },
+ "position_status": {
+  "active": "在本机构",
+  "future": "尚未归属",
+  "ended": "已不在本机构",
+  "uncertain": "归属待核"
+ },
+ "organization_events": {
+  "created_at": "组建日期",
+  "inaugurated_at": "挂牌日期",
+  "valid_to": "存续末日",
+  "approval": "批准",
+  "establish": "设立",
+  "revision": "信息变更",
+  "abolish": "撤销",
+  "restore": "恢复",
+  "inauguration": "挂牌",
+  "begin_operations": "开始履职",
+  "reform_plan": "改革方案",
+  "appointment_notice": "任命公告",
+  "in_office": "履职记录",
+  "merge": "合并",
+  "split": "分立",
+  "absorb": "并入",
+  "transfer": "职能划转"
+ },
+ "verification_status": {
+  "verified": "已核验",
+  "provisional": "待核验",
+  "unverified": "未核验"
+ },
+ "relation_types": {
+  "administrative_parent": "行政隶属",
+  "leadership": "领导",
+  "guidance": "业务指导",
+  "supervision": "监督",
+  "hosted_by": "代管",
+  "navigation": "目录归类"
+ },
+ "relation_start_basis": {
+  "coverage_start": "收录窗口起点",
+  "document_date": "文件日期",
+  "revision_date": "修订日期",
+  "organization_window": "机构观察窗口起点"
  }
 }

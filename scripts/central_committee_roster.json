@@ -5,21 +5,24 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 156
   },
   {
    "term": 19,
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 156
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "expelled"
+   "status": "expelled",
+   "officer_id": 156
   }
  ],
  "阮成发": [
@@ -28,14 +31,16 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 184
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 184
   }
  ],
  "张轩": [
@@ -44,7 +49,8 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 167
   }
  ],
  "杜家毫": [
@@ -53,14 +59,16 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 133
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 133
   }
  ],
  "欧阳坚": [
@@ -69,7 +77,8 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 318
   }
  ],
  "柯尊平": [
@@ -78,7 +87,8 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 312
   }
  ],
  "陈润儿": [
@@ -87,14 +97,16 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 124
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 124
   }
  ],
  "倪岳峰": [
@@ -103,21 +115,24 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 19
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 19
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 19
   }
  ],
  "洛桑江村": [
@@ -126,14 +141,16 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 191
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 191
   }
  ],
  "石泰峰": [
@@ -142,21 +159,24 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 37
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 37
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 37
   }
  ],
  "黄坤明": [
@@ -165,21 +185,24 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 140
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 140
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 140
   }
  ],
  "吉林": [
@@ -188,14 +211,16 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 219
   },
   {
    "term": 20,
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 219
   }
  ],
  "谌贻琴": [
@@ -204,21 +229,24 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 178
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 178
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 178
   }
  ],
  "朱明国": [
@@ -227,7 +255,8 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 148
   }
  ],
  "毛万春": [
@@ -236,14 +265,16 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 270
   },
   {
    "term": 19,
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 270
   }
  ],
  "公保扎西": [
@@ -252,7 +283,8 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 288
   }
  ],
  "王文涛": [
@@ -261,21 +293,24 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 62
   },
   {
    "term": 19,
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 62
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 62
   }
  ],
  "刘晓凯": [
@@ -284,14 +319,16 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 281
   },
   {
    "term": 19,
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 281
   }
  ],
  "蒋超良": [
@@ -300,14 +337,16 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 55
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 55
   }
  ],
  "夏德仁": [
@@ -316,7 +355,8 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 225
   }
  ],
  "韩勇": [
@@ -325,7 +365,8 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 317
   }
  ],
  "段春华": [
@@ -334,14 +375,16 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 295
   },
   {
    "term": 19,
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 295
   }
  ],
  "咸辉": [
@@ -350,14 +393,16 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 212
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 212
   }
  ],
  "于伟国": [
@@ -366,14 +411,16 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 103
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 103
   }
  ],
  "何立峰": [
@@ -382,21 +429,24 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 221
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 221
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 221
   }
  ],
  "刘慧": [
@@ -405,7 +455,8 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 211
   }
  ],
  "葛慧君": [
@@ -414,14 +465,16 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 93
   },
   {
    "term": 19,
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 93
   }
  ],
  "胡和平": [
@@ -430,21 +483,24 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 196
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 196
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 196
   }
  ],
  "吴政隆": [
@@ -453,21 +509,24 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 81
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 81
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 81
   }
  ],
  "娄勤俭": [
@@ -476,14 +535,16 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 80
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 80
   }
  ],
  "黄莉新": [
@@ -492,14 +553,16 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 74
   },
   {
    "term": 19,
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 74
   }
  ],
  "李玉妹": [
@@ -508,7 +571,8 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 146
   }
  ],
  "李希": [
@@ -517,21 +581,24 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 43
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 43
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 43
   }
  ],
  "刘奇": [
@@ -540,7 +607,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 111
   }
  ],
  "龚正": [
@@ -549,14 +617,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 70
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 70
   }
  ],
  "赵乐际": [
@@ -565,21 +635,24 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 194
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 194
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 194
   }
  ],
  "陈敏尔": [
@@ -588,21 +661,24 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 11
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 11
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 11
   }
  ],
  "鹿心社": [
@@ -611,14 +687,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 110
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 110
   }
  ],
  "周强": [
@@ -627,21 +705,24 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 131
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 131
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 131
   }
  ],
  "马飚": [
@@ -650,14 +731,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 154
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 154
   }
  ],
  "张国清": [
@@ -666,21 +749,24 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 13
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 13
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 13
   }
  ],
  "张裔炯": [
@@ -689,14 +775,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 327
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 327
   }
  ],
  "王东峰": [
@@ -705,7 +793,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 12
   }
  ],
  "楼阳生": [
@@ -714,14 +803,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 28
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 28
   }
  ],
  "尤权": [
@@ -730,14 +821,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 102
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 102
   }
  ],
  "王正伟": [
@@ -746,14 +839,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 210
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 210
   }
  ],
  "郭声琨": [
@@ -762,14 +857,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 151
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 151
   }
  ],
  "陈求发": [
@@ -778,14 +875,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 44
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 44
   }
  ],
  "张庆黎": [
@@ -794,14 +893,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 16
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 16
   }
  ],
  "孙春兰": [
@@ -810,14 +911,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 8
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 8
   }
  ],
  "李鸿忠": [
@@ -826,21 +929,24 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 10
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 10
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 10
   }
  ],
  "张庆伟": [
@@ -849,21 +955,24 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 21
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 21
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 21
   }
  ],
  "李干杰": [
@@ -872,14 +981,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 116
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 116
   }
  ],
  "李纪恒": [
@@ -888,14 +999,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 36
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 36
   }
  ],
  "李锦斌": [
@@ -904,7 +1017,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 96
   }
  ],
  "车俊": [
@@ -913,14 +1027,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 86
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 86
   }
  ],
  "陆昊": [
@@ -929,21 +1045,24 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 61
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 61
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 61
   }
  ],
  "刘赐贵": [
@@ -952,7 +1071,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 158
   }
  ],
  "齐扎拉": [
@@ -961,7 +1081,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 192
   }
  ],
  "刘奇葆": [
@@ -970,14 +1091,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 172
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 172
   }
  ],
  "刘国中": [
@@ -986,14 +1109,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 56
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 56
   }
  ],
  "陈吉宁": [
@@ -1002,14 +1127,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 5
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 5
   }
  ],
  "马兴瑞": [
@@ -1018,28 +1145,32 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 142
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "expelled"
+   "status": "expelled",
+   "officer_id": 142
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 142
   },
   {
    "term": 18,
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 142
   }
  ],
  "陈全国": [
@@ -1048,14 +1179,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 187
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 187
   }
  ],
  "巴音朝鲁": [
@@ -1064,14 +1197,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 52
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 52
   }
  ],
  "吉炳轩": [
@@ -1080,14 +1215,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 59
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 59
   }
  ],
  "郭树清": [
@@ -1096,14 +1233,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 118
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 118
   }
  ],
  "谢伏瞻": [
@@ -1112,14 +1251,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 122
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 122
   }
  ],
  "袁家军": [
@@ -1128,21 +1269,24 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 87
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 87
   },
   {
    "term": 18,
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 87
   }
  ],
  "栗战书": [
@@ -1151,14 +1295,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 313
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 313
   }
  ],
  "王伟中": [
@@ -1167,14 +1313,16 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 143
   },
   {
    "term": 19,
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 143
   }
  ],
  "韩正": [
@@ -1183,14 +1331,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 66
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 66
   }
  ],
  "赵克志": [
@@ -1199,14 +1349,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 18
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 18
   }
  ],
  "胡春华": [
@@ -1215,21 +1367,24 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 35
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 35
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 35
   }
  ],
  "王蒙徽": [
@@ -1238,14 +1393,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 126
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 126
   }
  ],
  "应勇": [
@@ -1254,14 +1411,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 69
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 69
   }
  ],
  "唐仁健": [
@@ -1270,21 +1429,24 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 202
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 202
   },
   {
    "term": 18,
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 202
   }
  ],
  "蔡奇": [
@@ -1293,14 +1455,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 2
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 2
   }
  ],
  "卢展工": [
@@ -1309,14 +1473,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 120
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 120
   }
  ],
  "孙绍骋": [
@@ -1325,14 +1491,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 38
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "expelled"
+   "status": "expelled",
+   "officer_id": 38
   }
  ],
  "吴英杰": [
@@ -1341,7 +1509,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 188
   }
  ],
  "彭清华": [
@@ -1350,14 +1519,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 152
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 152
   }
  ],
  "许达哲": [
@@ -1366,21 +1537,24 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 134
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 134
   },
   {
    "term": 18,
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 134
   }
  ],
  "马国强": [
@@ -1389,7 +1563,8 @@
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 308
   }
  ],
  "骆惠宁": [
@@ -1398,14 +1573,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 27
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 27
   }
  ],
  "刘家义": [
@@ -1414,14 +1591,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 115
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 115
   }
  ],
  "张春贤": [
@@ -1430,14 +1609,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 214
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 214
   }
  ],
  "布小林": [
@@ -1446,7 +1627,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 40
   }
  ],
  "王晓晖": [
@@ -1455,14 +1637,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 174
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 174
   }
  ],
  "黄晓薇": [
@@ -1471,14 +1655,16 @@
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 323
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 323
   }
  ],
  "唐登杰": [
@@ -1487,14 +1673,16 @@
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 30
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 30
   }
  ],
  "赵一德": [
@@ -1503,14 +1691,16 @@
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 197
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 197
   }
  ],
  "尹弘": [
@@ -1519,14 +1709,16 @@
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 112
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 112
   }
  ],
  "严金海": [
@@ -1535,14 +1727,16 @@
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 193
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 193
   }
  ],
  "施小琳": [
@@ -1551,14 +1745,16 @@
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 277
   },
   {
    "term": 20,
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 277
   }
  ],
  "易炼红": [
@@ -1567,14 +1763,16 @@
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 88
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 88
   }
  ],
  "吴存荣": [
@@ -1583,7 +1781,8 @@
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 324
   }
  ],
  "孔昌生": [
@@ -1592,14 +1791,16 @@
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 268
   },
   {
    "term": 18,
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 268
   }
  ],
  "周乃翔": [
@@ -1608,14 +1809,16 @@
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 119
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 119
   }
  ],
  "王莉霞": [
@@ -1624,14 +1827,16 @@
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 41
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "expelled"
+   "status": "expelled",
+   "officer_id": 41
   }
  ],
  "胡文容": [
@@ -1640,14 +1845,16 @@
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 78
   },
   {
    "term": 20,
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 78
   }
  ],
  "唐一军": [
@@ -1656,7 +1863,8 @@
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 47
   }
  ],
  "景俊海": [
@@ -1665,14 +1873,16 @@
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 53
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 53
   }
  ],
  "胡昌升": [
@@ -1681,14 +1891,16 @@
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 63
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 63
   }
  ],
  "姚增科": [
@@ -1697,7 +1909,8 @@
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 306
   }
  ],
  "程丽华": [
@@ -1706,14 +1919,16 @@
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 276
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 276
   }
  ],
  "徐新荣": [
@@ -1722,7 +1937,8 @@
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 284
   }
  ],
  "毛伟明": [
@@ -1731,14 +1947,16 @@
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 137
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 137
   }
  ],
  "胡衡华": [
@@ -1747,14 +1965,16 @@
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 165
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 165
   }
  ],
  "信长星": [
@@ -1763,14 +1983,16 @@
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 82
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 82
   }
  ],
  "唐良智": [
@@ -1779,7 +2001,8 @@
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 164
   }
  ],
  "郑栅洁": [
@@ -1788,7 +2011,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 90
   }
  ],
  "李炳军": [
@@ -1797,7 +2021,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 180
   }
  ],
  "梁言顺": [
@@ -1806,7 +2031,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 97
   }
  ],
  "周祖翼": [
@@ -1815,7 +2041,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 104
   }
  ],
  "刘小明": [
@@ -1824,7 +2051,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 161
   }
  ],
  "王清宪": [
@@ -1833,7 +2061,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 100
   }
  ],
  "许昆林": [
@@ -1842,7 +2071,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 50
   }
  ],
  "任振鹤": [
@@ -1851,7 +2081,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 203
   }
  ],
  "王新伟": [
@@ -1861,7 +2092,8 @@
    "start": "2025-10-23",
    "end": null,
    "status": "active",
-   "replacement": true
+   "replacement": true,
+   "officer_id": 254
   },
   {
    "term": 20,
@@ -1869,7 +2101,8 @@
    "start": "2022-10-23",
    "end": "2025-10-23",
    "status": "promoted",
-   "status_date": "2025-10-23"
+   "status_date": "2025-10-23",
+   "officer_id": 254
   }
  ],
  "朱国贤": [
@@ -1879,7 +2112,8 @@
    "start": "2026-10-29",
    "end": null,
    "status": "active",
-   "replacement": true
+   "replacement": true,
+   "officer_id": 256
   },
   {
    "term": 20,
@@ -1887,7 +2121,8 @@
    "start": "2022-10-23",
    "end": "2026-10-29",
    "status": "promoted",
-   "status_date": "2026-10-29"
+   "status_date": "2026-10-29",
+   "officer_id": 256
   }
  ],
  "胡玉亭": [
@@ -1896,7 +2131,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 58
   }
  ],
  "卢东亮": [
@@ -1906,7 +2142,8 @@
    "start": "2026-10-29",
    "end": null,
    "status": "active",
-   "replacement": true
+   "replacement": true,
+   "officer_id": 250
   },
   {
    "term": 20,
@@ -1914,7 +2151,8 @@
    "start": "2022-10-23",
    "end": "2026-10-29",
    "status": "promoted",
-   "status_date": "2026-10-29"
+   "status_date": "2026-10-29",
+   "officer_id": 250
   }
  ],
  "王正谱": [
@@ -1923,7 +2161,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 23
   }
  ],
  "张雨浦": [
@@ -1932,7 +2171,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 213
   }
  ],
  "冯飞": [
@@ -1941,7 +2181,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 159
   }
  ],
  "王志军": [
@@ -1950,7 +2191,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 136
   }
  ],
  "梁惠玲": [
@@ -1959,7 +2201,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 64
   }
  ],
  "叶建春": [
@@ -1968,7 +2211,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 113
   }
  ],
  "李邑飞": [
@@ -1977,7 +2221,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 209
   }
  ],
  "蓝佛安": [
@@ -1986,7 +2231,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 33
   }
  ],
  "李乐成": [
@@ -1995,7 +2241,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 49
   }
  ],
  "金湘军": [
@@ -2004,7 +2251,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 34
   }
  ],
  "王予波": [
@@ -2013,7 +2261,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 186
   }
  ],
  "韦韬": [
@@ -2023,7 +2272,8 @@
    "start": "2025-10-23",
    "end": null,
    "status": "active",
-   "replacement": true
+   "replacement": true,
+   "officer_id": 272
   },
   {
    "term": 20,
@@ -2031,7 +2281,8 @@
    "start": "2022-10-23",
    "end": "2025-10-23",
    "status": "promoted",
-   "status_date": "2025-10-23"
+   "status_date": "2025-10-23",
+   "officer_id": 272
   }
  ],
  "王东明": [
@@ -2040,28 +2291,32 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 173
   },
   {
    "term": 18,
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 173
   },
   {
    "term": 18,
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 173
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 173
   }
  ],
  "陈小江": [
@@ -2070,7 +2325,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 290
   }
  ],
  "吴晓军": [
@@ -2079,7 +2335,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 205
   }
  ],
  "罗东川": [
@@ -2088,7 +2345,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 206
   }
  ],
  "诸葛宇杰": [
@@ -2097,7 +2355,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 287
   }
  ],
  "林克庆": [
@@ -2106,7 +2365,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 150
   }
  ],
  "嘎玛泽登": [
@@ -2115,7 +2375,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 282
   }
  ],
  "李荣灿": [
@@ -2124,7 +2385,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 274
   }
  ],
  "李殿勋": [
@@ -2133,7 +2395,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 130
   }
  ],
  "郭宁宁": [
@@ -2142,7 +2405,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 263
   }
  ],
  "陈雍": [
@@ -2151,7 +2415,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 289
   }
  ],
  "关志鸥": [
@@ -2160,7 +2425,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 127
   }
  ],
  "陈永奇": [
@@ -2169,7 +2435,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 265
   }
  ],
  "王安顺": [
@@ -2178,7 +2445,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 4
   }
  ],
  "黄奇帆": [
@@ -2187,7 +2455,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 163
   }
  ],
  "郭庚茂": [
@@ -2196,7 +2465,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 121
   }
  ],
  "姜异康": [
@@ -2205,7 +2475,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 114
   }
  ],
  "张高丽": [
@@ -2214,7 +2485,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 7
   }
  ],
  "王君": [
@@ -2223,14 +2495,16 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 31
   },
   {
    "term": 19,
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 31
   }
  ],
  "张毅": [
@@ -2239,7 +2513,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 207
   }
  ],
  "蒋定之": [
@@ -2248,7 +2523,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 160
   }
  ],
  "林铎": [
@@ -2257,14 +2533,16 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 200
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 200
   }
  ],
  "罗志军": [
@@ -2273,7 +2551,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 79
   }
  ],
  "王建军": [
@@ -2282,14 +2561,16 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 204
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 204
   }
  ],
  "郝鹏": [
@@ -2298,21 +2579,24 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 45
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 45
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 45
   }
  ],
  "许勤": [
@@ -2321,14 +2605,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 22
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 22
   }
  ],
  "李斌": [
@@ -2337,14 +2623,16 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 98
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 98
   }
  ],
  "秦光荣": [
@@ -2353,7 +2641,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 182
   }
  ],
  "王学军": [
@@ -2362,7 +2651,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 95
   }
  ],
  "王宪魁": [
@@ -2371,7 +2661,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 60
   }
  ],
  "夏宝龙": [
@@ -2380,7 +2671,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 85
   }
  ],
  "孙志刚": [
@@ -2389,7 +2681,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 177
   }
  ],
  "刘伟": [
@@ -2398,7 +2691,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 960
   }
  ],
  "黄兴国": [
@@ -2407,7 +2701,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 9
   }
  ],
  "李小鹏": [
@@ -2416,14 +2711,16 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 32
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 32
   }
  ],
  "李建华": [
@@ -2432,7 +2729,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 208
   }
  ],
  "王儒林": [
@@ -2441,7 +2739,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 26
   }
  ],
  "努尔·白克力": [
@@ -2450,7 +2749,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 215
   }
  ],
  "王珉": [
@@ -2459,7 +2759,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 42
   }
  ],
  "刘伟平": [
@@ -2468,7 +2769,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 201
   }
  ],
  "张宝顺": [
@@ -2477,7 +2779,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 94
   }
  ],
  "巴特尔": [
@@ -2486,21 +2789,24 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 39
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 39
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 39
   }
  ],
  "雪克来提·扎克尔": [
@@ -2509,7 +2815,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 216
   }
  ],
  "孙政才": [
@@ -2518,7 +2825,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 51
   }
  ],
  "白玛赤林": [
@@ -2527,7 +2835,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 190
   }
  ],
  "李伟": [
@@ -2536,21 +2845,24 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 292
   },
   {
    "term": 18,
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 292
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 292
   }
  ],
  "王三运": [
@@ -2559,7 +2871,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 199
   }
  ],
  "张德江": [
@@ -2568,7 +2881,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 162
   }
  ],
  "赵洪祝": [
@@ -2577,7 +2891,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 84
   }
  ],
  "李学勇": [
@@ -2586,7 +2901,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 83
   }
  ],
  "苏树林": [
@@ -2595,14 +2911,16 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 105
   },
   {
    "term": 18,
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 105
   }
  ],
  "姜大明": [
@@ -2611,7 +2929,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 117
   }
  ],
  "赵正永": [
@@ -2620,7 +2939,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 195
   }
  ],
  "王国生": [
@@ -2629,14 +2949,16 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 123
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 123
   }
  ],
  "陈武": [
@@ -2645,14 +2967,16 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 155
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 155
   }
  ],
  "罗保铭": [
@@ -2661,7 +2985,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 157
   }
  ],
  "徐守盛": [
@@ -2670,7 +2995,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 132
   }
  ],
  "崔波": [
@@ -2679,7 +3005,8 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 321
   }
  ],
  "强卫": [
@@ -2688,7 +3015,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 109
   }
  ],
  "陈政高": [
@@ -2697,7 +3025,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 46
   }
  ],
  "朱小丹": [
@@ -2706,7 +3035,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 141
   }
  ],
  "俞正声": [
@@ -2715,7 +3045,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 65
   }
  ],
  "李强": [
@@ -2724,21 +3055,24 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 67
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 67
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 67
   }
  ],
  "郭金龙": [
@@ -2747,7 +3081,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 1
   }
  ],
  "周本顺": [
@@ -2756,7 +3091,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 17
   }
  ],
  "袁纯清": [
@@ -2765,7 +3101,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 25
   }
  ],
  "汪洋": [
@@ -2774,14 +3111,16 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 139
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 139
   }
  ],
  "徐敬业": [
@@ -2790,7 +3129,8 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 170
   }
  ],
  "李佳": [
@@ -2799,14 +3139,16 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 299
   },
   {
    "term": 19,
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 299
   }
  ],
  "王宁": [
@@ -2815,28 +3157,32 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 106
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 106
   },
   {
    "term": 19,
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 106
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 106
   }
  ],
  "陈刚": [
@@ -2845,21 +3191,24 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 153
   },
   {
    "term": 19,
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 153
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 153
   }
  ],
  "尹力": [
@@ -2868,21 +3217,24 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 3
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 3
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 3
   }
  ],
  "李国英": [
@@ -2891,21 +3243,24 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 99
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 99
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 99
   }
  ],
  "王荣": [
@@ -2914,7 +3269,8 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 149
   }
  ],
  "努尔兰·阿不都满金": [
@@ -2923,21 +3279,24 @@
    "type": "alternate",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 245
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 245
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 245
   }
  ],
  "王晓东": [
@@ -2946,7 +3305,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 128
   }
  ],
  "沈晓明": [
@@ -2955,14 +3315,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 135
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 135
   }
  ],
  "艾力更·依明巴海": [
@@ -2971,7 +3333,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 244
   }
  ],
  "陈豪": [
@@ -2980,7 +3343,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 183
   }
  ],
  "徐麟": [
@@ -2989,14 +3353,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 179
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 179
   }
  ],
  "张工": [
@@ -3005,14 +3371,16 @@
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 15
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 15
   }
  ],
  "周波": [
@@ -3021,7 +3389,8 @@
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 255
   }
  ],
  "艾尔肯·吐尼亚孜": [
@@ -3030,14 +3399,16 @@
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 217
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 217
   }
  ],
  "刘宁": [
@@ -3046,14 +3417,16 @@
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 48
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 48
   }
  ],
  "王君正": [
@@ -3062,14 +3435,16 @@
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 189
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 189
   }
  ],
  "孙大伟": [
@@ -3078,7 +3453,8 @@
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 273
   }
  ],
  "王炯": [
@@ -3087,7 +3463,8 @@
    "type": "alternate",
    "start": "2017-10-25",
    "end": "2022-10-15",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 168
   }
  ],
  "王凯": [
@@ -3096,7 +3473,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 125
   }
  ],
  "韩俊": [
@@ -3105,7 +3483,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 57
   }
  ],
  "赵刚": [
@@ -3114,7 +3493,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 198
   }
  ],
  "赵龙": [
@@ -3123,7 +3503,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 107
   }
  ],
  "罗文": [
@@ -3132,7 +3513,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 20
   }
  ],
  "孟凡利": [
@@ -3141,7 +3523,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 271
   }
  ],
  "殷勇": [
@@ -3150,7 +3533,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 6
   }
  ],
  "刘捷": [
@@ -3160,7 +3544,8 @@
    "start": "2026-10-29",
    "end": null,
    "status": "active",
-   "replacement": true
+   "replacement": true,
+   "officer_id": 91
   },
   {
    "term": 20,
@@ -3168,7 +3553,8 @@
    "start": "2022-10-23",
    "end": "2026-10-29",
    "status": "promoted",
-   "status_date": "2026-10-29"
+   "status_date": "2026-10-29",
+   "officer_id": 91
   }
  ],
  "黄强": [
@@ -3177,7 +3563,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 54
   }
  ],
  "王浩": [
@@ -3186,7 +3573,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 89
   }
  ],
  "林武": [
@@ -3195,7 +3583,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 29
   }
  ],
  "王忠林": [
@@ -3204,7 +3593,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 129
   }
  ],
  "包钢": [
@@ -3214,7 +3604,8 @@
    "start": "2026-10-29",
    "end": null,
    "status": "active",
-   "replacement": true
+   "replacement": true,
+   "officer_id": 252
   },
   {
    "term": 20,
@@ -3222,7 +3613,8 @@
    "start": "2022-10-23",
    "end": "2026-10-29",
    "status": "promoted",
-   "status_date": "2026-10-29"
+   "status_date": "2026-10-29",
+   "officer_id": 252
   }
  ],
  "张春林": [
@@ -3231,7 +3623,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 251
   }
  ],
  "张国华": [
@@ -3240,7 +3633,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 249
   }
  ],
  "刘建超": [
@@ -3249,7 +3643,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 343
   }
  ],
  "李小新": [
@@ -3258,7 +3653,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 346
   }
  ],
  "庄荣文": [
@@ -3267,7 +3663,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 344
   }
  ],
  "曲青山": [
@@ -3276,14 +3673,16 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 348
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 348
   }
  ],
  "庹震": [
@@ -3292,7 +3691,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 350
   }
  ],
  "慎海雄": [
@@ -3301,7 +3701,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 471
   }
  ],
  "吴汉圣": [
@@ -3310,7 +3711,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 455
   }
  ],
  "于广洲": [
@@ -3319,7 +3721,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 552
   }
  ],
  "习近平": [
@@ -3328,21 +3731,24 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 333
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 333
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 333
   }
  ],
  "马凯": [
@@ -3351,7 +3757,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 520
   }
  ],
  "马晓天": [
@@ -3360,7 +3767,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 721
   }
  ],
  "王侠": [
@@ -3369,7 +3777,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 618
   }
  ],
  "王勇": [
@@ -3378,21 +3787,24 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 395
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 395
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 395
   }
  ],
  "王晨": [
@@ -3401,14 +3813,16 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 475
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 475
   }
  ],
  "王毅": [
@@ -3417,21 +3831,24 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 336
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 336
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 336
   }
  ],
  "王万宾": [
@@ -3440,7 +3857,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 722
   }
  ],
  "王玉普": [
@@ -3449,14 +3867,16 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 549
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 549
   }
  ],
  "王光亚": [
@@ -3465,7 +3885,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 563
   }
  ],
  "王伟光": [
@@ -3474,7 +3895,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 601
   }
  ],
  "王志刚": [
@@ -3483,14 +3905,16 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 512
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 512
   }
  ],
  "王岐山": [
@@ -3499,7 +3923,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 518
   }
  ],
  "王沪宁": [
@@ -3508,21 +3933,24 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 334
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 334
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 334
   }
  ],
  "王建平": [
@@ -3531,7 +3959,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 723
   }
  ],
  "王胜俊": [
@@ -3540,7 +3969,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 627
   }
  ],
  "王洪尧": [
@@ -3549,7 +3979,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 724
   }
  ],
  "王冠中": [
@@ -3558,7 +3989,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 725
   }
  ],
  "王家瑞": [
@@ -3567,7 +3999,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 479
   }
  ],
  "王教成": [
@@ -3576,7 +4009,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 726
   }
  ],
  "王新宪": [
@@ -3585,7 +4019,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 727
   }
  ],
  "支树平": [
@@ -3594,7 +4029,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 728
   }
  ],
  "尹蔚民": [
@@ -3603,7 +4039,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 538
   }
  ],
  "叶小文": [
@@ -3612,7 +4049,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 729
   }
  ],
  "田中": [
@@ -3621,7 +4059,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 730
   }
  ],
  "田修思": [
@@ -3630,7 +4069,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 731
   }
  ],
  "白春礼": [
@@ -3639,14 +4079,16 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 602
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 602
   }
  ],
  "令计划": [
@@ -3655,7 +4097,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 647
   }
  ],
  "朱福熙": [
@@ -3664,7 +4107,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 732
   }
  ],
  "全哲洙": [
@@ -3673,7 +4117,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 733
   }
  ],
  "刘鹏": [
@@ -3682,7 +4127,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 560
   }
  ],
  "刘源": [
@@ -3691,7 +4137,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 734
   }
  ],
  "刘鹤": [
@@ -3700,14 +4147,16 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 510
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 510
   }
  ],
  "刘云山": [
@@ -3716,7 +4165,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 620
   }
  ],
  "刘亚洲": [
@@ -3725,7 +4175,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 735
   }
  ],
  "刘成军": [
@@ -3734,7 +4185,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 736
   }
  ],
  "刘延东": [
@@ -3743,7 +4195,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 519
   }
  ],
  "刘晓江": [
@@ -3752,7 +4205,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 737
   }
  ],
  "刘粤军": [
@@ -3761,14 +4215,16 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 677
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 677
   }
  ],
  "刘福连": [
@@ -3777,7 +4233,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 738
   }
  ],
  "许其亮": [
@@ -3786,14 +4243,16 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 621
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 621
   }
  ],
  "许耀元": [
@@ -3802,7 +4261,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 739
   }
  ],
  "孙怀山": [
@@ -3811,7 +4271,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 695
   }
  ],
  "孙建国": [
@@ -3820,7 +4281,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 740
   }
  ],
  "孙思敬": [
@@ -3829,7 +4291,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 741
   }
  ],
  "杜青林": [
@@ -3838,7 +4301,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 625
   }
  ],
  "杜金才": [
@@ -3847,7 +4311,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 742
   }
  ],
  "杜恒岩": [
@@ -3856,7 +4321,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 743
   }
  ],
  "李从军": [
@@ -3865,7 +4331,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 600
   }
  ],
  "李东生": [
@@ -3874,7 +4341,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 744
   }
  ],
  "李立国": [
@@ -3883,7 +4351,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 532
   }
  ],
  "李克强": [
@@ -3892,14 +4361,16 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 509
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 509
   }
  ],
  "李建国": [
@@ -3908,7 +4379,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 622
   }
  ],
  "李源潮": [
@@ -3917,7 +4389,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 623
   }
  ],
  "杨晶": [
@@ -3926,7 +4399,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 524
   }
  ],
  "杨传堂": [
@@ -3935,7 +4409,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 542
   }
  ],
  "杨金山": [
@@ -3944,7 +4419,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 745
   }
  ],
  "杨栋梁": [
@@ -3953,7 +4429,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 746
   }
  ],
  "杨洁篪": [
@@ -3962,14 +4439,16 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 526
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 526
   }
  ],
  "杨焕宁": [
@@ -3978,7 +4457,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 747
   }
  ],
  "肖钢": [
@@ -3987,7 +4467,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 555
   }
  ],
  "肖捷": [
@@ -3996,21 +4477,24 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 352
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 352
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 352
   }
  ],
  "吴昌德": [
@@ -4019,7 +4503,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 748
   }
  ],
  "吴胜利": [
@@ -4028,7 +4513,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 717
   }
  ],
  "吴爱英": [
@@ -4037,7 +4523,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 534
   }
  ],
  "吴新雄": [
@@ -4046,7 +4533,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 579
   }
  ],
  "何毅亭": [
@@ -4055,7 +4543,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 608
   }
  ],
  "冷溶": [
@@ -4064,14 +4553,16 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 666
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 666
   }
  ],
  "汪永清": [
@@ -4080,14 +4571,16 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 644
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 644
   }
  ],
  "沈跃跃": [
@@ -4096,21 +4589,24 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 394
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 394
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 394
   }
  ],
  "沈德咏": [
@@ -4119,14 +4615,16 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 664
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 664
   }
  ],
  "宋大涵": [
@@ -4135,7 +4633,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 665
   }
  ],
  "宋秀岩": [
@@ -4144,14 +4643,16 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 749
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 749
   }
  ],
  "张阳": [
@@ -4160,7 +4661,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 719
   }
  ],
  "张茅": [
@@ -4169,7 +4671,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 554
   }
  ],
  "张又侠": [
@@ -4178,21 +4681,24 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 339
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 339
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 339
   }
  ],
  "张仕波": [
@@ -4201,7 +4707,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 750
   }
  ],
  "张志军": [
@@ -4210,7 +4717,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 565
   }
  ],
  "张海阳": [
@@ -4219,7 +4727,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 751
   }
  ],
  "陈希": [
@@ -4228,14 +4737,16 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 347
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 347
   }
  ],
  "陈雷": [
@@ -4244,7 +4755,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 543
   }
  ],
  "陈宝生": [
@@ -4253,14 +4765,16 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 452
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 452
   }
  ],
  "苗圩": [
@@ -4269,14 +4783,16 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 530
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 530
   }
  ],
  "范长龙": [
@@ -4285,7 +4801,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 624
   }
  ],
  "林军": [
@@ -4294,7 +4811,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 669
   }
  ],
  "林左鸣": [
@@ -4303,7 +4821,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 752
   }
  ],
  "尚福林": [
@@ -4312,7 +4831,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 658
   }
  ],
  "周济": [
@@ -4321,7 +4841,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 605
   }
  ],
  "周生贤": [
@@ -4330,7 +4851,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 540
   }
  ],
  "郑卫平": [
@@ -4339,14 +4861,16 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 753
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 753
   }
  ],
  "房峰辉": [
@@ -4355,7 +4879,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 718
   }
  ],
  "孟学农": [
@@ -4364,7 +4889,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 692
   }
  ],
  "孟建柱": [
@@ -4373,7 +4899,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 522
   }
  ],
  "项俊波": [
@@ -4382,7 +4909,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 754
   }
  ],
  "赵实": [
@@ -4391,7 +4919,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 755
   }
  ],
  "赵克石": [
@@ -4400,7 +4929,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 720
   }
  ],
  "赵宗岐": [
@@ -4409,14 +4939,16 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 679
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 679
   }
  ],
  "胡泽君": [
@@ -4425,14 +4957,16 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 551
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 551
   }
  ],
  "袁贵仁": [
@@ -4441,7 +4975,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 529
   }
  ],
  "耿惠昌": [
@@ -4450,7 +4985,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 531
   }
  ],
  "聂卫国": [
@@ -4459,7 +4995,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 756
   }
  ],
  "贾廷安": [
@@ -4468,7 +5005,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 757
   }
  ],
  "铁凝": [
@@ -4477,21 +5015,24 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 359
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 359
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 359
   }
  ],
  "徐绍史": [
@@ -4500,7 +5041,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 528
   }
  ],
  "徐粉林": [
@@ -4509,7 +5051,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 758
   }
  ],
  "高虎城": [
@@ -4518,7 +5061,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 547
   }
  ],
  "黄树贤": [
@@ -4527,14 +5071,16 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 533
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 533
   }
  ],
  "曹建明": [
@@ -4543,14 +5089,16 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 632
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 632
   }
  ],
  "戚建国": [
@@ -4559,7 +5107,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 759
   }
  ],
  "常万全": [
@@ -4568,7 +5117,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 525
   }
  ],
  "彭勇": [
@@ -4577,7 +5127,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 760
   }
  ],
  "蒋建国": [
@@ -4586,7 +5137,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 568
   }
  ],
  "蒋洁敏": [
@@ -4595,7 +5147,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 603
   }
  ],
  "韩长赋": [
@@ -4604,14 +5157,16 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 545
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 545
   }
  ],
  "焦焕成": [
@@ -4620,7 +5175,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 573
   }
  ],
  "楼继伟": [
@@ -4629,7 +5185,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 537
   }
  ],
  "解振华": [
@@ -4638,7 +5195,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 761
   }
  ],
  "褚益民": [
@@ -4647,7 +5205,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 762
   }
  ],
  "蔡武": [
@@ -4656,7 +5215,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 548
   }
  ],
  "蔡名照": [
@@ -4665,14 +5225,16 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 567
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 567
   }
  ],
  "蔡英挺": [
@@ -4681,7 +5243,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 763
   }
  ],
  "蔡赴朝": [
@@ -4690,7 +5253,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 558
   }
  ],
  "雒树刚": [
@@ -4699,14 +5263,16 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 448
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 448
   }
  ],
  "魏亮": [
@@ -4715,7 +5281,8 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 764
   }
  ],
  "魏凤和": [
@@ -4724,14 +5291,16 @@
    "type": "member",
    "start": "2012-11-15",
    "end": "2017-10-24",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 511
   },
   {
    "term": 19,
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 511
   }
  ],
  "乙晓光": [
@@ -4740,7 +5309,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 681
   }
  ],
  "丁来杭": [
@@ -4749,7 +5319,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 684
   }
  ],
  "丁学东": [
@@ -4758,14 +5329,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 765
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 765
   }
  ],
  "丁薛祥": [
@@ -4774,14 +5347,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 335
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 335
   }
  ],
  "于忠福": [
@@ -4790,7 +5365,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 766
   }
  ],
  "万立骏": [
@@ -4799,14 +5375,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 407
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 407
   }
  ],
  "王军": [
@@ -4815,7 +5393,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 553
   }
  ],
  "王小洪": [
@@ -4824,14 +5403,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 342
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 342
   }
  ],
  "王尔乘": [
@@ -4840,7 +5421,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 768
   }
  ],
  "王志民": [
@@ -4849,7 +5431,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 612
   }
  ],
  "王建武": [
@@ -4858,7 +5441,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 417
   }
  ],
  "王家胜": [
@@ -4867,7 +5451,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 769
   }
  ],
  "毕井泉": [
@@ -4876,7 +5461,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 597
   }
  ],
  "朱生岭": [
@@ -4885,7 +5471,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 770
   }
  ],
  "刘雷": [
@@ -4894,7 +5481,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 771
   }
  ],
  "刘士余": [
@@ -4903,7 +5491,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 556
   }
  ],
  "刘万龙": [
@@ -4912,7 +5501,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 772
   }
  ],
  "刘国治": [
@@ -4921,7 +5511,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 773
   }
  ],
  "刘金国": [
@@ -4930,14 +5521,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 341
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 341
   }
  ],
  "刘结一": [
@@ -4946,7 +5539,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 566
   }
  ],
  "刘振立": [
@@ -4955,14 +5549,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 408
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 408
   }
  ],
  "安兆庆": [
@@ -4971,7 +5567,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 774
   }
  ],
  "许又声": [
@@ -4980,7 +5577,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 775
   }
  ],
  "孙金龙": [
@@ -4989,14 +5587,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 482
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 482
   }
  ],
  "李屹": [
@@ -5005,14 +5605,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 776
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 776
   }
  ],
  "李凤彪": [
@@ -5021,14 +5623,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 419
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 419
   }
  ],
  "李玉赋": [
@@ -5037,7 +5641,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 777
   }
  ],
  "李传广": [
@@ -5046,7 +5651,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 778
   }
  ],
  "李作成": [
@@ -5055,7 +5661,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 676
   }
  ],
  "李尚福": [
@@ -5064,14 +5671,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 364
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 364
   }
  ],
  "李桥铭": [
@@ -5080,14 +5689,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 423
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 423
   }
  ],
  "李晓红": [
@@ -5096,14 +5707,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 444
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 444
   }
  ],
  "杨学军": [
@@ -5112,14 +5725,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 468
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 468
   }
  ],
  "杨振武": [
@@ -5128,7 +5743,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 449
   }
  ],
  "杨晓渡": [
@@ -5137,7 +5753,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 626
   }
  ],
  "肖亚庆": [
@@ -5146,7 +5763,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 604
   }
  ],
  "吴社洲": [
@@ -5155,7 +5773,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 779
   }
  ],
  "邱学强": [
@@ -5164,7 +5783,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 780
   }
  ],
  "何平（解放军）": [
@@ -5173,7 +5793,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 781
   }
  ],
  "沈金龙": [
@@ -5182,7 +5803,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 683
   }
  ],
  "怀进鹏": [
@@ -5191,14 +5813,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 366
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 366
   }
  ],
  "宋丹": [
@@ -5207,7 +5831,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 782
   }
  ],
  "宋涛": [
@@ -5216,7 +5841,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 345
   }
  ],
  "张升民": [
@@ -5225,14 +5851,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 410
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 410
   }
  ],
  "张纪南": [
@@ -5241,7 +5869,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 539
   }
  ],
  "张晓明": [
@@ -5250,7 +5879,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 564
   }
  ],
  "陈文清": [
@@ -5259,14 +5889,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 340
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 340
   }
  ],
  "苗华": [
@@ -5275,14 +5907,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 409
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 409
   }
  ],
  "苟仲文": [
@@ -5291,7 +5925,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 561
   }
  ],
  "范骁骏": [
@@ -5300,7 +5935,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 783
   }
  ],
  "尚宏": [
@@ -5309,7 +5945,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 784
   }
  ],
  "金壮龙": [
@@ -5318,14 +5955,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 368
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 368
   }
  ],
  "周亚宁": [
@@ -5334,7 +5973,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 685
   }
  ],
  "郑和": [
@@ -5343,7 +5983,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 785
   }
  ],
  "郑晓松": [
@@ -5352,7 +5993,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 786
   }
  ],
  "孟祥锋": [
@@ -5361,14 +6003,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 787
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 787
   }
  ],
  "钟山": [
@@ -5377,7 +6021,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 361
   }
  ],
  "信春鹰": [
@@ -5386,7 +6031,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 360
   }
  ],
  "侯建国": [
@@ -5395,14 +6041,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 392
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 392
   }
  ],
  "秦生祥": [
@@ -5411,7 +6059,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 788
   }
  ],
  "袁誉柏": [
@@ -5420,7 +6069,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 678
   }
  ],
  "袁曙宏": [
@@ -5429,7 +6079,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 789
   }
  ],
  "聂辰席": [
@@ -5438,7 +6089,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 559
   }
  ],
  "钱小芊": [
@@ -5447,7 +6099,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 790
   }
  ],
  "徐乐江": [
@@ -5456,7 +6109,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 791
   }
  ],
  "徐安祥": [
@@ -5465,7 +6119,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 792
   }
  ],
  "高津": [
@@ -5474,7 +6129,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 686
   }
  ],
  "黄明": [
@@ -5483,7 +6139,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 599
   }
  ],
  "黄守宏": [
@@ -5492,14 +6149,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 389
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 389
   }
  ],
  "盛斌": [
@@ -5508,7 +6167,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 793
   }
  ],
  "鄂竟平": [
@@ -5517,7 +6177,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 544
   }
  ],
  "韩卫国": [
@@ -5526,7 +6187,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 682
   }
  ],
  "傅政华": [
@@ -5535,7 +6197,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 535
   }
  ],
  "黎火辉": [
@@ -5544,7 +6207,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 794
   }
  ],
  "潘立刚": [
@@ -5553,7 +6217,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 795
   }
  ],
  "穆虹": [
@@ -5562,7 +6227,8 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 401
   }
  ],
  "马晓伟": [
@@ -5571,7 +6237,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 514
   }
  ],
  "王凯（解放军）": [
@@ -5580,7 +6247,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 796
   }
  ],
  "王强": [
@@ -5589,7 +6257,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 420
   }
  ],
  "王鹏": [
@@ -5598,7 +6267,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 457
   }
  ],
  "王广华": [
@@ -5607,7 +6277,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 374
   }
  ],
  "王仁华": [
@@ -5616,7 +6287,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 459
   }
  ],
  "王文全": [
@@ -5625,7 +6297,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 797
   }
  ],
  "王秀斌": [
@@ -5634,7 +6307,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 416
   }
  ],
  "王受文": [
@@ -5643,7 +6317,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 798
   }
  ],
  "王春宁": [
@@ -5652,7 +6327,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 466
   }
  ],
  "王祥喜": [
@@ -5661,7 +6337,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 380
   }
  ],
  "巨乾生": [
@@ -5670,7 +6347,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 799
   }
  ],
  "刘发庆": [
@@ -5679,7 +6357,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 458
   }
  ],
  "刘青松": [
@@ -5688,7 +6367,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 415
   }
  ],
  "刘俊臣": [
@@ -5697,7 +6377,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 800
   }
  ],
  "刘海星": [
@@ -5706,7 +6387,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 801
   }
  ],
  "齐玉": [
@@ -5715,7 +6397,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 481
   }
  ],
  "许学强": [
@@ -5724,7 +6407,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 413
   }
  ],
  "阴和俊": [
@@ -5733,7 +6417,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 367
   }
  ],
  "李书磊": [
@@ -5742,7 +6427,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 337
   }
  ],
  "李玉超": [
@@ -5751,7 +6437,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 802
   }
  ],
  "杨诚": [
@@ -5760,7 +6447,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 803
   }
  ],
  "杨志亮": [
@@ -5769,7 +6457,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 804
   }
  ],
  "肖培": [
@@ -5778,7 +6467,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 805
   }
  ],
  "吴亚男": [
@@ -5787,7 +6477,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 806
   }
  ],
  "何卫东": [
@@ -5796,7 +6487,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 338
   }
  ],
  "何宏军": [
@@ -5805,7 +6497,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 807
   }
  ],
  "邹加怡": [
@@ -5814,7 +6507,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 808
   }
  ],
  "汪海江": [
@@ -5823,7 +6517,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 418
   }
  ],
  "沈春耀": [
@@ -5832,7 +6527,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 451
   }
  ],
  "张林": [
@@ -5841,7 +6537,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 412
   }
  ],
  "张玉卓": [
@@ -5850,7 +6547,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 393
   }
  ],
  "张红兵": [
@@ -5859,7 +6557,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 467
   }
  ],
  "张宏森": [
@@ -5868,7 +6567,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 405
   }
  ],
  "陆治原": [
@@ -5877,7 +6577,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 371
   }
  ],
  "陈旭": [
@@ -5886,7 +6587,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 809
   }
  ],
  "陈一新": [
@@ -5895,7 +6597,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 370
   }
  ],
  "林向阳": [
@@ -5904,7 +6607,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 414
   }
  ],
  "易会满": [
@@ -5913,7 +6617,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 557
   }
  ],
  "郑新聪": [
@@ -5922,7 +6627,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 507
   }
  ],
  "赵晓哲": [
@@ -5931,7 +6637,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 460
   }
  ],
  "胡中明": [
@@ -5940,7 +6647,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 425
   }
  ],
  "钟绍军": [
@@ -5949,7 +6657,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 411
   }
  ],
  "侯凯": [
@@ -5958,7 +6667,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 382
   }
  ],
  "俞庆江": [
@@ -5967,7 +6677,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 810
   }
  ],
  "俞建华": [
@@ -5976,7 +6687,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 383
   }
  ],
  "贺荣": [
@@ -5985,7 +6697,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 372
   }
  ],
  "贺军科": [
@@ -5994,7 +6707,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 651
   }
  ],
  "秦刚": [
@@ -6003,7 +6717,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 363
   }
  ],
  "秦树桐": [
@@ -6012,7 +6727,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 424
   }
  ],
  "袁华智": [
@@ -6021,7 +6737,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 426
   }
  ],
  "倪虹": [
@@ -6030,7 +6747,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 376
   }
  ],
  "徐西盛": [
@@ -6039,7 +6757,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 430
   }
  ],
  "徐忠波": [
@@ -6048,7 +6767,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 811
   }
  ],
  "徐起零": [
@@ -6057,7 +6777,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 680
   }
  ],
  "徐德清": [
@@ -6066,7 +6787,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 422
   }
  ],
  "高翔": [
@@ -6075,7 +6797,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 391
   }
  ],
  "高志丹": [
@@ -6084,7 +6807,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 388
   }
  ],
  "郭普校": [
@@ -6093,7 +6817,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 428
   }
  ],
  "黄铭": [
@@ -6102,7 +6827,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 812
   }
  ],
  "黄建发": [
@@ -6111,7 +6837,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 813
   }
  ],
  "常丁求": [
@@ -6120,7 +6847,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 427
   }
  ],
  "董军": [
@@ -6129,7 +6857,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 365
   }
  ],
  "韩文秀": [
@@ -6138,7 +6867,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 814
   }
  ],
  "傅华": [
@@ -6147,7 +6877,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 390
   }
  ],
  "童建明": [
@@ -6156,7 +6887,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 815
   }
  ],
  "谢春涛": [
@@ -6165,7 +6897,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 446
   }
  ],
  "雷凡培": [
@@ -6174,7 +6907,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 816
   }
  ],
  "蔡剑江": [
@@ -6183,7 +6917,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 817
   }
  ],
  "裴金佳": [
@@ -6192,7 +6927,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 379
   }
  ],
  "潘岳": [
@@ -6201,7 +6937,8 @@
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 369
   }
  ],
  "张军": [
@@ -6210,14 +6947,16 @@
    "type": "member",
    "start": "2017-10-25",
    "end": "2022-10-22",
-   "status": "term_ended"
+   "status": "term_ended",
+   "officer_id": 403
   },
   {
    "term": 20,
    "type": "member",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 403
   }
  ],
  "丁向群": [
@@ -6227,7 +6966,8 @@
    "start": "2024-07-18",
    "end": null,
    "status": "active",
-   "replacement": true
+   "replacement": true,
+   "officer_id": 818
   },
   {
    "term": 20,
@@ -6235,7 +6975,8 @@
    "start": "2022-10-23",
    "end": "2024-07-18",
    "status": "promoted",
-   "status_date": "2024-07-18"
+   "status_date": "2024-07-18",
+   "officer_id": 818
   }
  ],
  "于立军": [
@@ -6245,7 +6986,8 @@
    "start": "2024-07-18",
    "end": null,
    "status": "active",
-   "replacement": true
+   "replacement": true,
+   "officer_id": 819
   },
   {
    "term": 20,
@@ -6253,7 +6995,8 @@
    "start": "2022-10-23",
    "end": "2024-07-18",
    "status": "promoted",
-   "status_date": "2024-07-18"
+   "status_date": "2024-07-18",
+   "officer_id": 819
   }
  ],
  "于吉红": [
@@ -6263,7 +7006,8 @@
    "start": "2024-07-18",
    "end": null,
    "status": "active",
-   "replacement": true
+   "replacement": true,
+   "officer_id": 820
   },
   {
    "term": 20,
@@ -6271,7 +7015,8 @@
    "start": "2022-10-23",
    "end": "2024-07-18",
    "status": "promoted",
-   "status_date": "2024-07-18"
+   "status_date": "2024-07-18",
+   "officer_id": 820
   }
  ],
  "于会文": [
@@ -6281,7 +7026,8 @@
    "start": "2025-10-23",
    "end": null,
    "status": "active",
-   "replacement": true
+   "replacement": true,
+   "officer_id": 821
   },
   {
    "term": 20,
@@ -6289,7 +7035,8 @@
    "start": "2022-10-23",
    "end": "2025-10-23",
    "status": "promoted",
-   "status_date": "2025-10-23"
+   "status_date": "2025-10-23",
+   "officer_id": 821
   }
  ],
  "马汉成": [
@@ -6299,7 +7046,8 @@
    "start": "2025-10-23",
    "end": null,
    "status": "active",
-   "replacement": true
+   "replacement": true,
+   "officer_id": 822
   },
   {
    "term": 20,
@@ -6307,7 +7055,8 @@
    "start": "2022-10-23",
    "end": "2025-10-23",
    "status": "promoted",
-   "status_date": "2025-10-23"
+   "status_date": "2025-10-23",
+   "officer_id": 822
   }
  ],
  "王健": [
@@ -6317,7 +7066,8 @@
    "start": "2025-10-23",
    "end": null,
    "status": "active",
-   "replacement": true
+   "replacement": true,
+   "officer_id": 823
   },
   {
    "term": 20,
@@ -6325,7 +7075,8 @@
    "start": "2022-10-23",
    "end": "2025-10-23",
    "status": "promoted",
-   "status_date": "2025-10-23"
+   "status_date": "2025-10-23",
+   "officer_id": 823
   }
  ],
  "王曦": [
@@ -6335,7 +7086,8 @@
    "start": "2025-10-23",
    "end": null,
    "status": "active",
-   "replacement": true
+   "replacement": true,
+   "officer_id": 824
   },
   {
    "term": 20,
@@ -6343,7 +7095,8 @@
    "start": "2022-10-23",
    "end": "2025-10-23",
    "status": "promoted",
-   "status_date": "2025-10-23"
+   "status_date": "2025-10-23",
+   "officer_id": 824
   }
  ],
  "王永红": [
@@ -6353,7 +7106,8 @@
    "start": "2025-10-23",
    "end": null,
    "status": "active",
-   "replacement": true
+   "replacement": true,
+   "officer_id": 488
   },
   {
    "term": 20,
@@ -6361,7 +7115,8 @@
    "start": "2022-10-23",
    "end": "2025-10-23",
    "status": "promoted",
-   "status_date": "2025-10-23"
+   "status_date": "2025-10-23",
+   "officer_id": 488
   }
  ],
  "王庭凱": [
@@ -6371,7 +7126,8 @@
    "start": "2025-10-23",
    "end": null,
    "status": "active",
-   "replacement": true
+   "replacement": true,
+   "officer_id": 836
   }
  ],
  "邓亦武": [
@@ -6381,7 +7137,8 @@
    "start": "2025-10-23",
    "end": null,
    "status": "active",
-   "replacement": true
+   "replacement": true,
+   "officer_id": 826
   },
   {
    "term": 20,
@@ -6389,7 +7146,8 @@
    "start": "2022-10-23",
    "end": "2025-10-23",
    "status": "promoted",
-   "status_date": "2025-10-23"
+   "status_date": "2025-10-23",
+   "officer_id": 826
   }
  ],
  "邓修明": [
@@ -6399,7 +7157,8 @@
    "start": "2025-10-23",
    "end": null,
    "status": "active",
-   "replacement": true
+   "replacement": true,
+   "officer_id": 827
   },
   {
    "term": 20,
@@ -6407,7 +7166,8 @@
    "start": "2022-10-23",
    "end": "2025-10-23",
    "status": "promoted",
-   "status_date": "2025-10-23"
+   "status_date": "2025-10-23",
+   "officer_id": 827
   }
  ],
  "卢红": [
@@ -6417,7 +7177,8 @@
    "start": "2025-10-23",
    "end": null,
    "status": "active",
-   "replacement": true
+   "replacement": true,
+   "officer_id": 828
   },
   {
    "term": 20,
@@ -6425,7 +7186,8 @@
    "start": "2022-10-23",
    "end": "2025-10-23",
    "status": "promoted",
-   "status_date": "2025-10-23"
+   "status_date": "2025-10-23",
+   "officer_id": 828
   }
  ],
  "邢善萍": [
@@ -6435,7 +7197,8 @@
    "start": "2026-10-29",
    "end": null,
    "status": "active",
-   "replacement": true
+   "replacement": true,
+   "officer_id": 829
   },
   {
    "term": 20,
@@ -6443,7 +7206,8 @@
    "start": "2022-10-23",
    "end": "2026-10-29",
    "status": "promoted",
-   "status_date": "2026-10-29"
+   "status_date": "2026-10-29",
+   "officer_id": 829
   }
  ],
  "曲莹璞": [
@@ -6453,7 +7217,8 @@
    "start": "2026-10-29",
    "end": null,
    "status": "active",
-   "replacement": true
+   "replacement": true,
+   "officer_id": 830
   },
   {
    "term": 20,
@@ -6461,7 +7226,8 @@
    "start": "2022-10-23",
    "end": "2026-10-29",
    "status": "promoted",
-   "status_date": "2026-10-29"
+   "status_date": "2026-10-29",
+   "officer_id": 830
   }
  ],
  "吕军": [
@@ -6471,7 +7237,8 @@
    "start": "2026-10-29",
    "end": null,
    "status": "active",
-   "replacement": true
+   "replacement": true,
+   "officer_id": 831
   },
   {
    "term": 20,
@@ -6479,7 +7246,8 @@
    "start": "2022-10-23",
    "end": "2026-10-29",
    "status": "promoted",
-   "status_date": "2026-10-29"
+   "status_date": "2026-10-29",
+   "officer_id": 831
   }
  ],
  "朱天舒": [
@@ -6489,7 +7257,8 @@
    "start": "2026-10-29",
    "end": null,
    "status": "active",
-   "replacement": true
+   "replacement": true,
+   "officer_id": 832
   },
   {
    "term": 20,
@@ -6497,7 +7266,8 @@
    "start": "2022-10-23",
    "end": "2026-10-29",
    "status": "promoted",
-   "status_date": "2026-10-29"
+   "status_date": "2026-10-29",
+   "officer_id": 832
   }
  ],
  "刘珺": [
@@ -6507,7 +7277,8 @@
    "start": "2026-10-29",
    "end": null,
    "status": "active",
-   "replacement": true
+   "replacement": true,
+   "officer_id": 833
   },
   {
    "term": 20,
@@ -6515,7 +7286,8 @@
    "start": "2022-10-23",
    "end": "2026-10-29",
    "status": "promoted",
-   "status_date": "2026-10-29"
+   "status_date": "2026-10-29",
+   "officer_id": 833
   }
  ],
  "刘强": [
@@ -6525,7 +7297,8 @@
    "start": "2026-10-29",
    "end": null,
    "status": "active",
-   "replacement": true
+   "replacement": true,
+   "officer_id": 834
   },
   {
    "term": 20,
@@ -6533,7 +7306,8 @@
    "start": "2022-10-23",
    "end": "2026-10-29",
    "status": "promoted",
-   "status_date": "2026-10-29"
+   "status_date": "2026-10-29",
+   "officer_id": 834
   }
  ],
  "丁兴农": [
@@ -6542,7 +7316,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 835
   }
  ],
  "王立岩": [
@@ -6551,7 +7326,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 437
   }
  ],
  "王抗平": [
@@ -6562,7 +7338,8 @@
    "end": null,
    "status": "under_investigation",
    "status_date": "2026-06-26",
-   "review_date": "2026-06-26"
+   "review_date": "2026-06-26",
+   "officer_id": 438
   }
  ],
  "王庭凯": [
@@ -6572,7 +7349,8 @@
    "start": "2022-10-23",
    "end": "2025-10-23",
    "status": "promoted",
-   "status_date": "2025-10-23"
+   "status_date": "2025-10-23",
+   "officer_id": 836
   }
  ],
  "王嘉毅": [
@@ -6581,7 +7359,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 837
   }
  ],
  "方永祥": [
@@ -6591,7 +7370,8 @@
    "start": "2022-10-23",
    "end": "2026-10-29",
    "status": "expelled",
-   "status_date": "2026-10-29"
+   "status_date": "2026-10-29",
+   "officer_id": 838
   }
  ],
  "方红卫": [
@@ -6601,7 +7381,8 @@
    "start": "2022-10-23",
    "end": "2026-10-29",
    "status": "expelled",
-   "status_date": "2026-10-29"
+   "status_date": "2026-10-29",
+   "officer_id": 935
   }
  ],
  "石玉钢": [
@@ -6610,7 +7391,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 839
   }
  ],
  "石正露": [
@@ -6619,7 +7401,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 840
   }
  ],
  "付文化": [
@@ -6628,7 +7411,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 936
   }
  ],
  "丛亮": [
@@ -6637,7 +7421,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 578
   }
  ],
  "朱文祥": [
@@ -6646,7 +7431,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 937
   }
  ],
  "朱芝松": [
@@ -6656,7 +7442,8 @@
    "start": "2022-10-23",
    "end": "2025-10-23",
    "status": "expelled",
-   "status_date": "2025-10-23"
+   "status_date": "2025-10-23",
+   "officer_id": 841
   }
  ],
  "朱鹤新": [
@@ -6665,7 +7452,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 497
   }
  ],
  "刘仲华": [
@@ -6674,7 +7462,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 938
   }
  ],
  "刘洪建": [
@@ -6683,7 +7472,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 842
   }
  ],
  "刘桂平": [
@@ -6692,7 +7482,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 843
   }
  ],
  "刘烈宏": [
@@ -6701,7 +7492,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 490
   }
  ],
  "刘敬桢": [
@@ -6710,7 +7502,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 939
   }
  ],
  "汤广福": [
@@ -6719,7 +7512,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 844
   }
  ],
  "安伟": [
@@ -6728,7 +7522,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 940
   }
  ],
  "农生文": [
@@ -6737,7 +7532,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 941
   }
  ],
  "孙向东": [
@@ -6746,7 +7542,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 845
   }
  ],
  "孙金明": [
@@ -6756,7 +7553,8 @@
    "start": "2022-10-23",
    "end": "2024-07-18",
    "status": "expelled",
-   "status_date": "2024-07-18"
+   "status_date": "2024-07-18",
+   "officer_id": 846
   }
  ],
  "孙梅君": [
@@ -6765,7 +7563,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 847
   }
  ],
  "纪斌": [
@@ -6774,7 +7573,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 848
   }
  ],
  "杜江峰": [
@@ -6783,7 +7583,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 849
   }
  ],
  "李云泽": [
@@ -6793,7 +7594,8 @@
    "start": "2022-10-23",
    "end": "2026-10-29",
    "status": "removed",
-   "status_date": "2026-10-29"
+   "status_date": "2026-10-29",
+   "officer_id": 385
   }
  ],
  "李文堂": [
@@ -6802,7 +7604,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 850
   }
  ],
  "李术才": [
@@ -6811,7 +7614,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 851
   }
  ],
  "李石松": [
@@ -6821,7 +7625,8 @@
    "start": "2022-10-23",
    "end": "2025-10-23",
    "status": "expelled",
-   "status_date": "2025-10-23"
+   "status_date": "2025-10-23",
+   "officer_id": 852
   }
  ],
  "李红军": [
@@ -6830,7 +7635,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 853
   }
  ],
  "李贤玉": [
@@ -6839,7 +7645,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 942
   }
  ],
  "李明俊": [
@@ -6848,7 +7655,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 854
   }
  ],
  "李明清": [
@@ -6857,7 +7665,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 855
   }
  ],
  "李建榕": [
@@ -6866,7 +7675,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 856
   }
  ],
  "李儒新": [
@@ -6875,7 +7685,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 857
   }
  ],
  "杨斌": [
@@ -6884,7 +7695,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 858
   }
  ],
  "杨晋柏": [
@@ -6893,7 +7705,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 859
   }
  ],
  "连茂君": [
@@ -6902,7 +7715,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 860
   }
  ],
  "时光辉": [
@@ -6911,7 +7725,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 861
   }
  ],
  "吴浩": [
@@ -6920,7 +7735,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 862
   }
  ],
  "吴清": [
@@ -6929,7 +7745,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 386
   }
  ],
  "吴强": [
@@ -6938,7 +7755,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 863
   }
  ],
  "吴孔明": [
@@ -6947,7 +7765,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 864
   }
  ],
  "吴俊宝": [
@@ -6956,7 +7775,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 865
   }
  ],
  "吴胜华": [
@@ -6966,7 +7786,8 @@
    "start": "2022-10-23",
    "end": "2026-10-29",
    "status": "expelled",
-   "status_date": "2026-10-29"
+   "status_date": "2026-10-29",
+   "officer_id": 866
   }
  ],
  "吴朝晖": [
@@ -6975,7 +7796,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 867
   }
  ],
  "邱勇": [
@@ -6984,7 +7806,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 943
   }
  ],
  "何雅玲": [
@@ -6993,7 +7816,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 868
   }
  ],
  "谷澍": [
@@ -7002,7 +7826,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 944
   }
  ],
  "沈莹": [
@@ -7011,7 +7836,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 945
   }
  ],
  "沈丹阳": [
@@ -7020,7 +7846,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 869
   }
  ],
  "张伟": [
@@ -7029,7 +7856,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 946
   }
  ],
  "张政": [
@@ -7038,7 +7866,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 947
   }
  ],
  "张凤中": [
@@ -7048,7 +7877,8 @@
    "start": "2022-10-23",
    "end": "2025-10-23",
    "status": "expelled",
-   "status_date": "2025-10-23"
+   "status_date": "2025-10-23",
+   "officer_id": 870
   }
  ],
  "张文兵": [
@@ -7057,7 +7887,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 871
   }
  ],
  "张安顺": [
@@ -7066,7 +7897,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 872
   }
  ],
  "张忠阳": [
@@ -7076,7 +7908,8 @@
    "start": "2022-10-23",
    "end": "2026-10-29",
    "status": "expelled",
-   "status_date": "2026-10-29"
+   "status_date": "2026-10-29",
+   "officer_id": 873
   }
  ],
  "张金良": [
@@ -7085,7 +7918,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 874
   }
  ],
  "张荣桥": [
@@ -7094,7 +7928,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 875
   }
  ],
  "张超超": [
@@ -7103,7 +7938,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 876
   }
  ],
  "张智刚": [
@@ -7112,7 +7948,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 877
   }
  ],
  "陈杰": [
@@ -7121,7 +7958,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 948
   }
  ],
  "陈宏敏": [
@@ -7130,7 +7968,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 949
   }
  ],
  "陈建文": [
@@ -7139,7 +7978,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 878
   }
  ],
  "陈瑞峰": [
@@ -7148,7 +7988,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 879
   }
  ],
  "杭义洪": [
@@ -7157,7 +7998,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 880
   }
  ],
  "罗强": [
@@ -7166,7 +8008,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 881
   }
  ],
  "金东寒": [
@@ -7176,7 +8019,8 @@
    "start": "2022-10-23",
    "end": "2026-10-29",
    "status": "expelled",
-   "status_date": "2026-10-29"
+   "status_date": "2026-10-29",
+   "officer_id": 882
   }
  ],
  "周志鑫": [
@@ -7185,7 +8029,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 883
   }
  ],
  "周建国": [
@@ -7194,7 +8039,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 950
   }
  ],
  "郑学选": [
@@ -7203,7 +8049,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 884
   }
  ],
  "赵东": [
@@ -7212,7 +8059,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 885
   }
  ],
  "姜辉": [
@@ -7221,7 +8069,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 886
   }
  ],
  "姜国平": [
@@ -7230,7 +8079,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 887
   }
  ],
  "洪庆": [
@@ -7239,7 +8089,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 888
   }
  ],
  "祖力亚提·司马义": [
@@ -7248,7 +8099,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 889
   }
  ],
  "费东斌": [
@@ -7258,7 +8110,8 @@
    "start": "2022-10-23",
    "end": "2026-10-29",
    "status": "expelled",
-   "status_date": "2026-10-29"
+   "status_date": "2026-10-29",
+   "officer_id": 890
   }
  ],
  "费高云": [
@@ -7269,7 +8122,8 @@
    "end": null,
    "status": "under_investigation",
    "status_date": "2026-05-06",
-   "review_date": "2026-05-06"
+   "review_date": "2026-05-06",
+   "officer_id": 891
   }
  ],
  "姚林": [
@@ -7278,7 +8132,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 892
   }
  ],
  "袁洁": [
@@ -7288,7 +8143,8 @@
    "start": "2022-10-23",
    "end": "2026-10-29",
    "status": "expelled",
-   "status_date": "2026-10-29"
+   "status_date": "2026-10-29",
+   "officer_id": 951
   }
  ],
  "袁古洁": [
@@ -7297,7 +8153,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 893
   }
  ],
  "夏林茂": [
@@ -7308,7 +8165,8 @@
    "end": null,
    "status": "under_investigation",
    "status_date": "2026-10-22",
-   "review_date": "2026-10-22"
+   "review_date": "2026-10-22",
+   "officer_id": 894
   }
  ],
  "徐留平": [
@@ -7319,7 +8177,8 @@
    "end": null,
    "status": "under_investigation",
    "status_date": "2026-05-23",
-   "review_date": "2026-05-23"
+   "review_date": "2026-05-23",
+   "officer_id": 895
   }
  ],
  "凌焕新": [
@@ -7328,7 +8187,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 896
   }
  ],
  "郭芳": [
@@ -7337,7 +8197,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 897
   }
  ],
  "郭元强": [
@@ -7346,7 +8207,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 898
   }
  ],
  "郭永红": [
@@ -7355,7 +8217,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 899
   }
  ],
  "郭竹学": [
@@ -7364,7 +8227,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 900
   }
  ],
  "黄如": [
@@ -7373,7 +8237,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 952
   }
  ],
  "黄旭聪": [
@@ -7382,7 +8247,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 901
   }
  ],
  "黄志强": [
@@ -7391,7 +8257,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 902
   }
  ],
  "黄路生": [
@@ -7400,7 +8267,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 903
   }
  ],
  "曹淑敏": [
@@ -7409,7 +8277,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 387
   }
  ],
  "龚旗煌": [
@@ -7418,7 +8287,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 904
   }
  ],
  "常进": [
@@ -7427,7 +8297,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 953
   }
  ],
  "崔玉忠": [
@@ -7436,7 +8307,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 905
   }
  ],
  "崔永辉": [
@@ -7445,7 +8317,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 906
   }
  ],
  "康义": [
@@ -7454,7 +8327,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 483
   }
  ],
  "彭佳学": [
@@ -7463,7 +8337,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 907
   }
  ],
  "葛巧红": [
@@ -7472,7 +8347,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 908
   }
  ],
  "董卫民": [
@@ -7481,7 +8357,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 909
   }
  ],
  "韩立明": [
@@ -7490,7 +8367,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 910
   }
  ],
  "覃伟中": [
@@ -7501,7 +8379,8 @@
    "end": null,
    "status": "under_investigation",
    "status_date": "2026-09-21",
-   "review_date": "2026-09-21"
+   "review_date": "2026-09-21",
+   "officer_id": 911
   }
  ],
  "景建峰": [
@@ -7510,7 +8389,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 912
   }
  ],
  "傅爱国": [
@@ -7519,7 +8399,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 913
   }
  ],
  "普布顿珠": [
@@ -7528,7 +8409,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 954
   }
  ],
  "曾益新": [
@@ -7537,7 +8419,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 914
   }
  ],
  "曾赞荣": [
@@ -7546,7 +8429,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 915
   }
  ],
  "温刚": [
@@ -7556,7 +8440,8 @@
    "start": "2022-10-23",
    "end": "2026-10-29",
    "status": "expelled",
-   "status_date": "2026-10-29"
+   "status_date": "2026-10-29",
+   "officer_id": 916
   }
  ],
  "蓝晓": [
@@ -7565,7 +8450,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 917
   }
  ],
  "虞爱华": [
@@ -7574,7 +8460,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 918
   }
  ],
  "窦贤康": [
@@ -7583,7 +8470,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 919
   }
  ],
  "蔡允革": [
@@ -7592,7 +8480,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 920
   }
  ],
  "蔡丽新": [
@@ -7601,7 +8490,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 921
   }
  ],
  "蔡希良": [
@@ -7610,7 +8500,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 922
   }
  ],
  "廖林": [
@@ -7619,7 +8510,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 923
   }
  ],
  "缪建民": [
@@ -7628,7 +8520,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 924
   }
  ],
  "黎湘": [
@@ -7637,7 +8530,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 470
   }
  ],
  "魏文徽": [
@@ -7646,7 +8540,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 925
   }
  ],
  "才让太": [
@@ -7655,7 +8550,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 926
   }
  ],
  "王旭东": [
@@ -7664,7 +8560,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 955
   }
  ],
  "王晓云": [
@@ -7673,7 +8570,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 927
   }
  ],
  "杨发森": [
@@ -7683,7 +8581,8 @@
    "start": "2022-10-23",
    "end": "2025-10-23",
    "status": "expelled",
-   "status_date": "2025-10-23"
+   "status_date": "2025-10-23",
+   "officer_id": 928
   }
  ],
  "肖川": [
@@ -7692,7 +8591,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 956
   }
  ],
  "余剑锋": [
@@ -7702,7 +8602,8 @@
    "start": "2022-10-23",
    "end": "2026-10-29",
    "status": "expelled",
-   "status_date": "2026-10-29"
+   "status_date": "2026-10-29",
+   "officer_id": 929
   }
  ],
  "宋志勇": [
@@ -7711,7 +8612,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 492
   }
  ],
  "宋鱼水": [
@@ -7720,7 +8622,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 930
   }
  ],
  "张晶": [
@@ -7729,7 +8632,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 931
   }
  ],
  "周长奎": [
@@ -7738,7 +8642,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 932
   }
  ],
  "施金通": [
@@ -7747,7 +8652,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 933
   }
  ],
  "王成": [
@@ -7756,7 +8662,8 @@
    "type": "alternate",
    "start": "2022-10-23",
    "end": null,
-   "status": "active"
+   "status": "active",
+   "officer_id": 934
   }
  ]
 }

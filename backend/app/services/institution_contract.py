@@ -16,6 +16,7 @@ def institution_envelope(
     *,
     entity_type: str,
     children: list[dict[str, Any]] | None = None,
+    history_available: bool = True,
 ) -> dict[str, Any]:
     if entity_type not in ENTITY_TYPES:
         raise ValueError(f"unsupported entity_type: {entity_type}")
@@ -32,7 +33,7 @@ def institution_envelope(
         {
             "key": "history",
             "label": "机构沿革",
-            "available": bool(body.get("history")),
+            "available": bool(body.get("history")) and history_available,
         },
         {
             "key": "roster",

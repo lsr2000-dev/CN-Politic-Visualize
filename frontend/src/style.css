@@ -6,6 +6,36 @@
   color-scheme: dark;
   --surface: 13 17 23;
   --line: 255 255 255;
+  --chart-text: #e8e0cd;
+  --chart-muted: #adbfce;
+  --chart-line: #354659;
+  --chart-accent: #83d7be;
+  --chart-gold: #efbf77;
+  --chart-loss: #e58c7c;
+  --chart-highlight: #153330;
+  --chart-note: 12px;
+  --chart-body: 14px;
+}
+
+.chart-surface {
+  font-variant-numeric: tabular-nums;
+}
+.chart-surface :is(button,a,[tabindex]):focus-visible {
+  outline: 2px solid var(--chart-accent);
+  outline-offset: -2px;
+}
+.chart-preview {
+  background: linear-gradient(105deg,#132531,#111b26);
+  border: 1px solid #324956;
+  border-radius: 12px;
+  color: var(--chart-muted);
+  font-size: var(--chart-body);
+  line-height: 1.65;
+}
+.chart-hint {
+  font-size: var(--chart-note);
+  color: var(--chart-muted);
+  line-height: 1.6;
 }
 
 html,
@@ -216,6 +246,90 @@ body {
 
 .rise {
   animation: rise 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Source citations are annotations: compact, muted and collapsed by default. */
+.source-note {
+  display: block;
+  margin-top: 4px;
+  color: rgba(173, 191, 206, 0.72);
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 1.55;
+}
+.source-note-inline {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px;
+  margin-top: 3px;
+  color: rgba(173, 191, 206, 0.72);
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 1.55;
+}
+.source-note > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  width: fit-content;
+  cursor: pointer;
+  list-style: none;
+  color: rgba(173, 191, 206, 0.72);
+  font-size: 10px;
+  line-height: 1.5;
+}
+.source-note > summary::-webkit-details-marker {
+  display: none;
+}
+.source-note > summary::before {
+  content: "▸";
+  font-size: 9px;
+  opacity: 0.65;
+}
+.source-note[open] > summary::before {
+  content: "▾";
+}
+.source-note > summary:hover {
+  color: #dbe7e4;
+}
+.source-note-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 14px;
+  height: 14px;
+  padding: 0 3px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 3px;
+  color: rgba(232, 224, 205, 0.62);
+  font-size: 8px;
+  line-height: 1;
+  letter-spacing: 0.04em;
+}
+.source-note-body {
+  margin: 4px 0 0 4px;
+  padding: 2px 0 2px 8px;
+  border-left: 1px solid rgba(255, 255, 255, 0.1);
+}
+.source-note-row {
+  padding: 2px 0;
+}
+.source-note-link {
+  color: #c3d4ce;
+  text-decoration: underline;
+  text-decoration-color: rgba(195, 212, 206, 0.32);
+  text-underline-offset: 2px;
+}
+.source-note-link:hover {
+  color: #e8f1ee;
+}
+.source-note-meta {
+  color: rgba(173, 191, 206, 0.6);
+  font-size: 9px;
+}
+.source-note-warn {
+  color: #d7b06a;
 }
 
 @media (prefers-reduced-motion: reduce) {

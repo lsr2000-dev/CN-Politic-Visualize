@@ -28,19 +28,6 @@ export function highestCommitteeRole(
   return [...committee].sort((a, b) => COMMITTEE_ORDER[a.role] - COMMITTEE_ORDER[b.role])[0];
 }
 
-/** 政治局委员为副国级，政治局常委为正国级。 */
-export function partyRankLevel(
-  roles: CentralPartyRole[] | null | undefined,
-): "national_leader" | "vice_national_leader" | null {
-  if ((roles ?? []).some((r) => r.role === "politburo_standing")) return "national_leader";
-  if ((roles ?? []).some((r) => r.role === "military_chair")) return "national_leader";
-  if ((roles ?? []).some((r) => r.role === "politburo_member")) return "vice_national_leader";
-  if ((roles ?? []).some((r) => r.role === "secretariat_member")) return "vice_national_leader";
-  if ((roles ?? []).some((r) => r.role === "discipline_secretary")) return "vice_national_leader";
-  if ((roles ?? []).some((r) => MILITARY_ROLES.has(r.role))) return "vice_national_leader";
-  return null;
-}
-
 /**
  * 只显示最高层级的中央委员会/政治局身份；书记处书记不在这条层级链中，
  * 因此始终作为独立身份保留（除非当前就在书记处节点内部）。

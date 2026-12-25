@@ -8,6 +8,7 @@ const tone = computed(() => {
   if (!props.committee) return "";
   if (props.committee.status === "expelled") return "border-vermilion/70 text-vermilion-bright bg-vermilion/10";
   if (props.committee.status === "active") return "border-gold/45 text-gold bg-gold/[0.08]";
+  if (props.committee.status === "review_pending") return "border-gold/45 text-gold bg-gold/[0.08]";
   return "border-white/15 text-paper-faint bg-white/[0.03]";
 });
 const displayLabel = computed(() => props.committee?.label ?? "");

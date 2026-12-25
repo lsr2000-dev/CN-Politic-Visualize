@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import hashlib
+import json
 from datetime import date
 from typing import Annotated
 
@@ -25,12 +26,37 @@ from ..schemas import (
     SnapshotResponse,
 )
 from ..services.query import NotFoundError, QueryService
-from ..services.central import CENTRAL_START, central_service
+from ..services.central import CENTRAL_START, DATASET, central_service
+from ..services.quality import quality_page, quality_report
+from ..services.quality_term20 import term20_report
+from ..services.temporal_diff import temporal_diff
+from ..temporal.membership import START, END, TERM_COVERAGE_START
+from ..temporal.model import SCOPE
 from ..services.institution_contract import child_summary, institution_envelope
+from .temporal import router as temporal_router
 
 router = APIRouter()
+router.include_router(temporal_router)
 
 MIN_DATE = date(2012, 11, 8)
+
+
+@router.get("/quality")
+def get_quality(
+    page: int | None = Query(None, ge=1),
+    page_size: int | None = Query(None, ge=1, le=200),
+    group: str = "",
+    term: int = 0,
+    region: str = "",
+    issue: str = "",
+    search: str = "",
+    source: int | None = Query(None, ge=1),
+):
+    data = json.loads(DATASET.read_text(encoding="utf-8"))
+    if page is None and page_size is None:
+        return quality_report(data)
+    return quality_page(data, group=group, term=term, region=region, issue=issue,
+                        search=search, source=source, page=page or 1, page_size=page_size or 30)
 
 
 def get_service(request: Request) -> QueryService:
@@ -38,6 +64,42 @@ def get_service(request: Request) -> QueryService:
 
 
 Service = Annotated[QueryService, Depends(get_service)]
+
+
+@router.get("/temporal/diff")
+def get_temporal_diff(
+    before: date,
+    after: date,
+    service: Service,
+    dataset_version: str | None = None,
+):
+    if not (TERM_COVERAGE_START <= before.isoformat() < after.isoformat() <= END):
+        raise HTTPException(422, detail={"code": "outside_temporal_coverage",
+                                         "coverage_start": TERM_COVERAGE_START, "coverage_end": END})
+    index = central_service.temporal()
+    if index is None:
+        raise HTTPException(503, detail={"code": "temporal_model_unavailable"})
+    if dataset_version is not None and dataset_version != index.version:
+        raise HTTPException(409, detail={"code": "dataset_version_mismatch", "current": index.version})
+    service.repo.reload_if_changed()
+    return temporal_diff(index, service, before.isoformat(), after.isoformat())
+
+
+@router.get("/quality/term20")
+def get_term20_quality(service: Service, as_of: date = date.fromisoformat(END)) -> dict:
+    if not START <= as_of.isoformat() <= END:
+        raise HTTPException(422, detail={"code": "outside_temporal_coverage"})
+    version = DATASET.stat().st_mtime_ns
+    index = central_service.temporal()
+    if index is None:
+        raise HTTPException(503, detail={"code": "temporal_model_unavailable"})
+    service.repo.reload_if_changed()
+    if getattr(service.repo, "dataset_version", None) != version:
+        raise HTTPException(409, detail={"code": "dataset_version_mismatch"})
+    report = term20_report(index, central_service, service, as_of)
+    if DATASET.stat().st_mtime_ns != version:
+        raise HTTPException(409, detail={"code": "dataset_version_mismatch"})
+    return report
 
 
 def _ensure_day(day: date) -> date:
@@ -109,7 +171,7 @@ def central_org(
     day: Annotated[date | None, Query(alias="date")] = None,
 ):
     day = _central_day(day or date(2026, 10, 29))
-    if team not in {"party", "congress", "government", "cppcc", "other"}:
+    if team not in {"party", "congress", "president", "government", "military", "cppcc", "other"}:
         raise HTTPException(status_code=422, detail={"code": "bad_team", "message": "未知中央板块"})
     return _ok(central_service.org(team, day), request, response, "miss")
 
@@ -122,7 +184,7 @@ def central_snapshot(
     day: Annotated[date | None, Query(alias="date")] = None,
 ):
     day = _central_day(day or date(2026, 10, 29))
-    if team not in {"party", "congress", "government", "cppcc", "other"}:
+    if team not in {"party", "congress", "president", "government", "military", "cppcc", "other"}:
         raise HTTPException(status_code=422, detail={"code": "bad_team", "message": "未知中央板块"})
     payload = {
         "team": team,
@@ -164,7 +226,12 @@ def institution_detail(
         if item.get("parent_id") == inst_id
     ]
     return _ok(
-        institution_envelope(payload, entity_type="central", children=children),
+        institution_envelope(
+            payload,
+            entity_type="central",
+            children=children,
+            history_available=TERM_COVERAGE_START <= day.isoformat() <= END,
+        ),
         request,
         response,
         "miss",
@@ -188,20 +255,29 @@ def central_institution(
 def central_committee(
     request: Request,
     response: Response,
-    name: str = Query(...),
+    officer_id: Annotated[int | None, Query(gt=0)] = None,
+    name: Annotated[str | None, Query(min_length=1)] = None,
     day: Annotated[date | None, Query(alias="date")] = None,
 ):
     # 中央机构图从二十大开始，但中央委员身份要覆盖十八/十九/二十届，
     # 因此这里只受全局时间轴下限约束。
     day = _ensure_day(day or date(2026, 10, 29))
-    return _ok({"name": name, "as_of": day.isoformat(),
-                "committee": central_service.committee(name, day),
-                "party_roles": central_service.party_roles_for(name)},
+    if (officer_id is None) == (name is None):
+        raise HTTPException(422, "请提供 officer_id 或姓名中的一项")
+    matches = central_service.lookup_people(officer_id, name)
+    if not matches:
+        raise HTTPException(404, "未找到人员")
+    if len(matches) > 1:
+        raise HTTPException(409, "存在同名人员，请使用 officer_id 查询")
+    person = matches[0]
+    return _ok({"officer_id": person["id"], "name": person["name"], "as_of": day.isoformat(),
+                "committee": central_service.committee(person["id"], day),
+                "party_roles": central_service.party_roles_for(person["id"])},
                request, response, "miss")
 
 @router.get("/meta/vocabulary", tags=["meta"], summary="统一标识词汇表")
 def get_vocabulary(request: Request, response: Response):
-    return _ok(VOCABULARY, request, response, "miss")
+    return _ok({**VOCABULARY, "temporal_scope": SCOPE}, request, response, "miss")
 
 
 @router.get("/meta", response_model=MetaResponse, tags=["meta"], summary="数据集元信息")
@@ -329,7 +405,9 @@ def search_officers(
     limit: int = Query(20, ge=1, le=50),
 ):
     payload = service.search_officers(q, limit)
-    return _ok(payload, request, response, "MISS")
+    result = _ok(payload, request, response, "MISS")
+    result.headers["X-Total-Count"] = str(service.count_officers(q))
+    return result
 
 
 @router.get("/directory", response_model=DirectoryResponse, tags=["directory"],
@@ -341,7 +419,7 @@ def directory(
     q: str = Query("", max_length=64),
     region: str | None = Query(None, description="省级行政区划代码"),
     category: str | None = Query(None, pattern="^(party|congress|government|cppcc|other)$"),
-    status: str | None = Query(None, pattern="^(active|retired|under_investigation|expelled|deceased|left|unknown)$"),
+    status: str | None = Query(None, pattern="^(active|retired|under_investigation|expelled|deceased|left|unknown|review_pending)$"),
     rank: str | None = Query(None, description="行政级别 key"),
     as_of: date | None = Query(None, alias="date"),
     page: int = Query(1, ge=1),

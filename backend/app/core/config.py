@@ -4,6 +4,7 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Literal
 
+from pydantic import SecretStr
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 BASE_DIR = Path(__file__).resolve().parents[2]
@@ -21,6 +22,7 @@ class Settings(BaseSettings):
     # json: 内置样例数据（零依赖启动）；postgres: 生产数据源
     data_mode: Literal["json", "postgres"] = "json"
     dataset_path: Path = BASE_DIR / "app" / "data" / "dataset.json"
+    maintenance_token: SecretStr | None = None
     database_url: str = "postgresql+psycopg://polvis:polvis@localhost:5432/polvis"
 
     redis_url: str | None = None

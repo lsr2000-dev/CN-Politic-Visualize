@@ -1,10 +1,13 @@
 from __future__ import annotations
 
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from datetime import date, timedelta
 from typing import Any
 
 from .core.vocabulary import PERSON_STATUS, RANKS
+from .temporal.membership import START, END
+from .temporal.time_rules import state
+from .temporal.versions import active, display_version
 
 CATEGORY_META: dict[str, dict[str, Any]] = {
     "party": {"label": "党委", "order": 1, "accent": "#c0392b"},
@@ -60,6 +63,12 @@ class Officer:
     degree: str | None = None
     school: str | None = None
     bio: str | None = None
+    birth_month: int | None = None
+    birth_year_verified: bool = False
+    profile_evidence: list[dict[str, Any]] = field(default_factory=list)
+    aliases: list[str] = field(default_factory=list)
+    party_join_date_precision: str | None = None
+    work_start_date_precision: str | None = None
     portrait_url: str | None = None
     is_deceased: bool = False
 
@@ -101,6 +110,31 @@ class Tenure:
     def is_incumbent(self) -> bool:
         return self.end_date is None
 
+    def status_at(self, day: date) -> str:
+        stamp = day.isoformat()
+        if START <= stamp <= END and "period" in self.extra:
+            status = state(self.extra["period"], stamp)
+            if status == "active" and not active(self.extra["versions"], stamp):
+                if self.extra.get("regional"):
+                    return "future" if stamp < self.extra["versions"][0]["start_date"] else "ended"
+                return "uncertain"
+            return status
+        if self.start_date > day:
+            return "future"
+        return "ended" if self.end_date and self.end_date < day else "active"
+
+    def at_date(self, day: date) -> Tenure:
+        stamp = day.isoformat()
+        if not START <= stamp <= END:
+            return self
+        version = display_version(self.extra.get("versions", []), stamp)
+        if not version or not version.get("change_ids"):
+            return self
+        return replace(self, title=version["title"], rank_level=version["rank_level"],
+                       region_code=version.get("region_code"), region_name=version.get("region_name"),
+                       region_short_name=version.get("region_short_name"),
+                       category=version.get("category", self.category), org_name=version.get("org_name"))
+
     def duration_days(self, as_of: date) -> int:
         """Days served as of a given date.
 
@@ -137,6 +171,9 @@ class OfficerEvent:
     source_url: str | None = None
     source_title: str | None = None
     verified: bool = False
+    source_id: int | None = None
+    source_locator: str | None = None
+    investigation: dict[str, Any] | None = None
 
 
 def parse_date(value: str | date | None) -> date | None:

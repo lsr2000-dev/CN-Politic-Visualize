@@ -93,7 +93,7 @@ const categoryLabels: Record<string, string> = {
   <section class="overflow-hidden rounded-xl border border-white/[0.07] bg-white/[0.015]">
     <div class="flex flex-wrap items-end justify-between gap-2 border-b border-white/[0.06] px-4 py-3">
       <div>
-        <div class="label-eyebrow">SEAT TURNOVER</div>
+        <div class="label-eyebrow">席位更替</div>
         <h3 class="mt-1 font-display text-[15px] tracking-wide text-paper">四套班子席位更替</h3>
       </div>
       <span class="text-[9px] tabular-nums tracking-wider text-paper-faint">

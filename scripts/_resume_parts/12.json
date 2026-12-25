@@ -1,0 +1,115 @@
+{
+  "officer_id": 12,
+  "source_url": "http://renshi.people.com.cn/n1/2017/0527/c139617-29303770-2.html",
+  "source_publisher": "人民网（天津日报）",
+  "entries": [
+    {
+      "kind": "work",
+      "reported_text": "陕西省西安市旅游供应公司干部",
+      "start_date": "1981-07-01",
+      "start_precision": "month",
+      "end_date": "1982-09-30",
+      "end_precision": "month",
+      "locator": "简历 1981 至 1982 段"
+    },
+    {
+      "kind": "education",
+      "reported_text": "陕西省财贸管理干部学院贸易经济系企业管理专业学习",
+      "start_date": "1982-09-01",
+      "start_precision": "month",
+      "end_date": "1984-07-31",
+      "end_precision": "month",
+      "locator": "简历 1982 至 1984 段"
+    },
+    {
+      "kind": "work",
+      "reported_text": "陕西省西安市政府财贸办综合业务处、市委财贸部政策检查处干部、副主任科员；西安市委办公厅秘书处秘书（副处级）；西安市工商行政管理局政研室主任、政策法规处处长",
+      "start_date": "1984-07-01",
+      "start_precision": "month",
+      "end_date": "1991-07-31",
+      "end_precision": "month",
+      "locator": "简历 1984 至 1991 段"
+    },
+    {
+      "kind": "work",
+      "reported_text": "陕西省西安市工商行政管理局副局长、党组成员，党委副书记、局长",
+      "start_date": "1991-07-01",
+      "start_precision": "month",
+      "end_date": "1998-02-28",
+      "end_precision": "month",
+      "locator": "简历 1991 至 1998 段"
+    },
+    {
+      "kind": "work",
+      "reported_text": "陕西省工商行政管理局局长、党组书记",
+      "start_date": "1998-02-01",
+      "start_precision": "month",
+      "end_date": "2001-01-31",
+      "end_precision": "month",
+      "locator": "简历 1998 至 2001 段"
+    },
+    {
+      "kind": "education",
+      "reported_text": "西安交通大学应用经济学专业在职学习，获经济学硕士学位",
+      "start_date": "1999-09-01",
+      "start_precision": "month",
+      "end_date": "2001-07-31",
+      "end_precision": "month",
+      "locator": "简历 1999 至 2001 段"
+    },
+    {
+      "kind": "work",
+      "reported_text": "陕西省渭南市委副书记、市长、市政府党组书记",
+      "start_date": "2001-01-01",
+      "start_precision": "month",
+      "end_date": "2003-01-31",
+      "end_precision": "month",
+      "locator": "简历 2001 至 2003 段"
+    },
+    {
+      "kind": "work",
+      "reported_text": "陕西省铜川市委书记",
+      "start_date": "2003-01-01",
+      "start_precision": "month",
+      "end_date": "2004-07-31",
+      "end_precision": "month",
+      "locator": "简历 2003 至 2004 段"
+    },
+    {
+      "kind": "work",
+      "reported_text": "国家工商行政管理总局副局长、党组成员",
+      "start_date": "2004-07-01",
+      "start_precision": "month",
+      "end_date": "2013-04-30",
+      "end_precision": "month",
+      "locator": "简历 2004 至 2013 段"
+    },
+    {
+      "kind": "work",
+      "reported_text": "天津市委副书记、市长、市政府党组书记（2013年4月任市委副书记，2016年9月任代市长，2016年11月任市长）",
+      "start_date": "2013-04-01",
+      "start_precision": "month",
+      "end_date": "2017-12-31",
+      "end_precision": "month",
+      "locator": "简历 2013 至 2016 段"
+    },
+    {
+      "kind": "work",
+      "reported_text": "河北省委书记（2018年1月起兼任河北省人大常委会主任）",
+      "start_date": "2017-10-01",
+      "start_precision": "month",
+      "end_date": "2022-04-30",
+      "end_precision": "month",
+      "locator": "新华网 2017-10-28 与 2022-04-22 任免"
+    },
+    {
+      "kind": "work",
+      "reported_text": "十四届全国政协副主席兼秘书长",
+      "start_date": "2023-03-10",
+      "start_precision": "day",
+      "end_date": null,
+      "end_precision": null,
+      "locator": "新华社 2023-03-11 简历 现任职务"
+    }
+  ]
+}

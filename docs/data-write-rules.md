@@ -1,5 +1,13 @@
 # 数据写入与架构规则 v1.0
 
+> **状态**：活动（规则基线）  
+> **审阅日期**：2026-12-25。当前基线数字见 [status.md](status.md)，文档入口见 [README.md](README.md)。
+
+> **2026-12-22 开发说明**：本文件仍是人物、机构、岗位、任职、身份与来源的基础写入规则。
+> 二十届时态试点、简历条目、字段级证据、维护后台和回滚流程见
+> [统一数据模型](unified-data-model.md)、[二十届执行计划](term20-execution-plan.md)和
+> [二十届维护说明](term20-maintenance.md)。历史数据写入不得绕过这些规则。
+
 本规则是项目的数据写入、导入、迁移和发布基线。  
 `AGENTS.md` 是摘要，本文件是完整说明。
 
@@ -81,7 +89,7 @@ cd ../frontend && pnpm build
 
 - `organization.id` 稳定。
 - 改名不换 ID。
-- 撤并保留 ID，设置 `valid_to`、`status`、`successor_id`。
+- 撤并保留 ID，设置 `valid_to`、`status`；继承/拆分关系写入 `temporal.successions`（机构对象当前没有 `successor_id` 字段）。
 
 ## 5. 时间与任期
 
@@ -108,10 +116,10 @@ is_plural
 - 禁止使用开幕日作为 `TIMELINE_EVENTS` 的 `date`。
 - 新节点必须记录完整会期，并在描述中写明“闭幕”。
 - 中央领导机构换届必须在大会一中全会闭幕日之后；二十届领导机构任期自 `2022-10-23` 起算。
-- 中央机构侧栏届次按钮必须指向一中全会闭幕日：十八届 `2012-11-15`、十九届 `2017-10-25`、二十届 `2022-10-23`。
+- 中央机构届次按系统编号，映射与锚点统一取自统一词汇表的 `central_term_series` / `central_team_terms`：中共中央、中央军委为十八/十九/二十届（一中全会闭幕日 `2012-11-15`、`2017-10-25`、`2022-10-23`）；全国人大、国务院、国家主席系统为本系统十二/十三/十四届（全国人大一次会议闭幕日 `2013-03-17`、`2018-03-20`、`2023-03-13`）；全国政协为本系统十二/十三/十四届（`2013-03-11`、`2018-03-16`、`2023-03-12`）。页面与服务不得另写一套中文届次映射。
 - 中央机构详情在任一历史时点必须保留尚未到任的任职记录，但标记 `尚未到任`，并使用虚线/低透明度 UI 与在任记录区分；在任时长截至当前时间节点。
 - 任职起止日期必须显示数据中的明确日期，不得因时间轴切换而改成“至今”或未来日期；只有缺失结束日期时才显示“至今”。
-- 例如：二十大 2022-10-16 开幕、10-22 闭幕，系统节点为 `2022-10-22`。
+- 党代会节点当前不加入时间轴；若未来规则调整允许加入，也只能使用闭幕日（例如二十大 2022-10-16 开幕、10-22 闭幕，节点只能取 `2022-10-22`），不得使用开幕日。
 
 ## 6. 新增人员
 
@@ -140,40 +148,36 @@ id, slug, name, birth_year, native_place
 
 ## 7. 新增岗位
 
-岗位必须包含：
+当前 JSON `positions` 实际字段：
 
 ```text
-id
-organization_id
-code
-title
-full_title
-position_uid
-position_kind
-rank
+id, title, position_uid, category, rank, rank_level, team_group
+is_singular, is_leader, seat_key/code
+region_code（省级）或 organization_id（中央/机构）
+full_title, org_name（可选）
+```
+
+必填约束（以 `scripts/validate_schema.py` 为准）：
+
+- `id`、`title`、`position_uid` 必填，`position_uid` 唯一；
+- `region_code` 与 `organization_id` 至少一项存在；
+- `code` 与 `seat_key` 至少一项存在；
+- 岗位改名不换 `position_uid`；标题变化通过显示标题/别名/`position_equivalences` 处理。
+
+以下为设计/规划字段，**当前 JSON 未落地**（其中 `valid_from`、`valid_to`、`parent_position_id` 仅存在于旧 SQL DDL），不得当作现有必填字段：
+
+```text
+position_kind: leadership_singleton / leadership_collective / functional / committee_membership / honorary
 is_principal
-is_plural
 valid_from
 valid_to
 display_order
+parent_position_id
 ```
 
-`position_kind`：
-
-```text
-leadership_singleton
-leadership_collective
-functional
-committee_membership
-honorary
-```
-
-规则：
-
+- `is_plural` 属于任职 `tenures` 的多成员标记，不在 `positions` 上；SQL 的岗位侧字段是 `is_singular`。
 - 一个完整岗位一个 UID。
-- 岗位改名不换 UID。
-- 标题变化通过别名/显示标题处理。
-- 一个机构两块牌子只建一个岗位。
+- 一个机构两块牌子只建一个机构，用别名或 `position_equivalences` 表达。
 
 ## 8. 新增任职
 
@@ -220,47 +224,44 @@ source
 
 ## 10. 机构
 
-机构必须包含：
+当前 JSON 机构记录分两类，均以 `id`、`name`、`team`、`institution_type`、`verification_status` 为基本字段：
+
+- 中央/机构节点常用：`parent_id`、`group_type`、`short_name`、`aliases`、`institution_rank`、`level`、`sort_order`、`status`、`valid_from`、`valid_to`、`source_id`/`source_ids`；
+- 省级组织节点常用：`scope`、`region_code`、`party_organization` 等；当前省级节点可缺 `valid_from`、`valid_to`、`status`。
+
+以下为尚未落地的设计字段，不得当作现有必填字段：
 
 ```text
-id
-parent_id
-team
 category
-name
-short_name
 rank
-valid_from
-valid_to
-status
+successor_id
 ```
 
 规则：
 
 - 改名不换 ID；
-- 撤并保留 ID；
+- 撤并保留 ID 并设置生命周期/状态；继承或拆分的职能写入 `temporal.successions`，关系写入 `temporal.organization_relations`；
 - 未成立前不得有任职；
-- 一个机构两块牌子只建一个机构；
+- 一个机构两块牌子只建一个机构，用别名表达；
 - 合署办公明确主机构和别名；
 - 禁止重复建节点。
 
 ## 11. 信源
 
-信源等级：
+当前 `sources.source_type` 取值为 `official`、`official_media`、`curated`、`media`、`unverified`；`sources.confidence` 取值为 `verified`、`provisional`。对应规则档位：
 
-```text
-A official
-B official_media
-C wikipedia
-D unverified
-```
+| 档位 | source_type | 规则 |
+| --- | --- | --- |
+| A | `official` | 官方来源；可作任职依据与最终确认 |
+| B | `official_media` | 官方媒体；可作依据，建议与 A 交叉核对 |
+| C | `media` / `curated` | 商业媒体、转载或演示整理；只作线索，默认 `provisional`；`curated` 目前仅用于演示数据集基础来源 |
+| D | `unverified` | 未核验；不进入正式统计 |
 
 规则：
 
-- A/B 可 `verified=true`；
-- C 默认 provisional；
-- D 不进入正式统计；
-- Wikipedia 只作线索，必须找原始官方来源；
+- `verified=true` 必须同时满足：`source_type` 为 `official` 或 `official_media`、`confidence=verified`、URL 为 `https://`（由 `validate_dataset.py` 强制）；
+- Wikipedia 只作线索，不作为 `source_type`，不得支撑 `verified=true`，必须回溯官方/官方媒体原始来源；
+- `sources.archive_url` 尚未落地，链接失效时先补新来源或记录说明；
 - 修改任期保留旧源。
 
 禁止编造任职、日期、出生年、籍贯。
@@ -287,7 +288,8 @@ mtime 变化
 
 ```text
 X-Data-Version
-Cache-Control: no-cache
+Cache-Control: no-cache, max-age=0, must-revalidate
+ETag / If-None-Match
 ```
 
 验收接口：
@@ -393,27 +395,13 @@ import 后手改中央岗位
 
 ## 17. 当前基线
 
-```text
-816 名官员
-357 个岗位
-1527 条任职
-160 条党内身份
-260 个中央机构节点
-```
-
-校验：
+当前数量、覆盖率、质量与测试结果统一维护在 [status.md](status.md)，本文不再复制易变数字。写入完成后至少确认：
 
 ```text
-0 个结构问题
-0 个任期重叠
-0 个 position_uid 缺失
-0 个 position_uid 重复
-```
-
-测试：
-
-```text
-35 passed
+validate_all.py：0 个结构问题
+任期无重叠、position_uid 无缺失/重复
+backend pytest 与 frontend test/build 全部通过
+check_term20.py docs/term20-current.json 通过
 ```
 
 规则变更必须更新本文件与 `AGENTS.md`，并经过测试与评审。

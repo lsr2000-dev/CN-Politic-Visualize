@@ -1,48 +1,33 @@
 <script setup lang="ts">
-import { onMounted, watch } from "vue";
-import { useDebounceFn } from "@vueuse/core";
+import { defineAsyncComponent, onMounted } from "vue";
 import AppHeader from "./components/AppHeader.vue";
 import MapStage from "./components/MapStage.vue";
 import TimelineScrubber from "./components/TimelineScrubber.vue";
 import DetailPanel from "./components/DetailPanel.vue";
 import SearchPalette from "./components/SearchPalette.vue";
 import HelpDialog from "./components/HelpDialog.vue";
-import OfficerDrawer from "./components/OfficerDrawer.vue";
-import SeatDrawer from "./components/SeatDrawer.vue";
-import CompareOverlay from "./components/CompareOverlay.vue";
-import DirectoryView from "./components/DirectoryView.vue";
+import FeedbackDialog from "./components/FeedbackDialog.vue";
+const DetailDrawer = defineAsyncComponent(() => import("./components/DetailDrawer.vue"));
+const QualityCenter = defineAsyncComponent(() => import("./components/QualityCenter.vue"));
+const OrganizationGraph = defineAsyncComponent(() => import("./components/OrganizationGraph.vue"));
+const CommitteeEvolution = defineAsyncComponent(() => import("./components/CommitteeEvolution.vue"));
+const CompareOverlay = defineAsyncComponent(() => import("./components/CompareOverlay.vue"));
+const TemporalDiff = defineAsyncComponent(() => import("./components/TemporalDiff.vue"));
+const DirectoryView = defineAsyncComponent(() => import("./components/DirectoryView.vue"));
 import CentralPinnedBar from "./components/central/CentralPinnedBar.vue";
 import { useAppStore, useOfficerStore } from "./stores/app";
-import { useTimelineStore } from "./stores/timeline";
+import { useMapStore } from "./stores/map";
 import { useSnapshotSync } from "./composables/useSnapshotSync";
 import { useKeyboardShortcuts } from "./composables/useKeyboardShortcuts";
 import { useUrlState } from "./composables/useUrlState";
 
 const app = useAppStore();
-const timeline = useTimelineStore();
 const officer = useOfficerStore();
+const map = useMapStore();
 
 useSnapshotSync();
 useKeyboardShortcuts();
 useUrlState();
-
-const refreshProfile = useDebounceFn((date: string) => {
-  if (officer.activeOfficerId !== null) void officer.refreshProfile(date);
-}, 620);
-
-const refreshSeat = useDebounceFn((date: string) => {
-  if (officer.activeSeat) {
-    void officer.openSeat(officer.activeSeat, date);
-  }
-}, 620);
-
-watch(
-  () => timeline.currentDate,
-  (date) => {
-    refreshProfile(date);
-    refreshSeat(date);
-  },
-);
 
 onMounted(() => {
   void app.bootstrap();
@@ -59,8 +44,8 @@ function retry(): void {
   <div class="flex h-full flex-col">
     <AppHeader />
 
-    <main class="relative flex min-h-0 flex-1">
-      <section class="relative min-w-0 flex-1">
+    <main class="relative isolate flex min-h-0 flex-1" :inert="app.directoryOpen">
+      <section class="relative flex min-w-0 flex-1 flex-col">
         <MapStage />
         <TimelineScrubber />
       </section>
@@ -70,10 +55,14 @@ function retry(): void {
 
     <SearchPalette />
     <HelpDialog />
+    <FeedbackDialog />
     <DirectoryView v-if="app.directoryOpen" />
-    <OfficerDrawer />
-    <SeatDrawer />
-    <CompareOverlay />
+    <OrganizationGraph v-if="app.graphRequest" v-bind="app.graphRequest" />
+    <CommitteeEvolution v-if="app.evolutionOpen" @close="app.evolutionOpen=false" />
+    <QualityCenter v-if="app.qualityOpen" @close="app.qualityOpen=false" />
+    <DetailDrawer v-if="officer.overlay" />
+    <CompareOverlay v-if="map.compareOpen" />
+    <TemporalDiff v-if="app.diffOpen" @close="app.diffOpen=false" />
 
     <Transition name="fade">
       <div
@@ -86,13 +75,8 @@ function retry(): void {
 
         <div class="relative flex flex-col items-center px-6 text-center">
           <div class="seal h-16 w-16 rounded-sm text-[30px]">政</div>
-          <div class="mt-5 flex items-center gap-2">
-            <span class="h-px w-6 bg-vermilion/60" />
-            <span class="label-eyebrow">SPATIOTEMPORAL ARCHIVE</span>
-            <span class="h-px w-6 bg-vermilion/60" />
-          </div>
-          <h1 class="mt-3 font-display text-[26px] tracking-[0.16em] text-paper">地方政治人事 · 时空图谱</h1>
-          <p class="mt-2 text-[10px] tracking-[0.2em] text-paper-faint">2012 年 11 月 —— 至今 · 31 个省级行政区</p>
+          <h1 class="mt-5 font-display text-[26px] tracking-[0.16em] text-paper">中国政治人事 · 时空图谱</h1>
+          <p class="mt-2 text-[10px] tracking-[0.16em] text-paper-faint">2012 年 11 月至今 · 31 个省级行政区</p>
 
           <div v-if="app.bootError" class="mt-8 w-[360px] max-w-full rounded-xl border border-vermilion/25 bg-ink-900/80 p-5 text-left">
             <div class="flex items-center gap-2 text-[12px] text-paper">
@@ -117,15 +101,8 @@ function retry(): void {
                 :style="{ animation: `pulse-dot 1.4s ${index * 0.18}s infinite ease-in-out` }"
               />
             </div>
-            <p class="text-[10px] tracking-[0.18em] text-paper-faint">正在装载时空档案</p>
+            <p class="text-[10px] tracking-[0.14em] text-paper-faint">正在加载数据</p>
           </div>
-        </div>
-
-        <div class="absolute bottom-6 flex items-center gap-3 text-[9px] tracking-[0.16em] text-paper-faint/60">
-          <span>VUE 3</span><span class="h-2 w-px bg-white/15" />
-          <span>FASTAPI</span><span class="h-2 w-px bg-white/15" />
-          <span>POSTGRESQL / POSTGIS</span><span class="h-2 w-px bg-white/15" />
-          <span>ECHARTS</span>
         </div>
       </div>
     </Transition>

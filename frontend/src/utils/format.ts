@@ -24,6 +24,17 @@ export function formatDuration(days: number): string {
   return `${Math.max(1, months)} 个月`;
 }
 
+/** 岗位任职时长：紧凑的“x年x个月”格式，例如 3年2个月。 */
+export function formatTenureDuration(days: number): string {
+  if (!Number.isFinite(days) || days <= 0) return "不足1天";
+  if (days < 45) return `${days}天`;
+  const years = Math.floor(days / 365);
+  let months = Math.round((days - years * 365) / 30.44);
+  if (months >= 12) return `${years + 1}年`;
+  if (years > 0) return months > 0 ? `${years}年${months}个月` : `${years}年`;
+  return `${Math.max(1, months)}个月`;
+}
+
 export function ageOf(birthYear: number | null | undefined, at: string): number | null {
   if (!birthYear) return null;
   return dayjs(at).year() - birthYear;

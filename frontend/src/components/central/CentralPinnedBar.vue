@@ -30,7 +30,7 @@ function open(id: string): void {
 <template>
   <div v-if="items.length" class="central-pin-bar">
     <span class="flex items-center gap-1 text-[8px] tracking-[0.18em] text-paper-faint/70">
-      <AppIcon name="pin" :size="10" /> PINNED
+      <AppIcon name="pin" :size="10" /> 已钉住
     </span>
     <button
       v-for="item in items"

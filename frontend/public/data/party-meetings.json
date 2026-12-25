@@ -1,0 +1,6160 @@
+{
+ "title": "中共八大以来重要会议资料",
+ "scope": "1956-09-15 至 2026-12-22",
+ "counts": {
+  "total": 260,
+  "congresses": 14,
+  "plenums": 87,
+  "conferences": 1,
+  "politburo_meetings": 56,
+  "standing_committees": 67,
+  "cr_groups": 6,
+  "work_conferences": 29
+ },
+ "terms": [
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "excluded_notes": [],
+ "source_files": [
+  "docs/reference/党代会与中央全会/中共八大至十一届七中全会会议总表.csv",
+  "docs/reference/党代会与中央全会/中共十二大至十八大前会议资料汇编_1982-2012.json",
+  "docs/reference/党代会与中央全会/中共八大以后全国代表会议资料.json",
+  "docs/reference/党代会与中央全会/十八大至二十届五中全会会议资料汇编_2012-2026.md",
+  "docs/reference/党代会与中央全会/中共八大以来重要政治局会议与政治局扩大会议资料.md",
+  "docs/reference/党代会与中央全会/中共八大以来重要政治局常委会议与常委扩大会议资料.md",
+  "docs/reference/党代会与中央全会/中共八大以来重要中央工作会议资料.md"
+ ],
+ "meetings": [
+  {
+   "id": "congress-08-1",
+   "kind": "congress",
+   "term": 8,
+   "session": 1,
+   "name": "中共八大",
+   "short": "中共八大",
+   "start": "1956-09-15",
+   "end": "1956-09-27",
+   "location": "北京",
+   "theme": "社会主义改造基本完成后，确定把工作重点转向社会主义建设，确立国内主要矛盾新提法",
+   "documents": "《中国共产党章程》《关于政治报告的决议》《关于发展国民经济的第二个五年计划的建议》",
+   "personnel": "选举第八届中央委员会（中央委员 97 人、候补中央委员 73 人）",
+   "sources": [
+    {
+     "title": "中国共产党新闻网·历次党代会数据库"
+    },
+    {
+     "title": "党史二卷"
+    }
+   ]
+  },
+  {
+   "id": "plenum-08-01",
+   "kind": "plenum",
+   "term": 8,
+   "session": 1,
+   "name": "八届一中全会",
+   "short": "八届一中全会",
+   "start": "1956-09-28",
+   "end": "1956-09-28",
+   "location": "北京",
+   "theme": "选举新的中央领导机构",
+   "documents": "（选举中央领导机构）",
+   "personnel": "主席毛泽东；副主席刘少奇、周恩来、朱德、陈云；总书记邓小平；政治局常委毛泽东、刘少奇、周恩来、朱德、陈云、邓小平",
+   "sources": [
+    {
+     "title": "八届一中全会公报"
+    },
+    {
+     "title": "党史二卷"
+    }
+   ]
+  },
+  {
+   "id": "plenum-08-02",
+   "kind": "plenum",
+   "term": 8,
+   "session": 2,
+   "name": "八届二中全会",
+   "short": "八届二中全会",
+   "start": "1956-11-10",
+   "end": "1956-11-15",
+   "location": "北京",
+   "theme": "时局、1957 年国民经济计划和财政预算、粮食和副食品问题",
+   "documents": "（讨论并听取报告）",
+   "personnel": "无重大人事变动",
+   "sources": [
+    {
+     "title": "中国共产党新闻网·历次党代会"
+    }
+   ]
+  },
+  {
+   "id": "plenum-08-03",
+   "kind": "plenum",
+   "term": 8,
+   "session": 3,
+   "name": "八届三中全会（扩大）",
+   "short": "八届三中全会",
+   "start": "1957-09-20",
+   "end": "1957-10-09",
+   "location": "北京",
+   "theme": "整风运动和反右派斗争、农业、国家行政管理体制等",
+   "documents": "基本通过《1956年到1967年全国农业发展纲要（草案）》及工业商业财政等几项规定草案",
+   "personnel": "无重大人事变动",
+   "sources": [
+    {
+     "title": "中国共产党新闻网·历次党代会"
+    }
+   ]
+  },
+  {
+   "id": "work-conference-19580111",
+   "kind": "work_conference",
+   "term": 8,
+   "session": null,
+   "name": "中央召开的工作会议（南宁会议，部分中央领导人和省市委书记参加）",
+   "short": "中央工作会议（南宁会议）",
+   "start": "1958-01-11",
+   "end": "1958-01-22",
+   "location": "广西南宁",
+   "theme": "讨论 1958 年国民经济计划和财政预算；毛泽东继续批评 1956 年“反冒进”，并起草《工作方法六十条（草案）》；会后急于求成的“大跃进”思想迅速发展",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "中国共产党大事记·1958 年",
+     "url": "http://cpc.people.com.cn/GB/64162/64164/4416039.html"
+    }
+   ]
+  },
+  {
+   "id": "work-conference-19580308",
+   "kind": "work_conference",
+   "term": 8,
+   "session": null,
+   "name": "中央工作会议（成都会议，部分中央和地方负责人参加）",
+   "short": "中央工作会议（成都会议）",
+   "start": "1958-03-08",
+   "end": "1958-03-26",
+   "location": "四川成都",
+   "theme": "讨论并通过 1958 年计划和预算第二本账、发展地方工业、小社并大社等近 40 个文件；继续批评“反冒进”，提出“鼓足干劲、力争上游、多快好省”的建设社会主义总路线已基本形成",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "中国共产党大事记·1958 年",
+     "url": "http://cpc.people.com.cn/GB/64162/64164/4416039.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-08-04",
+   "kind": "plenum",
+   "term": 8,
+   "session": 4,
+   "name": "八届四中全会",
+   "short": "八届四中全会",
+   "start": "1958-05-03",
+   "end": "1958-05-03",
+   "location": "北京",
+   "theme": "为八大二次会议作准备",
+   "documents": "讨论《中央委员会向八大二次会议的工作报告（修正稿）》等",
+   "personnel": "无重大人事变动",
+   "sources": [
+    {
+     "title": "中国共产党新闻网·历次党代会"
+    }
+   ]
+  },
+  {
+   "id": "congress-08-2",
+   "kind": "congress",
+   "term": 8,
+   "session": 2,
+   "name": "八大二次会议",
+   "short": "八大二次会议",
+   "start": "1958-05-05",
+   "end": "1958-05-23",
+   "location": "北京",
+   "theme": "制定“鼓足干劲、力争上游、多快好省地建设社会主义”总路线，改变八大关于主要矛盾的提法",
+   "documents": "《关于中央委员会工作报告的决议》《关于各国共产党和工人党莫斯科会议的决议》《关于1956年到1967年全国农业发展纲要的决议》",
+   "personnel": "增选候补中央委员 25 人",
+   "sources": [
+    {
+     "title": "党史二卷"
+    },
+    {
+     "title": "中国大百科全书"
+    }
+   ]
+  },
+  {
+   "id": "plenum-08-05",
+   "kind": "plenum",
+   "term": 8,
+   "session": 5,
+   "name": "八届五中全会",
+   "short": "八届五中全会",
+   "start": "1958-05-25",
+   "end": "1958-05-25",
+   "location": "北京",
+   "theme": "增选领导成员，决定出版《红旗》",
+   "documents": "决定出版《红旗》杂志",
+   "personnel": "增选林彪为中央副主席、政治局常委；柯庆施、李井泉、谭震林为政治局委员；李富春、李先念为书记处书记；递补杨献珍、王恩茂为中央委员",
+   "sources": [
+    {
+     "title": "党史二卷／宣讲家网"
+    }
+   ]
+  },
+  {
+   "id": "politburo-19580817",
+   "kind": "politburo",
+   "term": 8,
+   "session": null,
+   "name": "政治局扩大会议",
+   "short": "政治局扩大会议",
+   "start": "1958-08-17",
+   "end": "1958-08-30",
+   "location": "河北北戴河",
+   "theme": "讨论 1959 年国民经济计划、第二个五年计划和工农业、农村、商业等工作；确定 1958 年钢产量 1070 万吨目标；通过《关于在农村建立人民公社问题的决议》等文件",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "中国共产党大事记·1958 年",
+     "url": "http://cpc.people.com.cn/GB/64162/64164/4416039.html"
+    }
+   ]
+  },
+  {
+   "id": "work-conference-19581102",
+   "kind": "work_conference",
+   "term": 8,
+   "session": null,
+   "name": "中央工作会议（第一次郑州会议，部分参加）",
+   "short": "中央工作会议（第一次郑州会议）",
+   "start": "1958-11-02",
+   "end": "1958-11-10",
+   "location": "河南郑州",
+   "theme": "讨论人民公社体制和社会主义、共产主义及集体所有制、全民所有制的界限；毛泽东批评“共产风”，强调价值法则、等价交换、按劳分配；形成《郑州会议记录》",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "中国共产党大事记·1958 年",
+     "url": "http://cpc.people.com.cn/GB/64162/64164/4416039.html"
+    }
+   ]
+  },
+  {
+   "id": "politburo-19581121",
+   "kind": "politburo",
+   "term": 8,
+   "session": null,
+   "name": "政治局扩大会议（武昌会议）",
+   "short": "政治局扩大会议（武昌会议）",
+   "start": "1958-11-21",
+   "end": "1958-11-27",
+   "location": "湖北武昌",
+   "theme": "讨论人民公社问题和 1959 年国民经济计划，为八届六中全会作准备",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "中国共产党大事记·1958 年",
+     "url": "http://cpc.people.com.cn/GB/64162/64164/4416039.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-08-06",
+   "kind": "plenum",
+   "term": 8,
+   "session": 6,
+   "name": "八届六中全会",
+   "short": "八届六中全会",
+   "start": "1958-11-28",
+   "end": "1958-12-10",
+   "location": "武昌",
+   "theme": "人民公社问题、1959 年国民经济计划",
+   "documents": "《关于人民公社若干问题的决议》《关于改进农村财政贸易管理体制的决议》《关于1959年国民经济计划的决议》《同意毛泽东同志提出的关于他不作下届中华人民共和国主席候选人的建议的决定》",
+   "personnel": "无重大人事变动",
+   "sources": [
+    {
+     "title": "中国共产党新闻网·历次党代会"
+    }
+   ]
+  },
+  {
+   "id": "politburo-19590227",
+   "kind": "politburo",
+   "term": 8,
+   "session": null,
+   "name": "政治局扩大会议（第二次郑州会议）",
+   "short": "政治局扩大会议（第二次郑州会议）",
+   "start": "1959-02-27",
+   "end": "1959-03-05",
+   "location": "河南郑州",
+   "theme": "纠正人民公社“共产风”；讨论公社所有制和管理体制，确定三级管理、三级核算、以队为基础等原则",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S2",
+     "title": "中国共产党大事记·1959 年",
+     "url": "http://cpc.people.com.cn/GB/64162/64164/4416041.html"
+    }
+   ]
+  },
+  {
+   "id": "politburo-19590325",
+   "kind": "politburo",
+   "term": 8,
+   "session": null,
+   "name": "政治局扩大会议（上海会议）",
+   "short": "政治局扩大会议（上海会议）",
+   "start": "1959-03-25",
+   "end": "1959-04-01",
+   "location": "上海",
+   "theme": "讨论人民公社整顿和 1959 年国民经济计划；形成《关于人民公社的十八个问题》纪要",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S2",
+     "title": "中国共产党大事记·1959 年",
+     "url": "http://cpc.people.com.cn/GB/64162/64164/4416041.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-08-07",
+   "kind": "plenum",
+   "term": 8,
+   "session": 7,
+   "name": "八届七中全会",
+   "short": "八届七中全会",
+   "start": "1959-04-02",
+   "end": "1959-04-05",
+   "location": "上海",
+   "theme": "人民公社、1959 年国民经济计划、国家机构人事配备",
+   "documents": "《1959年国民经济计划草案》、《关于人民公社的18个问题》会议纪要、《关于国家机构和人事配备的方案》",
+   "personnel": "讨论国家机构人事配备方案",
+   "sources": [
+    {
+     "title": "中国共产党新闻网·历次党代会"
+    }
+   ]
+  },
+  {
+   "id": "politburo-19590702",
+   "kind": "politburo",
+   "term": 8,
+   "session": null,
+   "name": "政治局扩大会议（庐山会议）",
+   "short": "政治局扩大会议（庐山会议）",
+   "start": "1959-07-02",
+   "end": "1959-08-01",
+   "location": "江西庐山",
+   "theme": "原定总结 1958 年以来经验教训、继续纠正“左”倾错误；后期转向批判彭德怀等，随后召开八届八中全会",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S2",
+     "title": "中国共产党大事记·1959 年",
+     "url": "http://cpc.people.com.cn/GB/64162/64164/4416041.html"
+    },
+    {
+     "id": "S3",
+     "title": "庐山会议",
+     "url": "https://cpc.people.com.cn/GB/33837/2534789.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-19590731",
+   "kind": "standing_committee",
+   "term": 8,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "1959-07-31",
+   "end": "1959-08-01",
+   "location": "江西庐山",
+   "theme": "庐山会议期间举行，毛泽东主持，连续批判彭德怀；随后八届八中全会作出错误决议",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "中国共产党大事记·1959 年",
+     "url": "http://cpc.people.com.cn/GB/64162/64164/4416041.html"
+    },
+    {
+     "id": "S2",
+     "title": "史海：1959 年庐山会议上周恩来的两难处境",
+     "url": "http://www.chinanews.com.cn/kong/news/2008/11-14/1449963.shtml"
+    },
+    {
+     "id": "S44",
+     "title": "毛泽东时代的常委和常委会（1945—1976）",
+     "url": "https://www.robertsuettinger.com/wp-content/uploads/2024/10/Chapter-4-FN-007-Yuan-Xi-Mao-Era-Politburo-Standing-Committee-and-Meetings.pdf"
+    }
+   ]
+  },
+  {
+   "id": "plenum-08-08",
+   "kind": "plenum",
+   "term": 8,
+   "session": 8,
+   "name": "八届八中全会（庐山会议）",
+   "short": "八届八中全会",
+   "start": "1959-08-02",
+   "end": "1959-08-16",
+   "location": "庐山",
+   "theme": "错误开展对“彭、黄、张、周反党集团”的斗争",
+   "documents": "《关于以彭德怀同志为首的反党集团的错误的决议》《为保卫党的总路线、反对右倾机会主义而斗争》《关于撤销黄克诚同志中央书记处书记的决定》《关于开展增产节约运动的决议》",
+   "personnel": "彭德怀、黄克诚、张闻天、周小舟受错误批判；撤销黄克诚中央书记处书记职务",
+   "sources": [
+    {
+     "title": "中国共产党新闻网·历次党代会"
+    }
+   ]
+  },
+  {
+   "id": "work-conference-19590817",
+   "kind": "work_conference",
+   "term": 8,
+   "session": null,
+   "name": "中央工作会议（庐山，八届八中全会闭幕后次日）",
+   "short": "中央工作会议（庐山）",
+   "start": "1959-08-17",
+   "end": "1959-08-17",
+   "location": "江西庐山",
+   "theme": "毛泽东主持，传达中央政治局常委会关于人事调整的意见；决定撤销彭德怀国防部长、中央军委委员等职务，撤销黄克诚总参谋长等职务，林彪任中央军委第一副主席兼国防部长，贺龙、聂荣臻任军委副主席等",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S2",
+     "title": "庐山会议上的彭德怀与元帅们",
+     "url": "http://www.chinanews.com.cn/cul/news/2009/06-10/1727755.shtml"
+    }
+   ]
+  },
+  {
+   "id": "politburo-19600107",
+   "kind": "politburo",
+   "term": 8,
+   "session": null,
+   "name": "政治局扩大会议",
+   "short": "政治局扩大会议",
+   "start": "1960-01-07",
+   "end": "1960-01-17",
+   "location": "上海",
+   "theme": "确定 1960 年国民经济计划，讨论今后三年和八年设想；会上提出过高的钢、粮指标",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S4",
+     "title": "中国共产党大事记（1960 年）",
+     "url": "http://www.jlhs.net/DisplayInfo.jsp?menuID=201&pageID=4527"
+    }
+   ]
+  },
+  {
+   "id": "politburo-19600614",
+   "kind": "politburo",
+   "term": 8,
+   "session": null,
+   "name": "政治局扩大会议",
+   "short": "政治局扩大会议",
+   "start": "1960-06-14",
+   "end": "1960-06-18",
+   "location": "上海",
+   "theme": "讨论国际形势和“二五”计划后三年补充计划；毛泽东作《十年总结》，强调实事求是、调整过高指标",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S5",
+     "title": "党的八届九中全会与国民经济调整方针的提出",
+     "url": "https://www.dswxyjy.org.cn/n/2012/1207/c244520-19820678.html"
+    }
+   ]
+  },
+  {
+   "id": "work-conference-19600705",
+   "kind": "work_conference",
+   "term": 8,
+   "session": null,
+   "name": "中央工作会议（北戴河工作会议）",
+   "short": "中央工作会议（北戴河）",
+   "start": "1960-07-05",
+   "end": "1960-08-10",
+   "location": "河北北戴河",
+   "theme": "研究国际问题和国内经济调整问题，是“大跃进”后期中央开始调整经济政策过程中的一次长时间工作会议",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S3",
+     "title": "毛泽东生平年表（1957—1961 年）",
+     "url": "https://news.12371.cn/2013/12/20/ARTI1387528593654359.shtml"
+    }
+   ]
+  },
+  {
+   "id": "work-conference-19601224",
+   "kind": "work_conference",
+   "term": 8,
+   "session": null,
+   "name": "中央工作会议（北京）",
+   "short": "中央工作会议（北京）",
+   "start": "1960-12-24",
+   "end": "1961-01-13",
+   "location": "北京",
+   "theme": "讨论 1961 年国民经济计划，总结农村整风整社试点经验，纠正“五风”，通过《关于农村整风整社和若干政策问题的讨论纪要》；毛泽东号召大兴调查研究之风，提出 1961 年要成为实事求是年、调查研究年，为八届九中全会作准备",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S4",
+     "title": "党的八届九中全会与国民经济调整方针的提出",
+     "url": "https://www.dswxyjy.org.cn/n/2012/1207/c244520-19820678.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-08-09",
+   "kind": "plenum",
+   "term": 8,
+   "session": 9,
+   "name": "八届九中全会",
+   "short": "八届九中全会",
+   "start": "1961-01-14",
+   "end": "1961-01-18",
+   "location": "北京",
+   "theme": "批准“调整、巩固、充实、提高”八字方针，批准成立六个中央局",
+   "documents": "《关于农村整风整社和若干政策问题的讨论纪要》",
+   "personnel": "批准成立东北、华北、华东、中南、西南、西北六个中央局及其第一书记",
+   "sources": [
+    {
+     "title": "中国共产党新闻网·历次党代会"
+    }
+   ]
+  },
+  {
+   "id": "standing-19610305",
+   "kind": "standing_committee",
+   "term": 8,
+   "session": null,
+   "name": "政治局常委扩大会议（广州）",
+   "short": "政治局常委扩大会议（广州）",
+   "start": "1961-03-05",
+   "end": "1961-03-05",
+   "location": "广东广州",
+   "theme": "讨论人民公社体制和《农村人民公社工作条例（草案）》",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S3",
+     "title": "中国共产党大事记·1961 年",
+     "url": "http://cpc.people.com.cn/GB/64162/64164/4416044.html"
+    },
+    {
+     "id": "S4",
+     "title": "《毛泽东年谱（1949—1976）》选载之四：一九六一年的全党调查研究",
+     "url": "https://www.dswxyjy.org.cn/n1/2019/0621/c423733-31173612.html"
+    },
+    {
+     "id": "S44",
+     "title": "毛泽东时代的常委和常委会（1945—1976）",
+     "url": "https://www.robertsuettinger.com/wp-content/uploads/2024/10/Chapter-4-FN-007-Yuan-Xi-Mao-Era-Politburo-Standing-Committee-and-Meetings.pdf"
+    }
+   ]
+  },
+  {
+   "id": "standing-19610314",
+   "kind": "standing_committee",
+   "term": 8,
+   "session": null,
+   "name": "政治局常委扩大会议（广州）",
+   "short": "政治局常委扩大会议（广州）",
+   "start": "1961-03-14",
+   "end": "1961-03-14",
+   "location": "广东广州",
+   "theme": "部署修改《农村人民公社工作条例（草案）》",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S3",
+     "title": "中国共产党大事记·1961 年",
+     "url": "http://cpc.people.com.cn/GB/64162/64164/4416044.html"
+    },
+    {
+     "id": "S4",
+     "title": "《毛泽东年谱（1949—1976）》选载之四：一九六一年的全党调查研究",
+     "url": "https://www.dswxyjy.org.cn/n1/2019/0621/c423733-31173612.html"
+    },
+    {
+     "id": "S44",
+     "title": "毛泽东时代的常委和常委会（1945—1976）",
+     "url": "https://www.robertsuettinger.com/wp-content/uploads/2024/10/Chapter-4-FN-007-Yuan-Xi-Mao-Era-Politburo-Standing-Committee-and-Meetings.pdf"
+    }
+   ]
+  },
+  {
+   "id": "work-conference-19610315",
+   "kind": "work_conference",
+   "term": 8,
+   "session": null,
+   "name": "中央工作会议（广州）",
+   "short": "中央工作会议（广州）",
+   "start": "1961-03-15",
+   "end": "1961-03-23",
+   "location": "广东广州",
+   "theme": "讨论并通过《农村人民公社工作条例（草案）》（“农业六十条”），调整社队规模，纠正分配上的平均主义；强调调查研究、一切从实际出发",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S5",
+     "title": "中国共产党一百年大事记",
+     "url": "http://www.nopss.gov.cn/n1/2021/0629/c219544-32143589.html"
+    },
+    {
+     "id": "S6",
+     "title": "第一次国民经济调整（1961—1965）研究",
+     "url": "http://hprc.cssn.cn/gsyj/yjjg/zggsyjxh_1/gsnhlw_1/qiguoshi/200906/t20090628_3950386_2.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-19610321",
+   "kind": "standing_committee",
+   "term": 8,
+   "session": null,
+   "name": "政治局常委会会议（广州）",
+   "short": "政治局常委会会议（广州）",
+   "start": "1961-03-21",
+   "end": "1961-03-21",
+   "location": "广东广州",
+   "theme": "讨论《农村人民公社工作条例（草案）》第三稿，为广州中央工作会议通过“农业六十条”作准备",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S3",
+     "title": "中国共产党大事记·1961 年",
+     "url": "http://cpc.people.com.cn/GB/64162/64164/4416044.html"
+    },
+    {
+     "id": "S4",
+     "title": "《毛泽东年谱（1949—1976）》选载之四：一九六一年的全党调查研究",
+     "url": "https://www.dswxyjy.org.cn/n1/2019/0621/c423733-31173612.html"
+    },
+    {
+     "id": "S44",
+     "title": "毛泽东时代的常委和常委会（1945—1976）",
+     "url": "https://www.robertsuettinger.com/wp-content/uploads/2024/10/Chapter-4-FN-007-Yuan-Xi-Mao-Era-Politburo-Standing-Committee-and-Meetings.pdf"
+    }
+   ]
+  },
+  {
+   "id": "work-conference-19610521",
+   "kind": "work_conference",
+   "term": 8,
+   "session": null,
+   "name": "中央工作会议（北京）",
+   "short": "中央工作会议（北京）",
+   "start": "1961-05-21",
+   "end": "1961-06-12",
+   "location": "北京",
+   "theme": "进一步修改“农业六十条”，决定取消供给制、公共食堂由社员讨论决定；讨论商业、手工业、精简城镇人口和粮食问题，通过《关于减少城镇人口和压缩粮食销量的九条办法》等",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S5",
+     "title": "中国共产党一百年大事记",
+     "url": "http://www.nopss.gov.cn/n1/2021/0629/c219544-32143589.html"
+    },
+    {
+     "id": "S6",
+     "title": "第一次国民经济调整（1961—1965）研究",
+     "url": "http://hprc.cssn.cn/gsyj/yjjg/zggsyjxh_1/gsnhlw_1/qiguoshi/200906/t20090628_3950386_2.html"
+    }
+   ]
+  },
+  {
+   "id": "work-conference-19610823",
+   "kind": "work_conference",
+   "term": 8,
+   "session": null,
+   "name": "中央工作会议（庐山）",
+   "short": "中央工作会议（庐山）",
+   "start": "1961-08-23",
+   "end": "1961-09-16",
+   "location": "江西庐山",
+   "theme": "讨论工业、粮食、财贸、教育等问题；通过《国营工业企业工作条例（草案）》（“工业七十条”）和《高教六十条》等，强调坚决执行“调整、巩固、充实、提高”方针",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S5",
+     "title": "中国共产党一百年大事记",
+     "url": "http://www.nopss.gov.cn/n1/2021/0629/c219544-32143589.html"
+    },
+    {
+     "id": "S6",
+     "title": "第一次国民经济调整（1961—1965）研究",
+     "url": "http://hprc.cssn.cn/gsyj/yjjg/zggsyjxh_1/gsnhlw_1/qiguoshi/200906/t20090628_3950386_2.html"
+    }
+   ]
+  },
+  {
+   "id": "work-conference-19611220",
+   "kind": "work_conference",
+   "term": 8,
+   "session": null,
+   "name": "中央工作会议（北京，为七千人大会作准备）",
+   "short": "中央工作会议（为七千人大会作准备）",
+   "start": "1961-12-20",
+   "end": "1962-01-10",
+   "location": "北京",
+   "theme": "讨论国际国内形势、1962 年计划和长远规划、商业、农村基本核算单位、党的工作等问题；讨论刘少奇代表中央在七千人大会上的书面报告稿",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S7",
+     "title": "若干重大决策与事件的回顾（“七千人大会”连载）",
+     "url": "https://web.archive.org/web/20150712121506/http:/cpc.people.com.cn/GB/64162/82819/122120/122136/7210946.html"
+    }
+   ]
+  },
+  {
+   "id": "work-conference-19620111",
+   "kind": "work_conference",
+   "term": 8,
+   "session": null,
+   "name": "扩大的中央工作会议（七千人大会）",
+   "short": "扩大的中央工作会议（七千人大会）",
+   "start": "1962-01-11",
+   "end": "1962-02-07",
+   "location": "北京",
+   "theme": "中央、省、地、县四级主要负责人及重要厂矿、军队负责人共 7118 人参加；初步总结“大跃进”以来经验教训，发扬党内民主、开展批评和自我批评，强调民主集中制和调整国民经济；毛泽东作自我批评",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S7",
+     "title": "若干重大决策与事件的回顾（“七千人大会”连载）",
+     "url": "https://web.archive.org/web/20150712121506/http:/cpc.people.com.cn/GB/64162/82819/122120/122136/7210946.html"
+    },
+    {
+     "id": "S8",
+     "title": "七千人大会",
+     "url": "https://www.dswxyjy.org.cn/n/2012/1204/c244520-19782488.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-19620221",
+   "kind": "standing_committee",
+   "term": 8,
+   "session": null,
+   "name": "政治局常委扩大会议（西楼会议）",
+   "short": "政治局常委扩大会议（西楼会议）",
+   "start": "1962-02-21",
+   "end": "1962-02-23",
+   "location": "北京中南海西楼",
+   "theme": "即“西楼会议”，刘少奇主持。讨论 1962 年国家预算和整个经济形势，发现财政赤字严重，确定“调整恢复时期”，陈云提出克服困难的六条办法",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S5",
+     "title": "西楼会议",
+     "url": "https://www.dswxyjy.org.cn/n/2012/1207/c244520-19820816.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-19620312",
+   "kind": "standing_committee",
+   "term": 8,
+   "session": null,
+   "name": "政治局常委扩大会议",
+   "short": "政治局常委扩大会议",
+   "start": "1962-03-12",
+   "end": "1962-03-13",
+   "location": "北京",
+   "theme": "讨论并同意批转陈云、李富春、李先念在国务院扩大会议上的讲话；刘少奇提出调整时期方针，提议由陈云任中央财经小组组长",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S6",
+     "title": "刘少奇与 1962 年经济大调整",
+     "url": "https://www.dswxyjy.org.cn/n1/2019/0228/c423727-30919857.html"
+    }
+   ]
+  },
+  {
+   "id": "work-conference-19620507",
+   "kind": "work_conference",
+   "term": 8,
+   "session": null,
+   "name": "中央工作会议（五月会议）",
+   "short": "中央工作会议（五月会议）",
+   "start": "1962-05-07",
+   "end": "1962-05-11",
+   "location": "北京",
+   "theme": "刘少奇主持，讨论中央财经小组《关于讨论 1962 年调整计划的报告》；作出全面贯彻“八字方针”、对国民经济进行大幅度调整的决策，决定缩短工业战线、精简职工和城镇人口、加强农业、稳定市场",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S9",
+     "title": "中国共产党大事记·1962 年",
+     "url": "http://cpc.people.com.cn/GB/64162/64164/4416048.html"
+    }
+   ]
+  },
+  {
+   "id": "work-conference-19620725",
+   "kind": "work_conference",
+   "term": 8,
+   "session": null,
+   "name": "中央工作会议（北戴河工作会议）",
+   "short": "中央工作会议（北戴河）",
+   "start": "1962-07-25",
+   "end": "1962-08-24",
+   "location": "河北北戴河",
+   "theme": "原定讨论农业、粮食、商业和支援农业文件；8 月 6 日毛泽东讲话提出阶级、形势、矛盾问题，会议转向批判“黑暗风”“单干风”“翻案风”，强调阶级斗争长期性，为八届十中全会作准备",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S10",
+     "title": "对“黑暗风”“单干风”和“翻案风”的批判",
+     "url": "https://www.dswxyjy.org.cn/n/2012/1218/c244520-19931689.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-08-10",
+   "kind": "plenum",
+   "term": 8,
+   "session": 10,
+   "name": "八届十中全会",
+   "short": "八届十中全会",
+   "start": "1962-09-24",
+   "end": "1962-09-27",
+   "location": "北京",
+   "theme": "讨论巩固人民公社集体经济、发展农业生产和商业工作；毛泽东提出“千万不要忘记阶级斗争”",
+   "documents": "《关于进一步巩固人民公社集体经济、发展农业生产的决定》《关于商业工作问题的决定》（并讨论《农村人民公社工作条例（修正草案）》等）",
+   "personnel": "无重大人事变动",
+   "sources": [
+    {
+     "title": "八届十中全会公报"
+    }
+   ]
+  },
+  {
+   "id": "work-conference-19630211",
+   "kind": "work_conference",
+   "term": 8,
+   "session": null,
+   "name": "中央工作会议",
+   "short": "中央工作会议",
+   "start": "1963-02-11",
+   "end": "1963-02-28",
+   "location": "北京",
+   "theme": "决定在农村开展以“四清”（清理账目、清理仓库、清理财物、清理工分）为主要内容的社会主义教育运动，在城市开展“五反”运动；讨论 1963 年国民经济计划等",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S5",
+     "title": "中国共产党一百年大事记",
+     "url": "http://www.nopss.gov.cn/n1/2021/0629/c219544-32143589.html"
+    }
+   ]
+  },
+  {
+   "id": "work-conference-19630906",
+   "kind": "work_conference",
+   "term": 8,
+   "session": null,
+   "name": "中央工作会议",
+   "short": "中央工作会议",
+   "start": "1963-09-06",
+   "end": "1963-09-27",
+   "location": "北京",
+   "theme": "着重讨论工业发展方针、1964 年计划和农村工作；确定 1963—1965 年为“二五”到“三五”之间的过渡阶段，继续执行“八字方针”；制定《关于农村社会主义教育运动中一些具体政策的规定（草案）》（“后十条”）；毛泽东首次谈“两个中间地带”",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S11",
+     "title": "中国共产党大事记·1963 年",
+     "url": "http://cpc.people.com.cn/GB/64162/64164/4416060.html"
+    },
+    {
+     "id": "S12",
+     "title": "党史百年·天天读 9 月 6 日",
+     "url": "https://www.12371.cn/2021/09/02/ARTI1630548642820727.shtml"
+    }
+   ]
+  },
+  {
+   "id": "standing-19630928",
+   "kind": "standing_committee",
+   "term": 8,
+   "session": null,
+   "name": "政治局常委扩大会议",
+   "short": "政治局常委扩大会议",
+   "start": "1963-09-28",
+   "end": "1963-09-28",
+   "location": "北京",
+   "theme": "研究新疆工作；毛泽东提议在林彪养病期间由贺龙主持中央军委日常工作",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S7",
+     "title": "1965 年中央军委作战会议风波的来龙去脉",
+     "url": "http://hprc.cssn.cn/gsyj/zzs/zhdsh/201505/t20150506_4111944.html"
+    }
+   ]
+  },
+  {
+   "id": "work-conference-19640515",
+   "kind": "work_conference",
+   "term": 8,
+   "session": null,
+   "name": "中央工作会议",
+   "short": "中央工作会议",
+   "start": "1964-05-15",
+   "end": "1964-06-17",
+   "location": "北京",
+   "theme": "讨论农业规划、第三个五年计划、政治工作、反修防修、培养接班人等问题；毛泽东提出“两个拳头、一个屁股”和“三线”战略布局，决定加强三线建设；会议对基层政权和阶级斗争形势作了严重估计",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S13",
+     "title": "中国共产党大事记·1964 年",
+     "url": "http://cpc.people.com.cn/GB/64162/64164/4416064.html"
+    }
+   ]
+  },
+  {
+   "id": "work-conference-19641215",
+   "kind": "work_conference",
+   "term": 8,
+   "session": null,
+   "name": "全国工作会议（一作中央工作会议；中央政治局召集）",
+   "short": "全国工作会议（一作中央工作会议）",
+   "start": "1964-12-15",
+   "end": "1965-01-14",
+   "location": "北京",
+   "theme": "讨论农村社会主义教育运动，形成《农村社会主义教育运动中目前提出的一些问题》（“二十三条”），提出运动重点是“整党内那些走资本主义道路的当权派”；毛泽东与刘少奇围绕运动性质、重点等发生严重分歧",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S13",
+     "title": "中国共产党大事记·1964 年",
+     "url": "http://cpc.people.com.cn/GB/64162/64164/4416064.html"
+    },
+    {
+     "id": "S14",
+     "title": "毛泽东年谱（1964 年 12 月）",
+     "url": "https://m.mzfxw.com/articles/185927.html"
+    }
+   ]
+  },
+  {
+   "id": "work-conference-19650918",
+   "kind": "work_conference",
+   "term": 8,
+   "session": null,
+   "name": "中央工作会议",
+   "short": "中央工作会议",
+   "start": "1965-09-18",
+   "end": "1965-10-12",
+   "location": "北京",
+   "theme": "主要讨论 1966 年国民经济计划和长远规划；批准 1966 年国民经济计划纲要，同意“以国防建设第一，加速三线建设，逐步改变工业布局”的“三五”方针；讨论财贸问题和党的建设",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S15",
+     "title": "中国共产党大事记·1965 年",
+     "url": "https://cpc.people.com.cn/GB/64162/64164/4416067.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-19651208",
+   "kind": "standing_committee",
+   "term": 8,
+   "session": null,
+   "name": "政治局常委扩大会议（上海会议）",
+   "short": "政治局常委扩大会议（上海会议）",
+   "start": "1965-12-08",
+   "end": "1965-12-15",
+   "location": "上海",
+   "theme": "即“上海会议”，毛泽东主持。林彪、叶群等对罗瑞卿进行突然批判，诬陷其“反对突出政治”“篡军反党”；会后罗瑞卿被调离军事领导岗位",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S8",
+     "title": "中国共产党大事记·1965 年",
+     "url": "https://cpc.people.com.cn/GB/64162/64164/4416067.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-19660317",
+   "kind": "standing_committee",
+   "term": 8,
+   "session": null,
+   "name": "政治局常委扩大会议",
+   "short": "政治局常委扩大会议",
+   "start": "1966-03-17",
+   "end": "1966-03-20",
+   "location": "浙江杭州",
+   "theme": "第一次杭州会议，毛泽东主持，讨论学术批判和“文化大革命”问题；参加会议者包括部分常委、各大区第一书记和中央有关部门负责人",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S10",
+     "title": "文革发生学再探",
+     "url": "https://www.cuhk.edu.hk/ics/21c/media/articles/c201-202304011.pdf"
+    },
+    {
+     "id": "S44",
+     "title": "毛泽东时代的常委和常委会（1945—1976）",
+     "url": "https://www.robertsuettinger.com/wp-content/uploads/2024/10/Chapter-4-FN-007-Yuan-Xi-Mao-Era-Politburo-Standing-Committee-and-Meetings.pdf"
+    }
+   ]
+  },
+  {
+   "id": "standing-19660416",
+   "kind": "standing_committee",
+   "term": 8,
+   "session": null,
+   "name": "政治局常委扩大会议",
+   "short": "政治局常委扩大会议",
+   "start": "1966-04-16",
+   "end": "1966-04-24",
+   "location": "浙江杭州",
+   "theme": "第二次杭州会议，毛泽东主持，集中批判彭真，讨论撤销《二月提纲》和“文化革命五人小组”、重新设立中央文化革命小组等问题",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S10",
+     "title": "文革发生学再探",
+     "url": "https://www.cuhk.edu.hk/ics/21c/media/articles/c201-202304011.pdf"
+    }
+   ]
+  },
+  {
+   "id": "politburo-19660504",
+   "kind": "politburo",
+   "term": 8,
+   "session": null,
+   "name": "政治局扩大会议",
+   "short": "政治局扩大会议",
+   "start": "1966-05-04",
+   "end": "1966-05-26",
+   "location": "北京",
+   "theme": "5 月 16 日通过《五一六通知》；错误批判彭真、罗瑞卿、陆定一、杨尚昆并停止或撤销其职务；撤销文化革命五人小组，重新设立中央文化革命小组",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S6",
+     "title": "中国共产党大事记·1966 年",
+     "url": "https://cpc.people.com.cn/GB/64162/64164/4416081.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-19660603",
+   "kind": "standing_committee",
+   "term": 8,
+   "session": null,
+   "name": "政治局常委扩大会议",
+   "short": "政治局常委扩大会议",
+   "start": "1966-06-03",
+   "end": "1966-06-03",
+   "location": "北京",
+   "theme": "刘少奇主持，决定同意北京市委向大、中学校派出工作组，拟定“内外有别”“注意保密”“大字报不要上街”等八条指示",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S9",
+     "title": "中国共产党大事记·1966 年",
+     "url": "http://cpc.people.com.cn/GB/64162/64164/4416081.html"
+    },
+    {
+     "id": "S11",
+     "title": "王光美访谈录（摘录）",
+     "url": "https://mednew.tongji.edu.cn/ggw/Web/Show/169"
+    },
+    {
+     "id": "S12",
+     "title": "杜钧福：毛泽东 1966 年 7 月回京后行止考",
+     "url": "https://www.difangwenge.org/forum.php?mod=viewthread&tid=14040"
+    }
+   ]
+  },
+  {
+   "id": "standing-19660609",
+   "kind": "standing_committee",
+   "term": 8,
+   "session": null,
+   "name": "政治局常委扩大会议",
+   "short": "政治局常委扩大会议",
+   "start": "1966-06-09",
+   "end": "1966-06-12",
+   "location": "浙江杭州",
+   "theme": "毛泽东在杭州召开会议，听取刘少奇、周恩来、邓小平等汇报“文化大革命”情况；毛泽东对派工作组表示“太快了并不好”",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S10",
+     "title": "文革发生学再探",
+     "url": "https://www.cuhk.edu.hk/ics/21c/media/articles/c201-202304011.pdf"
+    },
+    {
+     "id": "S44",
+     "title": "毛泽东时代的常委和常委会（1945—1976）",
+     "url": "https://www.robertsuettinger.com/wp-content/uploads/2024/10/Chapter-4-FN-007-Yuan-Xi-Mao-Era-Politburo-Standing-Committee-and-Meetings.pdf"
+    }
+   ]
+  },
+  {
+   "id": "standing-19660719",
+   "kind": "standing_committee",
+   "term": 8,
+   "session": null,
+   "name": "政治局常委扩大会议",
+   "short": "政治局常委扩大会议",
+   "start": "1966-07-19",
+   "end": "1966-07-19",
+   "location": "北京",
+   "theme": "下午刘少奇主持常委扩大会议，陈伯达提出撤销工作组，刘少奇、邓小平等多数反对；当晚毛泽东在怀仁堂主持召开常委扩大会议听取汇报",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S11",
+     "title": "王光美访谈录（摘录）",
+     "url": "https://mednew.tongji.edu.cn/ggw/Web/Show/169"
+    },
+    {
+     "id": "S12",
+     "title": "杜钧福：毛泽东 1966 年 7 月回京后行止考",
+     "url": "https://www.difangwenge.org/forum.php?mod=viewthread&tid=14040"
+    }
+   ]
+  },
+  {
+   "id": "plenum-08-11",
+   "kind": "plenum",
+   "term": 8,
+   "session": 11,
+   "name": "八届十一中全会",
+   "short": "八届十一中全会",
+   "start": "1966-08-01",
+   "end": "1966-08-12",
+   "location": "北京",
+   "theme": "通过发动“文革”的决定，改组中央领导机构",
+   "documents": "《关于无产阶级文化大革命的决定》（即“十六条”）",
+   "personnel": "林彪为唯一副主席；改组政治局常委；补选政治局委员、候补委员、书记处书记；递补中央委员；撤销彭真、罗瑞卿、陆定一书记处书记职务及杨尚昆候补书记职务",
+   "sources": [
+    {
+     "title": "八届十一中全会公报"
+    }
+   ]
+  },
+  {
+   "id": "standing-19660804",
+   "kind": "standing_committee",
+   "term": 8,
+   "session": null,
+   "name": "政治局常委扩大会议",
+   "short": "政治局常委扩大会议",
+   "start": "1966-08-04",
+   "end": "1966-08-04",
+   "location": "北京",
+   "theme": "八届十一中全会期间举行，毛泽东严厉指责派工作组是“方向问题、路线错误”，说“牛鬼蛇神，在座的就有”；会议气氛和党内生活已极不正常",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S9",
+     "title": "中国共产党大事记·1966 年",
+     "url": "http://cpc.people.com.cn/GB/64162/64164/4416081.html"
+    },
+    {
+     "id": "S11",
+     "title": "王光美访谈录（摘录）",
+     "url": "https://mednew.tongji.edu.cn/ggw/Web/Show/169"
+    }
+   ]
+  },
+  {
+   "id": "work-conference-19660813",
+   "kind": "work_conference",
+   "term": 8,
+   "session": null,
+   "name": "中央工作会议",
+   "short": "中央工作会议",
+   "start": "1966-08-13",
+   "end": "1966-08-23",
+   "location": "北京",
+   "theme": "八届十一中全会闭幕后召开，讨论传达全会精神、工作部署和干部问题；林彪在开幕会上讲话，提出“罢一批人的官、升一批人的官、保一批人的官”；公开报道和完整纪要有限",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S16",
+     "title": "中共中央文献研究室编：《毛泽东年谱（1949—1976）》第 6 卷，中央文献出版社 2013 年版，1966 年 8 月条及注释；关于会期另有 8 月 13—17 日之说"
+    }
+   ]
+  },
+  {
+   "id": "work-conference-19661009",
+   "kind": "work_conference",
+   "term": 8,
+   "session": null,
+   "name": "中央工作会议",
+   "short": "中央工作会议",
+   "start": "1966-10-09",
+   "end": "1966-10-28",
+   "location": "北京",
+   "theme": "毛泽东主持，主题是批判“资产阶级反动路线”；林彪、陈伯达作报告，攻击刘少奇、邓小平；会后全国掀起批判“资产阶级反动路线”的高潮，成为“文化大革命”全面发动的重要环节",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S17",
+     "title": "中国共产党大事记·1966 年",
+     "url": "http://cpc.people.com.cn/GB/64162/64164/4416081.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-19670128",
+   "kind": "standing_committee",
+   "term": 8,
+   "session": null,
+   "name": "政治局常委、中央文革小组成员碰头会",
+   "short": "政治局常委、中央文革小组成员碰头会",
+   "start": "1967-01-28",
+   "end": "1967-01-28",
+   "location": "北京",
+   "theme": "周恩来主持，讨论中央军委“八条命令”稿；当日下午报毛泽东审定，同日中央军委颁布“八条命令”",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S13",
+     "title": "周恩来 1967 年力保被江青康生陷害的“三老四帅”",
+     "url": "http://zhouenlai.people.cn/n1/2020/0106/c409117-31536484.html"
+    },
+    {
+     "id": "S14",
+     "title": "反对动乱的正义抗争",
+     "url": "https://www.dswxyjy.org.cn/n/2012/1225/c244520-20006199.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-19670210",
+   "kind": "standing_committee",
+   "term": 8,
+   "session": null,
+   "name": "政治局常委扩大会议",
+   "short": "政治局常委扩大会议",
+   "start": "1967-02-10",
+   "end": "1967-02-10",
+   "location": "北京",
+   "theme": "毛泽东就陈伯达、江青等擅自打倒陶铸提出严厉批评，说“是一个常委打倒一个常委”，并指示中央文革小组开会批评陈伯达、江青",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S14",
+     "title": "反对动乱的正义抗争",
+     "url": "https://www.dswxyjy.org.cn/n/2012/1225/c244520-20006199.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-19670211",
+   "kind": "standing_committee",
+   "term": 8,
+   "session": null,
+   "name": "政治局常委碰头会（怀仁堂碰头会）",
+   "short": "政治局常委碰头会（怀仁堂碰头会）",
+   "start": "1967-02-11",
+   "end": "1967-02-11",
+   "location": "北京中南海怀仁堂",
+   "theme": "周恩来主持，原定研究“抓革命、促生产”；叶剑英、徐向前、聂荣臻等围绕党的领导、老干部和军队稳定问题同中央文革小组成员激烈斗争，为“二月抗争”的重要一幕",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S13",
+     "title": "周恩来 1967 年力保被江青康生陷害的“三老四帅”",
+     "url": "http://zhouenlai.people.cn/n1/2020/0106/c409117-31536484.html"
+    },
+    {
+     "id": "S14",
+     "title": "反对动乱的正义抗争",
+     "url": "https://www.dswxyjy.org.cn/n/2012/1225/c244520-20006199.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-19670216",
+   "kind": "standing_committee",
+   "term": 8,
+   "session": null,
+   "name": "政治局常委碰头会（怀仁堂碰头会）",
+   "short": "政治局常委碰头会（怀仁堂碰头会）",
+   "start": "1967-02-16",
+   "end": "1967-02-16",
+   "location": "北京中南海怀仁堂",
+   "theme": "周恩来主持，谭震林、陈毅、叶剑英、李先念、余秋里等继续批评中央文革小组；“大闹怀仁堂”即指此会。会后中央政治局被迫停止活动",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S13",
+     "title": "周恩来 1967 年力保被江青康生陷害的“三老四帅”",
+     "url": "http://zhouenlai.people.cn/n1/2020/0106/c409117-31536484.html"
+    },
+    {
+     "id": "S14",
+     "title": "反对动乱的正义抗争",
+     "url": "https://www.dswxyjy.org.cn/n/2012/1225/c244520-20006199.html"
+    }
+   ]
+  },
+  {
+   "id": "cr-group-19670826",
+   "kind": "cr_group",
+   "term": 8,
+   "session": null,
+   "name": "中央文革碰头会（亦称中央小型碰头会）",
+   "short": "中央文革碰头会",
+   "start": "1967-08-26",
+   "end": "1967-08-26",
+   "location": "北京钓鱼台",
+   "theme": "周恩来主持，传达毛泽东关于处理王力、关锋、戚本禹的指示；当场宣布对王力、关锋隔离审查（对外称“请假检讨”），戚本禹停职写检查",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S15",
+     "title": "揭秘“救火队长”周恩来如何在“文革”中苦撑危局",
+     "url": "http://zhouenlai.people.com.cn/n1/2019/0725/c409117-31256646-4.html"
+    },
+    {
+     "id": "S17",
+     "title": "中央文革小组的历史沿革及立废原因探析",
+     "url": "https://www.aisixiang.com/data/16339.html"
+    }
+   ]
+  },
+  {
+   "id": "cr-group-19680718",
+   "kind": "cr_group",
+   "term": 8,
+   "session": null,
+   "name": "中央文革碰头会",
+   "short": "中央文革碰头会",
+   "start": "1968-07-18",
+   "end": "1968-07-18",
+   "location": "北京",
+   "theme": "根据毛泽东 7 月 17 日要求，讨论国际形势、国内形势、召开九大和八届十二中全会四个问题；7 月 21 日毛泽东圈阅周恩来关于会议情况的报告",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S16",
+     "title": "毛泽东在 1968 年（中）",
+     "url": "https://m.mzfxw.com/articles/123530.html"
+    }
+   ]
+  },
+  {
+   "id": "cr-group-19680915",
+   "kind": "cr_group",
+   "term": 8,
+   "session": null,
+   "name": "中央文革碰头会",
+   "short": "中央文革碰头会",
+   "start": "1968-09-15",
+   "end": "1968-09-15",
+   "location": "北京",
+   "theme": "晚间讨论召开八届扩大的十二中全会，曾议在九大前推选中央革命委员会作为临时最高权力机关；9 月 20 日毛泽东批示认为暂不宜成立中央革命委员会，全会也不必扩大很多人",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S16",
+     "title": "毛泽东在 1968 年（中）",
+     "url": "https://m.mzfxw.com/articles/123530.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-08-12",
+   "kind": "plenum",
+   "term": 8,
+   "session": 12,
+   "name": "八届十二中全会（扩大）",
+   "short": "八届十二中全会",
+   "start": "1968-10-13",
+   "end": "1968-10-31",
+   "location": "北京",
+   "theme": "错误批准对刘少奇的审查报告",
+   "documents": "批准《关于叛徒、内奸、工贼刘少奇罪行的审查报告》；《关于九大代表产生的决定》《关于中国共产党章程（草案）的决定》",
+   "personnel": "错误决定把刘少奇永远开除出党、撤销党内外一切职务；递补黄永胜、许世友等 10 人为中央委员",
+   "sources": [
+    {
+     "title": "八届十二中全会公报"
+    }
+   ]
+  },
+  {
+   "id": "cr-group-19690219",
+   "kind": "cr_group",
+   "term": 8,
+   "session": null,
+   "name": "中央文革碰头会",
+   "short": "中央文革碰头会",
+   "start": "1969-02-19",
+   "end": "1969-02-19",
+   "location": "北京",
+   "theme": "毛泽东在会上要求陈毅、徐向前、聂荣臻、叶剑英研究国际问题，由陈毅挂帅；此后四位老帅举行国际形势座谈会，成为调整对外战略的重要参考",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S18",
+     "title": "晚年毛泽东眼里的老干部",
+     "url": "http://dangshi.people.com.cn/n1/2016/0203/c85037-28108814.html"
+    }
+   ]
+  },
+  {
+   "id": "cr-group-19690315",
+   "kind": "cr_group",
+   "term": 8,
+   "session": null,
+   "name": "中央文革碰头会",
+   "short": "中央文革碰头会",
+   "start": "1969-03-15",
+   "end": "1969-03-15",
+   "location": "北京",
+   "theme": "珍宝岛自卫反击战期间，毛泽东在会上着重谈准备打仗问题；会议听取战况汇报并作出战备部署",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S18",
+     "title": "晚年毛泽东眼里的老干部",
+     "url": "http://dangshi.people.com.cn/n1/2016/0203/c85037-28108814.html"
+    },
+    {
+     "id": "S19",
+     "title": "中国共产党大事记·1969 年",
+     "url": "http://cpc.people.com.cn/GB/64162/64164/4416087.html"
+    }
+   ]
+  },
+  {
+   "id": "cr-group-19690322",
+   "kind": "cr_group",
+   "term": 8,
+   "session": null,
+   "name": "中央文革碰头会",
+   "short": "中央文革碰头会",
+   "start": "1969-03-22",
+   "end": "1969-03-22",
+   "location": "北京",
+   "theme": "毛泽东再次召集会议，要求几位老同志“管宽一些”，关注军事、政治、国内、国外问题；同时谈九大准备和老干部安排",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S18",
+     "title": "晚年毛泽东眼里的老干部",
+     "url": "http://dangshi.people.com.cn/n1/2016/0203/c85037-28108814.html"
+    }
+   ]
+  },
+  {
+   "id": "congress-09-1",
+   "kind": "congress",
+   "term": 9,
+   "session": 1,
+   "name": "中共九大",
+   "short": "中共九大",
+   "start": "1969-04-01",
+   "end": "1969-04-24",
+   "location": "北京",
+   "theme": "在“文革”期间召开，确立“无产阶级专政下继续革命”理论，把林彪作为接班人写入党章",
+   "documents": "政治报告（林彪）；《中国共产党章程》",
+   "personnel": "选举第九届中央委员会",
+   "sources": [
+    {
+     "title": "中国共产党新闻网·历次党代会"
+    }
+   ]
+  },
+  {
+   "id": "plenum-09-01",
+   "kind": "plenum",
+   "term": 9,
+   "session": 1,
+   "name": "九届一中全会",
+   "short": "九届一中全会",
+   "start": "1969-04-28",
+   "end": "1969-04-28",
+   "location": "北京",
+   "theme": "选举中央领导机构",
+   "documents": "（选举中央领导机构）",
+   "personnel": "主席毛泽东；副主席林彪；政治局常委毛泽东、林彪、陈伯达、周恩来、康生",
+   "sources": [
+    {
+     "title": "九届一中全会公报"
+    }
+   ]
+  },
+  {
+   "id": "work-conference-19700317",
+   "kind": "work_conference",
+   "term": 9,
+   "session": null,
+   "name": "中央工作会议",
+   "short": "中央工作会议",
+   "start": "1970-03-17",
+   "end": "1970-03-20",
+   "location": "北京",
+   "theme": "讨论召开四届全国人大和修改宪法；多数与会者赞同毛泽东关于不设国家主席的建议；林彪随后提出设国家主席，毛泽东与林彪之间的分歧逐步公开化",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S18",
+     "title": "中国共产党大事记·1970 年",
+     "url": "http://cpc.people.com.cn/GB/64162/64164/4416088.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-09-02",
+   "kind": "plenum",
+   "term": 9,
+   "session": 2,
+   "name": "九届二中全会",
+   "short": "九届二中全会",
+   "start": "1970-08-23",
+   "end": "1970-09-06",
+   "location": "庐山",
+   "theme": "讨论修改宪法、国民经济计划、战备；林彪集团阴谋设国家主席",
+   "documents": "基本通过《中华人民共和国宪法修改草案》",
+   "personnel": "陈伯达受审查",
+   "sources": [
+    {
+     "title": "党史／人民网"
+    }
+   ]
+  },
+  {
+   "id": "politburo-19730310",
+   "kind": "politburo",
+   "term": 9,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "1973-03-10",
+   "end": "1973-03-10",
+   "location": "北京",
+   "theme": "根据毛泽东批示，决定恢复邓小平党的组织生活和国务院副总理职务",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S7",
+     "title": "中国共产党大事记·1973 年",
+     "url": "http://cpc.people.com.cn/GB/64162/64164/4416100.html"
+    }
+   ]
+  },
+  {
+   "id": "work-conference-19730520",
+   "kind": "work_conference",
+   "term": 9,
+   "session": null,
+   "name": "中央工作会议",
+   "short": "中央工作会议",
+   "start": "1973-05-20",
+   "end": "1973-05-31",
+   "location": "北京",
+   "theme": "周恩来主持，为党的十大作准备；讨论政治报告、党章修改、十大代表产生、批林整风和 1973 年国民经济计划等；邓小平出席会议，会议传达了中央关于恢复其组织生活和国务院副总理职务的文件",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S19",
+     "title": "“十大”的筹备：中央工作会议的召开",
+     "url": "https://www.dswxyjy.org.cn/n/2012/1225/c244516-20007745.html"
+    }
+   ]
+  },
+  {
+   "id": "congress-10-1",
+   "kind": "congress",
+   "term": 10,
+   "session": 1,
+   "name": "中共十大",
+   "short": "中共十大",
+   "start": "1973-08-24",
+   "end": "1973-08-28",
+   "location": "北京",
+   "theme": "周恩来作政治报告，王洪文作修改党章报告",
+   "documents": "政治报告（周恩来）、《关于修改党章的报告》、《中国共产党章程》",
+   "personnel": "选举第十届中央委员会（中央委员 195 人、候补中央委员 124 人）",
+   "sources": [
+    {
+     "title": "中国共产党新闻网·历次党代会"
+    }
+   ]
+  },
+  {
+   "id": "plenum-10-01",
+   "kind": "plenum",
+   "term": 10,
+   "session": 1,
+   "name": "十届一中全会",
+   "short": "十届一中全会",
+   "start": "1973-08-30",
+   "end": "1973-08-30",
+   "location": "北京",
+   "theme": "选举中央领导机构",
+   "documents": "（选举中央领导机构）",
+   "personnel": "主席毛泽东；副主席周恩来、王洪文、康生、叶剑英、李德生；政治局常委毛泽东、王洪文、叶剑英、朱德、李德生、张春桥、周恩来、康生、董必武",
+   "sources": [
+    {
+     "title": "十届一中全会公报"
+    }
+   ]
+  },
+  {
+   "id": "politburo-19731212",
+   "kind": "politburo",
+   "term": 10,
+   "session": null,
+   "name": "政治局会议（连续多次）",
+   "short": "政治局会议（连续多次）",
+   "start": "1973-12-12",
+   "end": "1973-12-22",
+   "location": "北京",
+   "theme": "讨论全国八大军区司令员对调；提议邓小平任中央政治局委员、中央军委委员；12 月 22 日通过军委对调命令并发出邓小平任职通知",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S7",
+     "title": "中国共产党大事记·1973 年",
+     "url": "http://cpc.people.com.cn/GB/64162/64164/4416100.html"
+    },
+    {
+     "id": "S8",
+     "title": "1973 年毛泽东对军队高级领导人的一次大调整",
+     "url": "http://dangshi.people.com.cn/n/2014/1212/c85037-26194278.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-10-02",
+   "kind": "plenum",
+   "term": 10,
+   "session": 2,
+   "name": "十届二中全会",
+   "short": "十届二中全会",
+   "start": "1975-01-08",
+   "end": "1975-01-10",
+   "location": "北京",
+   "theme": "筹备四届人大",
+   "documents": "通过《宪法修改草案》等文件提请四届人大审议",
+   "personnel": "选举邓小平为中央副主席、政治局常委；同意李德生辞去中央副主席、政治局常委职务",
+   "sources": [
+    {
+     "title": "中国共产党新闻网·历次党代会"
+    }
+   ]
+  },
+  {
+   "id": "standing-19761006",
+   "kind": "standing_committee",
+   "term": 10,
+   "session": null,
+   "name": "政治局常委会会议（以召开常委会名义）",
+   "short": "政治局常委会会议（以召开常委会名义）",
+   "start": "1976-10-06",
+   "end": "1976-10-06",
+   "location": "北京中南海怀仁堂",
+   "theme": "华国锋、叶剑英等以审议《毛泽东选集》第五卷和毛主席纪念堂选址为名通知开会，先后对张春桥、王洪文、姚文元宣布隔离审查，同时派人对江青宣布同样决定；当晚中央政治局紧急会议通过华国锋任中央主席、中央军委主席",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S20",
+     "title": "新中国峥嵘岁月｜1976 年：十月的胜利",
+     "url": "http://www.xinhuanet.com/politics/70zn/2019-10/07/c_1125076310.htm"
+    }
+   ]
+  },
+  {
+   "id": "work-conference-19770310",
+   "kind": "work_conference",
+   "term": 10,
+   "session": null,
+   "name": "中央工作会议",
+   "short": "中央工作会议",
+   "start": "1977-03-10",
+   "end": "1977-03-22",
+   "location": "北京",
+   "theme": "粉碎“四人帮”后首次中央工作会议；初步总结揭批工作并部署 1977 年任务；华国锋坚持“两个凡是”，继续认定天安门事件为“反革命事件”；陈云、王震等提出让邓小平复出、为天安门事件平反",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S20",
+     "title": "中国共产党大事记·1977 年",
+     "url": "http://cpc.people.com.cn/GB/64162/64164/4416108.html"
+    },
+    {
+     "id": "S21",
+     "title": "“两个凡是”的推行和对这一方针的抵制",
+     "url": "https://www.dswxyjy.org.cn/n/2013/0118/c244520-20246667.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-10-03",
+   "kind": "plenum",
+   "term": 10,
+   "session": 3,
+   "name": "十届三中全会",
+   "short": "十届三中全会",
+   "start": "1977-07-16",
+   "end": "1977-07-21",
+   "location": "北京",
+   "theme": "追认华国锋职务，恢复邓小平职务，处理“四人帮”问题",
+   "documents": "《关于追认华国锋任中共中央主席、中央军委主席的决议》《关于恢复邓小平同志职务的决议》《关于王洪文、张春桥、江青、姚文元反党集团的决议》及关于提前召开十一大的决定",
+   "personnel": "恢复邓小平各项职务；开除王洪文、张春桥、江青、姚文元党籍、撤销一切职务",
+   "sources": [
+    {
+     "title": "十届三中全会公报"
+    }
+   ]
+  },
+  {
+   "id": "congress-11-1",
+   "kind": "congress",
+   "term": 11,
+   "session": 1,
+   "name": "中共十一大",
+   "short": "中共十一大",
+   "start": "1977-08-12",
+   "end": "1977-08-18",
+   "location": "北京",
+   "theme": "宣告“文化大革命”结束，重申建设社会主义现代化强国；但仍坚持“两个凡是”等错误方针",
+   "documents": "政治报告（华国锋）、《关于修改党的章程的报告》（叶剑英）、《中国共产党章程》",
+   "personnel": "选举第十一届中央委员会（中央委员 201 人、候补中央委员 132 人）",
+   "sources": [
+    {
+     "title": "中国共产党新闻网·历次党代会"
+    }
+   ]
+  },
+  {
+   "id": "plenum-11-01",
+   "kind": "plenum",
+   "term": 11,
+   "session": 1,
+   "name": "十一届一中全会",
+   "short": "十一届一中全会",
+   "start": "1977-08-19",
+   "end": "1977-08-19",
+   "location": "北京",
+   "theme": "选举中央领导机构",
+   "documents": "（选举中央领导机构）",
+   "personnel": "主席华国锋；副主席叶剑英、邓小平、李先念、汪东兴；政治局常委华国锋、叶剑英、邓小平、李先念、汪东兴",
+   "sources": [
+    {
+     "title": "十一届一中全会公报"
+    }
+   ]
+  },
+  {
+   "id": "plenum-11-02",
+   "kind": "plenum",
+   "term": 11,
+   "session": 2,
+   "name": "十一届二中全会",
+   "short": "十一届二中全会",
+   "start": "1978-02-18",
+   "end": "1978-02-23",
+   "location": "北京",
+   "theme": "为五届人大和五届政协作准备",
+   "documents": "通过《政府工作报告》《1976至1985年发展国民经济10年规划纲要（草案）》《中华人民共和国宪法修改草案》《关于修改宪法的报告》",
+   "personnel": "通过国家机构、政协领导成员候选人名单",
+   "sources": [
+    {
+     "title": "十一届二中全会公报"
+    }
+   ]
+  },
+  {
+   "id": "work-conference-19781110",
+   "kind": "work_conference",
+   "term": 11,
+   "session": null,
+   "name": "中央工作会议",
+   "short": "中央工作会议",
+   "start": "1978-11-10",
+   "end": "1978-12-15",
+   "location": "北京",
+   "theme": "历时 36 天。原定讨论农业和 1979、1980 两年计划；邓小平建议先讨论全党工作重点转移；陈云提出解决历史遗留问题，促成天安门事件等重大错案平反；邓小平在闭幕会作《解放思想，实事求是，团结一致向前看》讲话，为十一届三中全会作准备",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S22",
+     "title": "1978 年中央工作会议",
+     "url": "https://www.dswxyjy.org.cn/n/2013/0125/c244520-20323459.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-11-03",
+   "kind": "plenum",
+   "term": 11,
+   "session": 3,
+   "name": "十一届三中全会",
+   "short": "十一届三中全会",
+   "start": "1978-12-18",
+   "end": "1978-12-22",
+   "location": "北京",
+   "theme": "实现伟大历史转折：把工作重点转移到社会主义现代化建设上来",
+   "documents": "全会公报；同意将《中共中央关于加快农业发展若干问题的决定（草案）》和《农村人民公社工作条例（试行草案）》下发试行",
+   "personnel": "增选陈云为政治局委员、常委、副主席，邓颖超、胡耀邦、王震为政治局委员；增补黄克诚、宋任穷等为中央委员；选举陈云为中央纪委第一书记",
+   "sources": [
+    {
+     "title": "十一届三中全会公报"
+    }
+   ]
+  },
+  {
+   "id": "work-conference-19790405",
+   "kind": "work_conference",
+   "term": 11,
+   "session": null,
+   "name": "中央工作会议",
+   "short": "中央工作会议",
+   "start": "1979-04-05",
+   "end": "1979-04-28",
+   "location": "北京",
+   "theme": "主要讨论经济调整问题；李先念代表中央讲话，提出“调整、改革、整顿、提高”的新“八字方针”，决定从 1979 年起用三年时间调整国民经济；邓小平支持广东在深圳、珠海、汕头办出口加工区的设想，同年 7 月中央正式批准兴办四个经济特区",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S23",
+     "title": "中国共产党大事记·1979 年",
+     "url": "http://cpc.people.com.cn/GB/64162/64164/4416113.html"
+    },
+    {
+     "id": "S24",
+     "title": "党史百年·天天读 4 月 5 日",
+     "url": "https://www.dswxyjy.org.cn/GB/434461/434465/434731/index.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-11-04",
+   "kind": "plenum",
+   "term": 11,
+   "session": 4,
+   "name": "十一届四中全会",
+   "short": "十一届四中全会",
+   "start": "1979-09-25",
+   "end": "1979-09-28",
+   "location": "北京",
+   "theme": "讨论通过叶剑英国庆讲话和加快农业发展的决定",
+   "documents": "《中共中央关于加快农业发展若干问题的决定》；叶剑英《在庆祝中华人民共和国成立三十周年大会上的讲话》",
+   "personnel": "无重大人事变动",
+   "sources": [
+    {
+     "title": "十一届四中全会公报"
+    }
+   ]
+  },
+  {
+   "id": "plenum-11-05",
+   "kind": "plenum",
+   "term": 11,
+   "session": 5,
+   "name": "十一届五中全会",
+   "short": "十一届五中全会",
+   "start": "1980-02-23",
+   "end": "1980-02-29",
+   "location": "北京",
+   "theme": "加强和改善党的领导，为刘少奇平反，为十二大作准备",
+   "documents": "《关于党内政治生活的若干准则》《关于为刘少奇同志平反的决议》；通过《中国共产党章程（草案）》、关于提前召开十二大的决定",
+   "personnel": "增选胡耀邦、赵紫阳为政治局常委；重设中央书记处，胡耀邦任总书记；批准汪东兴、纪登奎、吴德、陈锡联辞职；撤销对刘少奇的错误决议",
+   "sources": [
+    {
+     "title": "十一届五中全会公报"
+    }
+   ]
+  },
+  {
+   "id": "politburo-19800818",
+   "kind": "politburo",
+   "term": 11,
+   "session": null,
+   "name": "政治局扩大会议",
+   "short": "政治局扩大会议",
+   "start": "1980-08-18",
+   "end": "1980-08-23",
+   "location": "北京",
+   "theme": "讨论党和国家领导制度改革等问题；邓小平作《党和国家领导制度的改革》讲话",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S9",
+     "title": "党的扩大会议制度如何建立",
+     "url": "https://www.12371.cn/2023/04/14/ARTI1681448589475448.shtml"
+    }
+   ]
+  },
+  {
+   "id": "politburo-19801110",
+   "kind": "politburo",
+   "term": 11,
+   "session": null,
+   "name": "政治局会议（连续 9 次）",
+   "short": "政治局会议（连续 9 次）",
+   "start": "1980-11-10",
+   "end": "1980-12-05",
+   "location": "北京",
+   "theme": "讨论向十一届六中全会提出的人事变动方案；建议同意华国锋辞去中央主席、军委主席，选举胡耀邦为中央主席、邓小平为军委主席，并在六中全会前由胡耀邦、邓小平分别主持中央政治局常委会和军委工作",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S10",
+     "title": "中共中央机构沿革概要（八）",
+     "url": "http://www.qhbb.gov.cn/gg/202311/t20231129_105230.html"
+    }
+   ]
+  },
+  {
+   "id": "work-conference-19801216",
+   "kind": "work_conference",
+   "term": 11,
+   "session": null,
+   "name": "中央工作会议",
+   "short": "中央工作会议",
+   "start": "1980-12-16",
+   "end": "1980-12-25",
+   "location": "北京",
+   "theme": "讨论经济形势和进一步调整问题；确定“经济上进一步调整，政治上进一步安定”的方针，压缩基本建设、平衡财政信贷、稳定物价；邓小平作《贯彻调整方针，保证安定团结》讲话",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S25",
+     "title": "中央工作会议（1980 年 12 月 16—25 日）",
+     "url": "http://www.reformdata.org/1980/1216/22647.shtml"
+    }
+   ]
+  },
+  {
+   "id": "politburo-19810519",
+   "kind": "politburo",
+   "term": 11,
+   "session": null,
+   "name": "政治局扩大会议",
+   "short": "政治局扩大会议",
+   "start": "1981-05-19",
+   "end": "1981-05-19",
+   "location": "北京",
+   "theme": "讨论《关于建国以来党的若干历史问题的决议》稿",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S11",
+     "title": "邓小平主持起草《历史决议》：科学评价毛泽东和毛泽东思想",
+     "url": "https://www.dswxyjy.org.cn/n1/2019/0228/c423730-30922702.html"
+    },
+    {
+     "id": "S9",
+     "title": "党的扩大会议制度如何建立",
+     "url": "https://www.12371.cn/2023/04/14/ARTI1681448589475448.shtml"
+    }
+   ]
+  },
+  {
+   "id": "politburo-19810613",
+   "kind": "politburo",
+   "term": 11,
+   "session": null,
+   "name": "政治局扩大会议",
+   "short": "政治局扩大会议",
+   "start": "1981-06-13",
+   "end": "1981-06-13",
+   "location": "北京",
+   "theme": "原则通过《关于建国以来党的若干历史问题的决议》草案，提交十一届六中全会审议",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S11",
+     "title": "邓小平主持起草《历史决议》：科学评价毛泽东和毛泽东思想",
+     "url": "https://www.dswxyjy.org.cn/n1/2019/0228/c423730-30922702.html"
+    },
+    {
+     "id": "S9",
+     "title": "党的扩大会议制度如何建立",
+     "url": "https://www.12371.cn/2023/04/14/ARTI1681448589475448.shtml"
+    }
+   ]
+  },
+  {
+   "id": "plenum-11-06",
+   "kind": "plenum",
+   "term": 11,
+   "session": 6,
+   "name": "十一届六中全会",
+   "short": "十一届六中全会",
+   "start": "1981-06-27",
+   "end": "1981-06-29",
+   "location": "北京",
+   "theme": "通过《关于建国以来党的若干历史问题的决议》，改选中央领导",
+   "documents": "《关于建国以来党的若干历史问题的决议》",
+   "personnel": "同意华国锋辞去中央主席、军委主席；选举胡耀邦为中央主席、赵紫阳和华国锋为副主席、邓小平为军委主席；增选习仲勋为书记处书记",
+   "sources": [
+    {
+     "title": "十一届六中全会公报"
+    }
+   ]
+  },
+  {
+   "id": "politburo-19820111",
+   "kind": "politburo",
+   "term": 11,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "1982-01-11",
+   "end": "1982-01-11",
+   "location": "北京",
+   "theme": "讨论中央机构精简问题；邓小平作《精简机构是一场革命》讲话",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S10",
+     "title": "中共中央机构沿革概要（八）",
+     "url": "http://www.qhbb.gov.cn/gg/202311/t20231129_105230.html"
+    },
+    {
+     "id": "S9",
+     "title": "党的扩大会议制度如何建立",
+     "url": "https://www.12371.cn/2023/04/14/ARTI1681448589475448.shtml"
+    }
+   ]
+  },
+  {
+   "id": "politburo-19820113",
+   "kind": "politburo",
+   "term": 11,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "1982-01-13",
+   "end": "1982-01-13",
+   "location": "北京",
+   "theme": "讨论中央机构精简问题；会议提出干部“四化”问题",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S10",
+     "title": "中共中央机构沿革概要（八）",
+     "url": "http://www.qhbb.gov.cn/gg/202311/t20231129_105230.html"
+    },
+    {
+     "id": "S9",
+     "title": "党的扩大会议制度如何建立",
+     "url": "https://www.12371.cn/2023/04/14/ARTI1681448589475448.shtml"
+    }
+   ]
+  },
+  {
+   "id": "plenum-11-07",
+   "kind": "plenum",
+   "term": 11,
+   "session": 7,
+   "name": "十一届七中全会",
+   "short": "十一届七中全会",
+   "start": "1982-08-06",
+   "end": "1982-08-06",
+   "location": "北京",
+   "theme": "为十二大作最后准备",
+   "documents": "通过中央委员会向十二大的报告和《中国共产党章程（修改草案）》；《关于召开党的第十二次全国代表大会的决议》",
+   "personnel": "无重大人事变动",
+   "sources": [
+    {
+     "title": "十一届七中全会公报"
+    }
+   ]
+  },
+  {
+   "id": "congress-12-1",
+   "kind": "congress",
+   "term": 12,
+   "session": 1,
+   "name": "中国共产党第十二次全国代表大会",
+   "short": "中共十二大",
+   "start": "1982-09-01",
+   "end": "1982-09-11",
+   "location": "北京",
+   "theme": "全面开创社会主义现代化建设新局面；建设有中国特色的社会主义",
+   "documents": "新党章；关于十一届中央委员会报告、党章、中央纪委工作报告的决议；确认十一届三中、四中全会增补中央委员的决定",
+   "personnel": "选举十二届中央委员210人、候补委员138人；中顾委委员172人；中央纪委委员132人",
+   "detail": {
+    "theme": "邓小平致开幕词，提出“走自己的道路，建设有中国特色的社会主义”；胡耀邦作《全面开创社会主义现代化建设的新局面》的报告。大会确定全面开创社会主义现代化建设新局面的纲领，提出团结全国各族人民，自力更生，艰苦奋斗，逐步实现工业、农业、国防和科学技术现代化，把我国建设成为高度文明、高度民主的社会主义国家的任务，并确定到20世纪末经济建设的战略目标。",
+    "documents": "审议通过胡耀邦代表十一届中央委员会所作的报告；通过《关于十一届中央委员会报告的决议》《关于〈中国共产党章程〉的决议》《关于中央纪律检查委员会工作报告的决议》，通过新修改的《中国共产党章程》；预备会议还通过《关于确认十一届三中、四中全会增补中央委员的决定的决议》。",
+    "personnel": "大会选举产生第十二届中央委员会，由210名中央委员和138名候补委员组成；选举产生中央顾问委员会，由172名委员组成；选举产生中央纪律检查委员会，由132名委员组成。中央政治局、中央政治局常委会、总书记、中央书记处和中央军委由随后召开的十二届一中全会选举或决定。"
+   },
+   "sources": [
+    {
+     "id": "C12",
+     "title": "中国共产党第十二次全国代表大会简介",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64565/65448/4429492.html"
+    },
+    {
+     "id": "C12R",
+     "title": "胡耀邦在中国共产党第十二次全国代表大会上的报告——《全面开创社会主义现代化建设的新局面》",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64565/65448/4526430.html"
+    },
+    {
+     "id": "E12CONF",
+     "title": "关于确认十一届三中、四中全会增补中央委员的决定的决议",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64565/65448/4429500.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-12-01",
+   "kind": "plenum",
+   "term": 12,
+   "session": 1,
+   "name": "中国共产党第十二届中央委员会第一次全体会议",
+   "short": "十二届一中全会",
+   "start": "1982-09-12",
+   "end": "1982-09-13",
+   "location": "北京",
+   "theme": "选举新一届中央领导机构；部署当前和明年工作",
+   "documents": "一中全会公报第一号、第二号；胡耀邦就当前和明年工作讲话",
+   "personnel": "胡耀邦任总书记；政治局委员25人、候补委员3人，常委6人；批准中顾委、中央纪委领导成员",
+   "detail": {
+    "theme": "9月12日选举中央政治局委员、候补委员，中央政治局常务委员会委员，中央委员会总书记，通过中央书记处书记、候补书记，决定中央军委主席、副主席；9月13日继续举行，批准中央顾问委员会和中央纪律检查委员会全体会议选举产生的领导成员。胡耀邦代表新产生的中央书记处就当前和明年工作部署讲话。",
+    "documents": "会议形成《第十二届中央委员会第一次全体会议公报》第一号、第二号；第一号公布选举和决定的人选，第二号公布批准中顾委、中央纪委领导成员及会议闭幕情况。",
+    "personnel": "中央政治局委员（按姓氏笔画）：万里、习仲勋、王震、韦国清（壮族）、乌兰夫（蒙古族）、方毅、邓小平、邓颖超（女）、叶剑英、李先念、李德生、杨尚昆、杨得志、余秋里、宋任穷、张廷发、陈云、赵紫阳、胡乔木、胡耀邦、聂荣臻、倪志福、徐向前、彭真、廖承志；候补委员：姚依林、秦基伟、陈慕华（女）。政治局常委：胡耀邦、叶剑英、邓小平、赵紫阳、李先念、陈云；总书记：胡耀邦。中央书记处书记：万里、习仲勋、邓力群、杨勇、余秋里、谷牧、陈丕显、胡启立、姚依林，候补书记：乔石、郝建秀（女）。中央军委主席：邓小平，副主席：叶剑英、徐向前、聂荣臻、杨尚昆（常务副主席）。批准中央顾问委员会主任邓小平，副主任薄一波、许世友、谭震林、李维汉；批准中央纪律检查委员会第一书记陈云，第二书记黄克诚，常务书记王鹤寿，书记王从吾、韩光、李昌、马国瑞、韩天石。"
+   },
+   "sources": [
+    {
+     "id": "P1201",
+     "title": "第十二届中央委员会第一次全体会议公报（第一号）",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64565/65376/4429537.html"
+    },
+    {
+     "id": "E1201B",
+     "title": "第十二届中央委员会第一次全体会议公报（第二号）",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64565/65376/4429538.html"
+    },
+    {
+     "id": "E1201C",
+     "title": "中央纪律检查委员会历史沿革",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/n/2013/0904/c75234-22804679.html"
+    },
+    {
+     "id": "E1201D",
+     "title": "中央顾问委员会委员名单（共172人）",
+     "publisher": "中国机构编制网（来源：人民日报1982-09-11）",
+     "url": "https://scopsr.gov.cn/zlzx/ddh/ddh17_3983/ddh170/201811/t20181121_328503.html"
+    }
+   ]
+  },
+  {
+   "id": "politburo-19830422",
+   "kind": "politburo",
+   "term": 12,
+   "session": null,
+   "name": "政治局扩大会议",
+   "short": "政治局扩大会议",
+   "start": "1983-04-22",
+   "end": "1983-04-22",
+   "location": "北京",
+   "theme": "审议并原则批准国务院港澳办公室关于解决香港问题的修改方案，确定对香港恢复行使主权后的基本方针政策",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S31",
+     "title": "1978～1982 年中国收回香港的决策背景与过程",
+     "url": "http://hprc.cssn.cn/gsyj/dfsz/xgdds/201712/t20171204_4150253.html"
+    },
+    {
+     "id": "S9",
+     "title": "党的扩大会议制度如何建立",
+     "url": "https://www.12371.cn/2023/04/14/ARTI1681448589475448.shtml"
+    }
+   ]
+  },
+  {
+   "id": "plenum-12-02",
+   "kind": "plenum",
+   "term": 12,
+   "session": 2,
+   "name": "中国共产党第十二届中央委员会第二次全体会议",
+   "short": "十二届二中全会",
+   "start": "1983-10-11",
+   "end": "1983-10-12",
+   "location": "北京",
+   "theme": "整党；通过整党决定，部署整党工作",
+   "documents": "《中共中央关于整党的决定》",
+   "personnel": "选举中央整党工作指导委员会（胡耀邦任主任）；递补杨泰芳、郎大忠为中央委员；增补5名中顾委委员",
+   "detail": {
+    "theme": "全会讨论并通过《中共中央关于整党的决定》，规定整党的基本方针、基本任务、基本政策和基本方法。邓小平、陈云就整党问题讲话，邓小平还提出加强思想战线工作的问题。",
+    "documents": "通过《中共中央关于整党的决定》。会议公告另载有《中共中央整党工作指导委员会名单》。",
+    "personnel": "选举产生中央整党工作指导委员会：主任胡耀邦；副主任万里、余秋里、薄一波（常务副主任）、胡启立、王鹤寿；委员邓力群、陈野苹、王从吾、韩光、康克清（女）、伍修权、洪学智、甘渭汉、郑天翔、蒋南翔、顾大椿、黄镇、雍文涛、王兆国、郭建（女）、张秀山；顾问王震、杨尚昆、胡乔木、习仲勋、宋任穷。递补候补中央委员杨泰芳、郎大忠（傣族）为中央委员。决定增补魏文伯、奎璧（蒙古族）、张苏、杜星垣、贾庭三为中央顾问委员会委员，以后提请下届党的全国代表大会追认。"
+   },
+   "sources": [
+    {
+     "id": "P1202",
+     "title": "第十二届中央委员会第二次全体会议公报",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64565/65377/4429532.html"
+    },
+    {
+     "id": "E1202A",
+     "title": "中共中央整党工作指导委员会名单",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64565/65377/4429529.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-12-03",
+   "kind": "plenum",
+   "term": 12,
+   "session": 3,
+   "name": "中国共产党第十二届中央委员会第三次全体会议",
+   "short": "十二届三中全会",
+   "start": "1984-10-20",
+   "end": "1984-10-20",
+   "location": "北京",
+   "theme": "经济体制改革，重点由农村转向以城市为重点的整个经济体制",
+   "documents": "《中共中央关于经济体制改革的决定》；关于1985年9月召开党的全国代表会议的决定",
+   "personnel": "本次全会未作中央领导机构成员增补；组织事项列入1985年全国代表会议议题",
+   "detail": {
+    "theme": "全会一致通过《中共中央关于经济体制改革的决定》，阐明加快以城市为重点的整个经济体制改革的必要性、紧迫性，规定改革的方向、性质、任务和各项基本方针政策，是指导经济体制改革的纲领性文件。",
+    "documents": "通过《中共中央关于经济体制改革的决定》；通过《中国共产党第十二届中央委员会第三次全体会议关于召开党的全国代表会议的决定》，决定于1985年9月召开全国代表会议，议题为讨论通过第七个五年计划纲要的建议和增选中央委员会成员等组织事项。",
+    "personnel": "本次全会没有直接增选、递补或处分中央委员会成员；有关增选中央委员会成员等组织事项，会议决定列入1985年全国代表会议议题（该会议不计入本表50场）。"
+   },
+   "sources": [
+    {
+     "id": "P1203",
+     "title": "第十二届中央委员会第三次全体会议公报",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64565/65378/4429527.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-12-04",
+   "kind": "plenum",
+   "term": 12,
+   "session": 4,
+   "name": "中国共产党第十二届中央委员会第四次全体会议",
+   "short": "十二届四中全会",
+   "start": "1985-09-16",
+   "end": "1985-09-16",
+   "location": "北京",
+   "theme": "讨论“七五”计划建议草案；推进中央领导机构成员新老交替",
+   "documents": "原则通过“七五”计划建议（草案）；决定9月18日召开全国代表会议；同意一批老同志不再担任三个委员会成员",
+   "personnel": "同意中央委员、候补委员64人，中顾委委员36人，中央纪委委员31人不再担任（共131人）；提请全国代表会议审议",
+   "detail": {
+    "theme": "全会讨论并原则通过《中共中央关于制定国民经济和社会发展第七个五年计划的建议（草案）》，决定提请党的全国代表会议审议；讨论确定进一步实现中央领导机构成员新老交替的原则。",
+    "documents": "原则通过《中共中央关于制定国民经济和社会发展第七个五年计划的建议（草案）》；决定1985年9月18日召开中国共产党全国代表会议；收到并同意一批老同志请求不再担任中央委员会委员和候补委员、中央顾问委员会委员、中央纪律检查委员会委员的信，提请全国代表会议审议并向其报告；给叶剑英、黄克诚写致敬信。",
+    "personnel": "同意不再担任三个委员会成员共131人：中央委员、候补中央委员64人，中央顾问委员会委员36人，中央纪律检查委员会委员31人。64名中央委员、候补委员为叶剑英、邓颖超、徐向前、聂荣臻、乌兰夫、王震、韦国清、李德生、宋任穷、张廷发、于桑、马文瑞、王谦、王六生、王金山、王恩茂、王鹤寿、白栋材、朱穆之、任仲夷、刘震、刘华清、刘志坚、刘明辉、刘复之、许家屯、孙大光、孙国治、李锐、李化民、李启明、杨易辰、肖全夫、汪东兴、张震、张爱萍、张铚秀、陈伟达、陈国栋、林乎加、周子健、郑三生、赵守一、赵苍璧、胡立教、洪学智、袁宝华、钱学森、钱瑛、高厚良、黄华、黄新廷、康克清、梁必业、梁灵光、蒋南翔、韩先楚、覃应机、鲁大东、谢振华、廖汉生、谭友林、谭启龙、谭善和。中顾委36人、中央纪委31人名单见附表A。上述请求随后由1985年全国代表会议审议通过。"
+   },
+   "sources": [
+    {
+     "id": "P1204",
+     "title": "第十二届中央委员会第四次全体会议公报",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64565/65379/4429521.html"
+    },
+    {
+     "id": "E1204A",
+     "title": "中共十二届四中全会关于同意一部分老同志不再担任中央三个委员会成员的请求提请全国代表会议审议的报告",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64565/65379/4429520.html"
+    }
+   ]
+  },
+  {
+   "id": "conference-12-1",
+   "kind": "conference",
+   "term": 12,
+   "session": null,
+   "name": "中国共产党全国代表会议",
+   "short": "1985年全国代表会议",
+   "start": "1985-09-18",
+   "end": "1985-09-23",
+   "location": "北京",
+   "theme": "审议通过“七五”计划建议；讨论中央三个委员会局部调整和增选中央委员会成员等组织事项",
+   "documents": "《中共中央关于制定国民经济和社会发展第七个五年计划的建议》",
+   "personnel": "同意131人不再担任中央三个委员会成员；增选中央委员56人、候补中央委员35人、中顾委委员56人、中纪委委员31人",
+   "sources": [
+    {
+     "id": "N1985",
+     "title": "党史上召开过的三次全国代表会议",
+     "publisher": "中国共产党新闻网（来源：学习时报）",
+     "url": "https://cpc.people.com.cn/n1/2022/1021/c443712-32548919.html"
+    },
+    {
+     "id": "N1985B",
+     "title": "中国共产党第十二次全国代表大会",
+     "publisher": "国家体育总局网站转载",
+     "url": "https://www.sport.gov.cn/n4/n133/n137/c322824/content.html"
+    },
+    {
+     "id": "N1985C",
+     "title": "中国共产党第十二届中央委员会（1982年9月—1987年11月）",
+     "publisher": "中国共产党新闻网资料中心",
+     "url": "http://cpc.people.com.cn/GB/64162/139962/8437271.html"
+    }
+   ],
+   "detail": {
+    "theme": "依据十二届四中全会决定召开，不是全国代表大会，也不是中央委员会全体会议。会议审议“七五”计划建议，讨论中央三个委员会的局部调整问题，邓小平、陈云发表讲话，李先念致闭幕词。",
+    "personnel": "同意不再担任：中央委员、候补中央委员64人，中央顾问委员会委员36人，中央纪律检查委员会委员31人，合计131人；增选中央委员56人、候补中央委员35人、中央顾问委员会委员56人、中央纪律检查委员会委员31人。部分公开资料对退出中顾委、中纪委人数有37/30与36/31两种表述，本页采用十二届四中全会报告附表名单的36/31口径。"
+   }
+  },
+  {
+   "id": "plenum-12-05",
+   "kind": "plenum",
+   "term": 12,
+   "session": 5,
+   "name": "中国共产党第十二届中央委员会第五次全体会议",
+   "short": "十二届五中全会",
+   "start": "1985-09-24",
+   "end": "1985-09-24",
+   "location": "北京",
+   "theme": "局部调整中央政治局和中央书记处，推进新老交替",
+   "documents": "全会公报；批准中顾委第五次全会、中央纪委第六次全会有关增选人选",
+   "personnel": "增选田纪云、乔石、李鹏、吴学谦、胡启立、姚依林为政治局委员；调整中央书记处；批准中顾委、中央纪委增选",
+   "detail": {
+    "theme": "全会按照进一步实现中央领导机构成员新老交替的原则，对中央政治局和中央书记处成员进行局部调整，并批准中央顾问委员会第五次全体会议、中央纪律检查委员会第六次全体会议有关增选人选。",
+    "documents": "通过《第十二届中央委员会第五次全体会议公报》，公布中央政治局、中央书记处的调整结果，并载明对中顾委、中央纪委增选人选的批准。公报未逐一列名；中顾委增选名单见《中顾委第五次全体会议公报》，中央纪委增选名单见《中央纪律检查委员会历史沿革》。",
+    "personnel": "增选田纪云、乔石、李鹏、吴学谦、胡启立、姚依林为中央政治局委员；增选和调整后中央政治局由22人组成（含候补委员）。与一中全会名单相比，调整后的公报名单未再列入叶剑英、邓颖超、徐向前、聂荣臻、乌兰夫、王震、韦国清、李德生、宋任穷、张廷发（此前已请求不再担任中央三个委员会成员）；公报的表述是“增选和调整后”，没有逐人写“免去”。根据习仲勋、谷牧、姚依林请求，同意他们不再担任中央书记处书记；增选乔石、田纪云、李鹏、郝建秀（女）、王兆国为中央书记处书记；调整后中央书记处由11人组成。批准中顾委第五次全会增选王震、李一氓、李德生、宋任穷、黄镇为常委，增选王震、宋任穷为副主任；批准中央纪委第六次全会增选王德瑛、萧洪达、陈作霖、傅杰、强晓初为常委，王鹤寿为第二书记，韩光为常务书记，强晓初、陈作霖为书记。"
+   },
+   "sources": [
+    {
+     "id": "P1205",
+     "title": "第十二届中央委员会第五次全体会议公报",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64565/65380/4429518.html"
+    },
+    {
+     "id": "E1205A",
+     "title": "中顾委第五次全体会议公报",
+     "publisher": "《人民日报》1985-09-25第1版",
+     "url": ""
+    },
+    {
+     "id": "E1201C",
+     "title": "中央纪律检查委员会历史沿革",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/n/2013/0904/c75234-22804679.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-12-06",
+   "kind": "plenum",
+   "term": 12,
+   "session": 6,
+   "name": "中国共产党第十二届中央委员会第六次全体会议",
+   "short": "十二届六中全会",
+   "start": "1986-09-28",
+   "end": "1986-09-28",
+   "location": "北京",
+   "theme": "社会主义精神文明建设；决定1987年10月召开十三大",
+   "documents": "《中共中央关于社会主义精神文明建设指导方针的决议》；关于召开党的第十三次全国代表大会的决议",
+   "personnel": "递补尹长民为中央委员",
+   "detail": {
+    "theme": "全会通过《中共中央关于社会主义精神文明建设指导方针的决议》，阐明社会主义精神文明建设的战略地位、根本任务和基本指导方针；决定1987年10月在北京召开党的第十三次全国代表大会。",
+    "documents": "通过《中共中央关于社会主义精神文明建设指导方针的决议》；通过《中国共产党第十二届中央委员会第六次全体会议关于召开党的第十三次全国代表大会的决议》，决定1987年10月在北京召开十三大。",
+    "personnel": "同意按照党章规定递补候补中央委员尹长民为中央委员。"
+   },
+   "sources": [
+    {
+     "id": "P1206",
+     "title": "第十二届中央委员会第六次全体会议公报",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64565/65381/4429517.html"
+    }
+   ]
+  },
+  {
+   "id": "politburo-19870116",
+   "kind": "politburo",
+   "term": 12,
+   "session": null,
+   "name": "政治局扩大会议",
+   "short": "政治局扩大会议",
+   "start": "1987-01-16",
+   "end": "1987-01-16",
+   "location": "北京",
+   "theme": "接受胡耀邦辞去中共中央总书记职务的请求，推选赵紫阳代理总书记；保留胡耀邦中央政治局委员、常委职务；上述决定提请下次中央全会追认",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S12",
+     "title": "中国共产党大事记·1987 年",
+     "url": "https://cpc.people.com.cn/GB/64162/64164/4416137.html"
+    },
+    {
+     "id": "S13",
+     "title": "中国共产党大事记·1987 年",
+     "url": "https://cpc.people.com.cn/GB/64162/64164/4416137.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-12-07",
+   "kind": "plenum",
+   "term": 12,
+   "session": 7,
+   "name": "中国共产党第十二届中央委员会第七次全体会议",
+   "short": "十二届七中全会",
+   "start": "1987-10-20",
+   "end": "1987-10-20",
+   "location": "北京",
+   "theme": "十三大筹备；审议报告稿、党章修正案稿和政治体制改革设想",
+   "documents": "十三大报告稿；《中国共产党章程部分条文修正案》稿；《政治体制改革总体设想》",
+   "personnel": "确认胡耀邦辞去总书记、赵紫阳代理总书记；确认撤销沈图中央委员职务",
+   "detail": {
+    "theme": "全会决定1987年10月25日在北京召开十三大；讨论并通过中央委员会向十三大的报告和《中国共产党章程部分条文修正案》，决定提请十三大审议；原则同意《政治体制改革总体设想》，决定将其主要内容写入十三大报告。",
+    "documents": "讨论并通过十二届中央委员会向党的第十三次全国代表大会的报告；讨论并通过《中国共产党章程部分条文修正案》；原则同意《政治体制改革总体设想》；决定1987年10月25日召开十三大。",
+    "personnel": "确认1987年1月16日中共中央政治局扩大会议接受胡耀邦辞去中央委员会总书记职务的请求、推选赵紫阳代理中央委员会总书记的决定；确认1987年7月14日中共中央政治局撤销沈图中央委员职务的决定。"
+   },
+   "sources": [
+    {
+     "id": "P1207",
+     "title": "第十二届中央委员会第七次全体会议公报",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64565/65382/4429510.html"
+    }
+   ]
+  },
+  {
+   "id": "congress-13-1",
+   "kind": "congress",
+   "term": 13,
+   "session": 1,
+   "name": "中国共产党第十三次全国代表大会",
+   "short": "中共十三大",
+   "start": "1987-10-25",
+   "end": "1987-11-01",
+   "location": "北京",
+   "theme": "系统阐述社会主义初级阶段理论；加快和深化改革",
+   "documents": "十三大报告；关于十二届中央委员会报告、党章部分条文修正案、中顾委工作报告、中央纪委工作报告的决议",
+   "personnel": "选举十三届中央委员175人、候补委员110人；中顾委委员200人；中央纪委委员69人",
+   "detail": {
+    "theme": "赵紫阳作《沿着有中国特色的社会主义道路前进》的报告。大会系统阐述社会主义初级阶段理论，确定党在社会主义初级阶段“一个中心、两个基本点”的基本路线，提出“三步走”的经济发展战略和经济体制改革、政治体制改革、党的建设的基本任务，明确加快和深化改革是大会的中心任务。",
+    "documents": "通过《关于十二届中央委员会报告的决议》《关于〈中国共产党章程部分条文修正案〉的决议》《关于中央顾问委员会工作报告的决议》《关于中央纪律检查委员会工作报告的决议》，通过《中国共产党章程部分条文修正案》。",
+    "personnel": "大会选举产生第十三届中央委员会，由175名中央委员和110名候补委员组成；选举产生中央顾问委员会，由200名委员组成；选举产生中央纪律检查委员会，由69名委员组成。新一届中央领导机构由十三届一中全会选举、决定和批准。"
+   },
+   "sources": [
+    {
+     "id": "C13",
+     "title": "中国共产党第十三次全国代表大会简介",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64566/65447/4441804.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-13-01",
+   "kind": "plenum",
+   "term": 13,
+   "session": 1,
+   "name": "中国共产党第十三届中央委员会第一次全体会议",
+   "short": "十三届一中全会",
+   "start": "1987-11-02",
+   "end": "1987-11-02",
+   "location": "北京",
+   "theme": "选举十三届中央领导机构",
+   "documents": "十三届一中全会公报",
+   "personnel": "赵紫阳任总书记；政治局委员17人、候补委员1人，常委5人；批准中顾委、中央纪委领导成员",
+   "detail": {
+    "theme": "全会选举中央政治局委员、候补委员，中央政治局常务委员会委员，中央委员会总书记；根据中央政治局常务委员会提名通过中央书记处书记、候补书记；决定中央军委主席、第一副主席、常务副主席；批准中央顾问委员会、中央纪律检查委员会第一次全体会议选举产生的领导成员。",
+    "documents": "通过《第十三届中央委员会第一次全体会议公报》，公布中央政治局及其常委会、总书记、中央书记处、中央军委和中央顾问委员会、中央纪律检查委员会领导成员名单。",
+    "personnel": "中央政治局委员（按姓氏笔画）：万里、田纪云、乔石、江泽民、李鹏、李铁映、李瑞环、李锡铭、杨汝岱、杨尚昆、吴学谦、宋平、赵紫阳、胡启立、胡耀邦、姚依林、秦基伟；候补委员：丁关根。政治局常委：赵紫阳、李鹏、乔石、胡启立、姚依林；总书记：赵紫阳。中央书记处书记：胡启立、乔石、芮杏文、阎明复，候补书记：温家宝。中央军委主席：邓小平，第一副主席：赵紫阳，常务副主席：杨尚昆。批准中央顾问委员会主任陈云，副主任薄一波、宋任穷；批准中央纪律检查委员会书记乔石，副书记陈作霖、李正亭、萧洪达。"
+   },
+   "sources": [
+    {
+     "id": "P1301",
+     "title": "第十三届中央委员会第一次全体会议公报",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64566/65383/4441834.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-13-02",
+   "kind": "plenum",
+   "term": 13,
+   "session": 2,
+   "name": "中国共产党第十三届中央委员会第二次全体会议",
+   "short": "十三届二中全会",
+   "start": "1988-03-15",
+   "end": "1988-03-19",
+   "location": "北京",
+   "theme": "审议中央政治局工作报告；为七届全国人大一次会议、全国政协七届一次会议作人事准备",
+   "documents": "中央政治局工作报告；拟向七届全国人大、全国政协推荐的国家机构、全国政协领导人员人选名单",
+   "personnel": "审议通过拟推荐的领导人员人选名单，未在全会直接选举中央领导机构成员",
+   "detail": {
+    "theme": "全会审议通过赵紫阳代表中央政治局所作的工作报告，肯定中央政治局组织实施十三大决议、落实经济发展战略、推进经济和政治体制改革、加强党的建设等方面的工作；审议通过拟向七届全国人大一次会议推荐的机构和全国政协领导人员人选名单，决定分别向两个会议主席团推荐。",
+    "documents": "审议通过中共中央总书记赵紫阳代表中央政治局向全会作的工作报告；审议通过拟向七届全国人大推荐的国家机构领导人员人选名单和拟向七届全国政协推荐的全国政协领导人员人选名单。",
+    "personnel": "审议通过拟推荐的国家机构领导人员和全国政协领导人员人选名单；本次全会未改选中央政治局、中央书记处、中央军委，也未递补或处分中央委员会成员。"
+   },
+   "sources": [
+    {
+     "id": "P1302",
+     "title": "第十三届中央委员会第二次全体会议公报",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64566/65384/4441837.html"
+    }
+   ]
+  },
+  {
+   "id": "work-conference-19880915",
+   "kind": "work_conference",
+   "term": 13,
+   "session": null,
+   "name": "中央工作会议（中央政治局召集）",
+   "short": "中央工作会议（中央政治局召集）",
+   "start": "1988-09-15",
+   "end": "1988-09-21",
+   "location": "北京",
+   "theme": "讨论价格、工资改革方案和明后两年经济工作；正式转向“治理经济环境、整顿经济秩序、全面深化改革”，为十三届三中全会作准备",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S26",
+     "title": "中国共产党大事记（1988 年）",
+     "url": "http://www.ce.cn/xwzx/gnsz/szyw/201105/09/t20110509_22408816.shtml"
+    },
+    {
+     "id": "S27",
+     "title": "1988 年物价闯关高层决策",
+     "url": "http://www.reformdata.org/2015/1229/26495.shtml"
+    }
+   ]
+  },
+  {
+   "id": "plenum-13-03",
+   "kind": "plenum",
+   "term": 13,
+   "session": 3,
+   "name": "中国共产党第十三届中央委员会第三次全体会议",
+   "short": "十三届三中全会",
+   "start": "1988-09-26",
+   "end": "1988-09-30",
+   "location": "北京",
+   "theme": "治理经济环境、整顿经济秩序、全面深化改革",
+   "documents": "中央政治局工作报告；《关于价格、工资改革的初步方案》；《中共中央关于加强和改进企业思想政治工作的通知》",
+   "personnel": "本次全会未作中央委员会成员增补或处分",
+   "detail": {
+    "theme": "全会听取并审议通过赵紫阳代表中央政治局所作的报告，同意中央政治局对政治经济形势的分析，批准治理经济环境、整顿经济秩序、全面深化改革的指导方针和政策措施；确定明后两年把改革和建设重点突出放到治理经济环境、整顿经济秩序上来，原则通过价格、工资改革初步方案。",
+    "documents": "审议通过中央政治局工作报告；原则通过《关于价格、工资改革的初步方案》，建议国务院根据严格控制物价上涨的要求，考虑各方面实际可能，逐步、稳妥地组织实施；原则通过《中共中央关于加强和改进企业思想政治工作的通知》。",
+    "personnel": "本次全会未增选、递补或撤销中央委员会委员、候补委员，未调整中央政治局、中央书记处和中央军委成员。"
+   },
+   "sources": [
+    {
+     "id": "P1303",
+     "title": "第十三届中央委员会第三次全体会议公报",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64566/65385/4441843.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-19890516",
+   "kind": "standing_committee",
+   "term": 13,
+   "session": null,
+   "name": "政治局常委会紧急会议",
+   "short": "政治局常委会紧急会议",
+   "start": "1989-05-16",
+   "end": "1989-05-16",
+   "location": "北京",
+   "theme": "常委多数同志认为面对严峻形势不能退让，应坚决反对动乱、制止动乱；赵紫阳坚持退让",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S21",
+     "title": "中国共产党大事记（1989 年）",
+     "url": "http://www.ce.cn/xwzx/gnsz/szyw/201105/09/t20110509_22408817.shtml"
+    }
+   ]
+  },
+  {
+   "id": "standing-19890517",
+   "kind": "standing_committee",
+   "term": 13,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "1989-05-17",
+   "end": "1989-05-17",
+   "location": "北京",
+   "theme": "决定在北京部分地区实行戒严，并于 5 月 19 日晚召开中央和北京市党政军干部大会",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S21",
+     "title": "中国共产党大事记（1989 年）",
+     "url": "http://www.ce.cn/xwzx/gnsz/szyw/201105/09/t20110509_22408817.shtml"
+    }
+   ]
+  },
+  {
+   "id": "standing-19890518",
+   "kind": "standing_committee",
+   "term": 13,
+   "session": null,
+   "name": "政治局常委扩大会议",
+   "short": "政治局常委扩大会议",
+   "start": "1989-05-18",
+   "end": "1989-05-18",
+   "location": "北京",
+   "theme": "在邓小平住地举行，决定对北京市部分地区实行戒严的部署",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S22",
+     "title": "1989 年中国改革开放大事记",
+     "url": "http://www.reformdata.org/2008/0509/1116.shtml"
+    }
+   ]
+  },
+  {
+   "id": "plenum-13-04",
+   "kind": "plenum",
+   "term": 13,
+   "session": 4,
+   "name": "中国共产党第十三届中央委员会第四次全体会议",
+   "short": "十三届四中全会",
+   "start": "1989-06-23",
+   "end": "1989-06-24",
+   "location": "北京",
+   "theme": "分析政治形势，调整中央领导机构",
+   "documents": "《关于赵紫阳同志在反党反社会主义的动乱中所犯错误的报告》",
+   "personnel": "撤销赵紫阳总书记、政治局常委、政治局委员、中央委员、中央军委第一副主席职务；江泽民任总书记；增选江泽民、宋平、李瑞环为政治局常委；调整书记处",
+   "detail": {
+    "theme": "全会分析近两个月来的政治形势，审议并通过李鹏代表中央政治局提出的《关于赵紫阳同志在反党反社会主义的动乱中所犯错误的报告》，对赵紫阳的错误作出结论，并强调继续执行十一届三中全会以来的路线、方针、政策和十三大“一个中心、两个基本点”的基本路线。",
+    "documents": "审议通过《关于赵紫阳同志在反党反社会主义的动乱中所犯错误的报告》；通过十三届四中全会公报。",
+    "personnel": "撤销赵紫阳的中央委员会总书记、中央政治局常务委员会委员、中央政治局委员、中央委员会委员和中共中央军事委员会第一副主席职务，继续审查其问题。选举江泽民为中央委员会总书记；增选江泽民、宋平、李瑞环为中央政治局常务委员会委员；增补李瑞环、丁关根为中央书记处书记。免去胡启立的中央政治局常务委员会委员、中央政治局委员、中央书记处书记职务，免去芮杏文、阎明复的中央书记处书记职务。"
+   },
+   "sources": [
+    {
+     "id": "P1304",
+     "title": "第十三届中央委员会第四次全体会议公报",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64566/65386/4441846.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-13-05",
+   "kind": "plenum",
+   "term": 13,
+   "session": 5,
+   "name": "中国共产党第十三届中央委员会第五次全体会议",
+   "short": "十三届五中全会",
+   "start": "1989-11-06",
+   "end": "1989-11-09",
+   "location": "北京",
+   "theme": "进一步治理整顿和深化改革；调整中央军委组成人员",
+   "documents": "《中共中央关于进一步治理整顿和深化改革的决定》；同意邓小平辞去中央军委主席职务的决定；关于调整中央军委组成人员的决定；关于增补杨白冰为中央书记处书记的决定",
+   "personnel": "江泽民任中央军委主席，杨尚昆任第一副主席，刘华清任副主席，杨白冰任秘书长；增补杨白冰为中央书记处书记",
+   "detail": {
+    "theme": "全会审议通过《中共中央关于进一步治理整顿和深化改革的决定》，决定用三年或者更长一点时间基本完成治理整顿任务，并强调坚持持续、稳定、协调发展经济的方针。会议高度评价邓小平辞去中央军委主席职务的表率作用。",
+    "documents": "审议通过《中共中央关于进一步治理整顿和深化改革的决定》；通过《中国共产党十三届五中全会关于同意邓小平同志辞去中共中央军事委员会主席职务的决定》《关于调整中共中央军事委员会组成人员的决定》《关于增补杨白冰同志为中央书记处书记的决定》。",
+    "personnel": "同意邓小平辞去中共中央军事委员会主席职务。决定江泽民任中央军委主席，杨尚昆任第一副主席，刘华清任副主席，杨白冰任秘书长；免去杨尚昆的中央军委秘书长职务，免去洪学智、刘华清的中央军委副秘书长职务。增补杨白冰为中央书记处书记。"
+   },
+   "sources": [
+    {
+     "id": "P1305",
+     "title": "第十三届中央委员会第五次全体会议公报",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64566/65388/4441852.html"
+    },
+    {
+     "id": "E1305A",
+     "title": "关于调整中共中央军事委员会组成人员的决定",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64566/65388/4441850.html"
+    },
+    {
+     "id": "E1305B",
+     "title": "关于增补杨白冰同志为中央书记处书记的决定",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64566/65388/4441851.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-13-06",
+   "kind": "plenum",
+   "term": 13,
+   "session": 6,
+   "name": "中国共产党第十三届中央委员会第六次全体会议",
+   "short": "十三届六中全会",
+   "start": "1990-03-09",
+   "end": "1990-03-12",
+   "location": "北京",
+   "theme": "加强党同人民群众的联系",
+   "documents": "《中共中央关于加强党同人民群众联系的决定》",
+   "personnel": "本次全会未作中央委员会成员增补或处分",
+   "detail": {
+    "theme": "全会审议通过《中共中央关于加强党同人民群众联系的决定》，强调群众路线是党的根本工作路线，要求从决策和执行、深入基层、民主法制、廉政建设、监督制度、基层组织、马克思主义群众观点教育等七个方面加强党同人民群众的联系。",
+    "documents": "审议通过《中共中央关于加强党同人民群众联系的决定》。",
+    "personnel": "本次全会未增选、递补或撤销中央委员会委员、候补委员，未调整中央政治局、中央书记处和中央军委成员。"
+   },
+   "sources": [
+    {
+     "id": "P1306",
+     "title": "第十三届中央委员会第六次全体会议公报",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64566/65389/4441854.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-13-07",
+   "kind": "plenum",
+   "term": 13,
+   "session": 7,
+   "name": "中国共产党第十三届中央委员会第七次全体会议",
+   "short": "十三届七中全会",
+   "start": "1990-12-25",
+   "end": "1990-12-30",
+   "location": "北京",
+   "theme": "审议十年规划和“八五”计划建议",
+   "documents": "《中共中央关于制定国民经济和社会发展十年规划和“八五”计划的建议》",
+   "personnel": "本次全会未作中央委员会成员增补或处分",
+   "detail": {
+    "theme": "全会审议并通过《中共中央关于制定国民经济和社会发展十年规划和“八五”计划的建议》，提出今后十年国民经济和社会发展的基本任务、奋斗目标、指导方针、产业重点和地区布局、科技教育文化任务、社会保障、体制改革和对外开放部署，为国务院编制规划纲要提供依据。",
+    "documents": "审议并通过《中共中央关于制定国民经济和社会发展十年规划和“八五”计划的建议》。",
+    "personnel": "本次全会未增选、递补或撤销中央委员会委员、候补委员，未调整中央政治局、中央书记处和中央军委成员。"
+   },
+   "sources": [
+    {
+     "id": "P1307",
+     "title": "第十三届中央委员会第七次全体会议公报",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64566/65390/4441856.html"
+    }
+   ]
+  },
+  {
+   "id": "work-conference-19910923",
+   "kind": "work_conference",
+   "term": 13,
+   "session": null,
+   "name": "中央工作会议",
+   "short": "中央工作会议",
+   "start": "1991-09-23",
+   "end": "1991-09-27",
+   "location": "北京",
+   "theme": "江泽民主持并作总结讲话，李鹏代表中央政治局讲话；着重研究进一步搞好国营大中型企业，确定 1992 年经济工作指导方针，强调把经济工作重点转移到调整结构、提高效益上来",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S28",
+     "title": "中国共产党大事记·1991 年",
+     "url": "http://cpc.people.com.cn/GB/64162/64164/4416143.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-13-08",
+   "kind": "plenum",
+   "term": 13,
+   "session": 8,
+   "name": "中国共产党第十三届中央委员会第八次全体会议",
+   "short": "十三届八中全会",
+   "start": "1991-11-25",
+   "end": "1991-11-29",
+   "location": "北京",
+   "theme": "农业和农村工作；决定1992年第四季度召开十四大",
+   "documents": "《中共中央关于进一步加强农业和农村工作的决定》；关于召开中国共产党第十四次全国代表大会的决议",
+   "personnel": "本次全会未作中央委员会成员增补或处分",
+   "detail": {
+    "theme": "全会审议并通过《中共中央关于进一步加强农业和农村工作的决定》，强调农业是经济发展、社会安定、国家自立的基础，稳定以家庭联产承包为主的责任制，深化农村改革，加强农业基础建设、农村精神文明和基层组织建设；决定十四大于1992年第四季度在北京举行。",
+    "documents": "审议并通过《中共中央关于进一步加强农业和农村工作的决定》和《关于召开中国共产党第十四次全国代表大会的决议》。",
+    "personnel": "本次全会未增选、递补或撤销中央委员会委员、候补委员，未调整中央政治局、中央书记处和中央军委成员。"
+   },
+   "sources": [
+    {
+     "id": "P1308",
+     "title": "第十三届中央委员会第八次全体会议公报",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64566/65391/4441858.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-13-09",
+   "kind": "plenum",
+   "term": 13,
+   "session": 9,
+   "name": "中国共产党第十三届中央委员会第九次全体会议",
+   "short": "十三届九中全会",
+   "start": "1992-10-05",
+   "end": "1992-10-09",
+   "location": "北京",
+   "theme": "十四大筹备；审议报告稿和党章修正案稿",
+   "documents": "十三届中央委员会报告稿；《中国共产党章程（修正案）》稿",
+   "personnel": "同意维持十三届四中全会对赵紫阳所犯错误的结论并结束审查；未改选领导机构",
+   "detail": {
+    "theme": "全会决定1992年10月12日在北京召开十四大；讨论并通过中央委员会向十四大的报告和《中国共产党章程（修正案）》，决定提请十四大审议；同意中央政治局关于对赵紫阳在1989年政治动乱中所犯错误继续审查情况的汇报，同意维持十三届四中全会结论并结束审查。",
+    "documents": "讨论并通过十三届中央委员会向党的第十四次全国代表大会的报告；讨论并通过《中国共产党章程（修正案）》；决定1992年10月12日召开十四大。",
+    "personnel": "同意维持十三届四中全会对赵紫阳所犯错误的结论并结束审查。本次全会未改选中央领导机构，未递补、增选或处分其他中央委员会成员。"
+   },
+   "sources": [
+    {
+     "id": "P1309",
+     "title": "第十三届中央委员会第九次全体会议公报",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64566/65392/4441860.html"
+    }
+   ]
+  },
+  {
+   "id": "congress-14-1",
+   "kind": "congress",
+   "term": 14,
+   "session": 1,
+   "name": "中国共产党第十四次全国代表大会",
+   "short": "中共十四大",
+   "start": "1992-10-12",
+   "end": "1992-10-18",
+   "location": "北京",
+   "theme": "确立邓小平建设有中国特色社会主义理论的指导地位；明确建立社会主义市场经济体制的改革目标",
+   "documents": "十四大报告；关于十三届中央委员会报告、中顾委工作报告、中央纪委工作报告、党章修正案的决议",
+   "personnel": "选举十四届中央委员189人、候补委员130人；中央纪委委员108人；未再选举中顾委",
+   "detail": {
+    "theme": "江泽民作《加快改革开放和现代化建设步伐，夺取有中国特色社会主义事业的更大胜利》的报告。大会确立邓小平建设有中国特色社会主义理论在全党的指导地位，概括其主要内容，明确我国经济体制改革的目标是建立社会主义市场经济体制，要求抓住机遇、加快发展、集中精力把经济建设搞上去。",
+    "documents": "通过《关于十三届中央委员会报告的决议》《关于中央顾问委员会工作报告的决议》《关于中央纪律检查委员会工作报告的决议》《关于〈中国共产党章程〉（修正案）的决议》，通过《中国共产党章程》（修正案）。大会同意关于不再设立中央顾问委员会的建议。",
+    "personnel": "大会选举产生第十四届中央委员会，由189名中央委员和130名候补委员组成；选举产生中央纪律检查委员会，由108名委员组成。大会同意不再设立中央顾问委员会，十四大未再选举产生新的中央顾问委员会。十四届一中全会选举新一届中央领导机构。"
+   },
+   "sources": [
+    {
+     "id": "C14",
+     "title": "中国共产党第十四次全国代表大会简介",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64567/65446/4441682.html"
+    },
+    {
+     "id": "E14CAC",
+     "title": "十四大关于中顾委工作报告的决议",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64567/65446/4441726.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-14-01",
+   "kind": "plenum",
+   "term": 14,
+   "session": 1,
+   "name": "中国共产党第十四届中央委员会第一次全体会议",
+   "short": "十四届一中全会",
+   "start": "1992-10-19",
+   "end": "1992-10-19",
+   "location": "北京",
+   "theme": "选举十四届中央领导机构",
+   "documents": "十四届一中全会公报",
+   "personnel": "江泽民任总书记；政治局委员20人、候补委员2人，常委7人；批准中央纪委领导成员",
+   "detail": {
+    "theme": "全会选举中央政治局委员、候补委员，中央政治局常务委员会委员，中央委员会总书记；根据中央政治局常务委员会提名通过中央书记处成员；决定中央军委组成人员；批准中央纪律检查委员会第一次全体会议选举产生的书记、副书记和常务委员会委员人选。",
+    "documents": "通过《第十四届中央委员会第一次全体会议公报》，公布中央政治局及其常委会、总书记、中央书记处、中央军委和中央纪委领导成员名单。",
+    "personnel": "中央政治局委员（按姓氏笔画）：丁关根、田纪云、朱镕基、乔石、刘华清、江泽民、李鹏、李岚清、李铁映、李瑞环、杨白冰、吴邦国、邹家华、陈希同、胡锦涛、姜春云、钱其琛、尉健行、谢非、谭绍文；候补委员：温家宝、王汉斌。政治局常委：江泽民、李鹏、乔石、李瑞环、朱镕基、刘华清、胡锦涛；总书记：江泽民。中央书记处书记：胡锦涛、丁关根、尉健行、温家宝、任建新。中央军委主席：江泽民，副主席：刘华清、张震，委员：迟浩田、张万年、于永波、傅全有。中央纪委书记：尉健行，副书记：侯宗宾、陈作霖、曹庆泽、王德瑛、徐青。"
+   },
+   "sources": [
+    {
+     "id": "P1401",
+     "title": "第十四届中央委员会第一次全体会议公报",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64567/65393/4441737.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-14-02",
+   "kind": "plenum",
+   "term": 14,
+   "session": 2,
+   "name": "中国共产党第十四届中央委员会第二次全体会议",
+   "short": "十四届二中全会",
+   "start": "1993-03-05",
+   "end": "1993-03-07",
+   "location": "北京",
+   "theme": "调整“八五”计划指标；党政机构改革；为八届全国人大、全国政协换届作人事准备",
+   "documents": "《关于调整“八五”计划若干指标的建议》；《关于党政机构改革的方案》；拟推荐的国家机构、全国政协领导人员人选名单",
+   "personnel": "审议通过拟推荐的领导人员人选名单；未在全会直接改选中央领导机构",
+   "detail": {
+    "theme": "全会审议通过《关于调整“八五”计划若干指标的建议》和《关于党政机构改革的方案》，强调抓住国内外有利时机加快改革开放和现代化建设，机构改革要转变职能、理顺关系、精兵简政、提高效率；审议通过拟向八届全国人大一次会议、全国政协八届一次会议推荐的领导人员人选名单。",
+    "documents": "审议通过《关于调整“八五”计划若干指标的建议》《关于党政机构改革的方案》；审议通过拟向八届全国人大一次会议推荐的国家机构领导人员人选名单和拟向全国政协八届一次会议推荐的全国政协领导人员人选名单，决定分别向两个会议主席团推荐。",
+    "personnel": "审议通过拟推荐的领导人员人选名单；本次全会未改选中央政治局、中央书记处、中央军委，也未递补或处分中央委员会成员。"
+   },
+   "sources": [
+    {
+     "id": "P1402",
+     "title": "第十四届中央委员会第二次全体会议公报",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64567/65394/4441742.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-14-03",
+   "kind": "plenum",
+   "term": 14,
+   "session": 3,
+   "name": "中国共产党第十四届中央委员会第三次全体会议",
+   "short": "十四届三中全会",
+   "start": "1993-11-11",
+   "end": "1993-11-14",
+   "location": "北京",
+   "theme": "建立社会主义市场经济体制",
+   "documents": "《中共中央关于建立社会主义市场经济体制若干问题的决定》",
+   "personnel": "本次全会未作中央委员会成员增补或处分",
+   "detail": {
+    "theme": "全会审议通过《中共中央关于建立社会主义市场经济体制若干问题的决定》。决定共50条、10个部分，把十四大确定的改革目标和基本原则系统化、具体化，勾画社会主义市场经济体制的基本框架，是20世纪90年代经济体制改革的行动纲领。",
+    "documents": "审议通过《中共中央关于建立社会主义市场经济体制若干问题的决定》。",
+    "personnel": "本次全会未增选、递补或撤销中央委员会委员、候补委员，未调整中央政治局、中央书记处和中央军委成员。"
+   },
+   "sources": [
+    {
+     "id": "P1403",
+     "title": "第十四届中央委员会第三次全体会议公报",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64567/65395/4441750.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-14-04",
+   "kind": "plenum",
+   "term": 14,
+   "session": 4,
+   "name": "中国共产党第十四届中央委员会第四次全体会议",
+   "short": "十四届四中全会",
+   "start": "1994-09-25",
+   "end": "1994-09-28",
+   "location": "北京",
+   "theme": "党的建设新的伟大工程",
+   "documents": "《中共中央关于加强党的建设几个重大问题的决定》",
+   "personnel": "增选黄菊为中央政治局委员；增补吴邦国、姜春云为中央书记处书记",
+   "detail": {
+    "theme": "全会集中讨论党的建设问题，作出《中共中央关于加强党的建设几个重大问题的决定》，内容分四部分：党的建设面临的形势和任务，坚持和健全民主集中制，加强和改进党的基层组织建设，培养和选拔德才兼备的领导干部。",
+    "documents": "通过《中共中央关于加强党的建设几个重大问题的决定》。",
+    "personnel": "增选黄菊为中央政治局委员；决定增补吴邦国、姜春云为中央书记处书记。"
+   },
+   "sources": [
+    {
+     "id": "P1404",
+     "title": "第十四届中央委员会第四次全体会议公报",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64567/65396/4441763.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-14-05",
+   "kind": "plenum",
+   "term": 14,
+   "session": 5,
+   "name": "中国共产党第十四届中央委员会第五次全体会议",
+   "short": "十四届五中全会",
+   "start": "1995-09-25",
+   "end": "1995-09-28",
+   "location": "北京",
+   "theme": "“九五”计划和2010年远景目标；调整充实中央军委；审查陈希同问题",
+   "documents": "《中共中央关于制定国民经济和社会发展“九五”计划和2010年远景目标的建议》；中央纪委《关于陈希同同志问题的审查报告》",
+   "personnel": "递补耿全礼、马启智为中央委员；增补张万年、迟浩田为中央军委副主席，王克、王瑞林为委员；撤销陈希同政治局委员、中央委员职务",
+   "detail": {
+    "theme": "全会审议通过“九五”计划和2010年远景目标的建议，提出实现两个具有全局意义的根本性转变：经济体制从传统计划经济体制向社会主义市场经济体制转变，经济增长方式从粗放型向集约型转变。全会还审查陈希同问题并调整中央军委组成人员。",
+    "documents": "审议通过《中共中央关于制定国民经济和社会发展“九五”计划和2010年远景目标的建议》；审议通过中央纪委《关于陈希同同志问题的审查报告》。",
+    "personnel": "递补候补中央委员耿全礼、马启智为中央委员。增补张万年、迟浩田为中央军委副主席，王克、王瑞林为中央军委委员。决定撤销陈希同的中央政治局委员、中央委员会委员职务，建议依照法律程序罢免其全国人大代表职务；因有些问题尚未查清，决定继续审查。"
+   },
+   "sources": [
+    {
+     "id": "P1405",
+     "title": "第十四届中央委员会第五次全体会议公报",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64567/65397/4441773.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-14-06",
+   "kind": "plenum",
+   "term": 14,
+   "session": 6,
+   "name": "中国共产党第十四届中央委员会第六次全体会议",
+   "short": "十四届六中全会",
+   "start": "1996-10-07",
+   "end": "1996-10-10",
+   "location": "北京",
+   "theme": "社会主义精神文明建设；决定1997年下半年召开十五大",
+   "documents": "《中共中央关于加强社会主义精神文明建设若干重要问题的决议》；关于召开党的第十五次全国代表大会的决议",
+   "personnel": "递补孙文盛为中央委员；决定中央成立精神文明建设指导委员会",
+   "detail": {
+    "theme": "全会根据“九五”计划和2010年远景目标的要求，分析社会主义精神文明建设形势，重点讨论思想道德和文化建设，通过《中共中央关于加强社会主义精神文明建设若干重要问题的决议》，确定新形势下精神文明建设的指导思想、目标任务、基本方针和重要措施；决定1997年下半年在北京召开十五大。",
+    "documents": "审议通过《中共中央关于加强社会主义精神文明建设若干重要问题的决议》和《关于召开党的第十五次全国代表大会的决议》；决定中央成立精神文明建设指导委员会，各省、自治区、直辖市可建立相应机构。",
+    "personnel": "递补候补中央委员孙文盛为中央委员；决定成立中央精神文明建设指导委员会。"
+   },
+   "sources": [
+    {
+     "id": "P1406",
+     "title": "第十四届中央委员会第六次全体会议公报",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64567/65398/4441784.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-14-07",
+   "kind": "plenum",
+   "term": 14,
+   "session": 7,
+   "name": "中国共产党第十四届中央委员会第七次全体会议",
+   "short": "十四届七中全会",
+   "start": "1997-09-06",
+   "end": "1997-09-09",
+   "location": "北京",
+   "theme": "十五大筹备；审议报告稿和党章修正案稿",
+   "documents": "十四届中央委员会报告稿；《中国共产党章程修正案》稿；中央纪委关于陈希同问题的审查报告",
+   "personnel": "递补克尤木·巴吾东为中央委员；审议通过中央纪委关于陈希同问题的审查报告",
+   "detail": {
+    "theme": "全会决定1997年9月12日在北京召开十五大；讨论并通过十四届中央委员会向十五大的报告和《中国共产党章程修正案》，决定提请十五大审议；审议通过中央纪委关于陈希同问题的审查报告，为十五大召开作准备。",
+    "documents": "讨论并通过中央委员会向党的第十五次全国代表大会的报告；讨论并通过《中国共产党章程修正案》；审议通过中央纪律检查委员会关于陈希同问题的审查报告。",
+    "personnel": "递补候补中央委员克尤木·巴吾东为中央委员；审议通过中央纪委关于陈希同问题的审查报告。公报仅记载“审议通过”，未复述处分种类；此前中央纪委已于1997年8月29日决定开除陈希同党籍。"
+   },
+   "sources": [
+    {
+     "id": "P1407",
+     "title": "第十四届中央委员会第七次全体会议公报",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64567/65399/4441786.html"
+    },
+    {
+     "id": "E1407A",
+     "title": "盘点20年来10位被撤职的中央委员 8人被曝贪腐",
+     "publisher": "共产党员网",
+     "url": "https://news.12371.cn/2014/10/24/ARTI1414114863888448.shtml"
+    }
+   ]
+  },
+  {
+   "id": "congress-15-1",
+   "kind": "congress",
+   "term": 15,
+   "session": 1,
+   "name": "中国共产党第十五次全国代表大会",
+   "short": "中共十五大",
+   "start": "1997-09-12",
+   "end": "1997-09-18",
+   "location": "北京",
+   "theme": "高举邓小平理论伟大旗帜，把建设有中国特色社会主义事业全面推向21世纪",
+   "documents": "十五大报告；关于十四届中央委员会报告、党章修正案、中央纪委工作报告的决议",
+   "personnel": "选举十五届中央委员193人、候补委员151人；中央纪委委员115人",
+   "detail": {
+    "theme": "大会正式代表2048人、特邀代表60人，代表全国5800万名党员。江泽民作《高举邓小平理论伟大旗帜，把建设有中国特色社会主义事业全面推向二十一世纪》的报告。大会首次使用“邓小平理论”概念，把邓小平理论同马克思列宁主义、毛泽东思想一起确立为党的指导思想，提出党在社会主义初级阶段的基本纲领，规划跨世纪发展战略部署。",
+    "documents": "通过《关于十四届中央委员会报告的决议》《关于〈中国共产党章程修正案〉的决议》《关于中央纪律检查委员会工作报告的决议》，通过《中国共产党章程修正案》，在党章中把邓小平理论确立为党的指导思想。",
+    "personnel": "大会选举产生第十五届中央委员会，由193名中央委员和151名候补委员组成；选举产生中央纪律检查委员会，由115名委员组成。十五届一中全会选举新一届中央领导机构。"
+   },
+   "sources": [
+    {
+     "id": "C15",
+     "title": "中国共产党第十五次全国代表大会简介",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64568/65445/4429243.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-15-01",
+   "kind": "plenum",
+   "term": 15,
+   "session": 1,
+   "name": "中国共产党第十五届中央委员会第一次全体会议",
+   "short": "十五届一中全会",
+   "start": "1997-09-19",
+   "end": "1997-09-19",
+   "location": "北京",
+   "theme": "选举十五届中央领导机构",
+   "documents": "十五届一中全会公报",
+   "personnel": "江泽民任总书记；政治局委员22人、候补委员2人，常委7人；批准中央纪委领导成员",
+   "detail": {
+    "theme": "全会选举中央政治局委员、候补委员，中央政治局常务委员会委员，中央委员会总书记；根据中央政治局常务委员会提名通过中央书记处成员；决定中央军委组成人员；批准中央纪律检查委员会第一次全体会议选举产生的书记、副书记和常务委员会委员人选。",
+    "documents": "通过《中国共产党第十五届中央委员会第一次全体会议公报》，公布中央政治局及其常委会、总书记、中央书记处、中央军委和中央纪委领导成员名单。",
+    "personnel": "中央政治局委员（按姓氏笔画）：丁关根、田纪云、朱镕基、江泽民、李鹏、李长春、李岚清、李铁映、李瑞环、吴邦国、吴官正、迟浩田、张万年、罗干、胡锦涛、姜春云、贾庆林、钱其琛、黄菊、尉健行、温家宝、谢非；候补委员：曾庆红、吴仪（女）。政治局常委：江泽民、李鹏、朱镕基、李瑞环、胡锦涛、尉健行、李岚清；总书记：江泽民。中央书记处书记：胡锦涛、尉健行、丁关根、张万年、罗干、温家宝、曾庆红。中央军委主席：江泽民，副主席：张万年、迟浩田，委员：傅全有、于永波（满族）、王克、王瑞林。中央纪委书记：尉健行，副书记：韩杼滨、曹庆泽、何勇、周子玉、夏赞忠、刘丽英（女）。"
+   },
+   "sources": [
+    {
+     "id": "P1501",
+     "title": "中国共产党第十五届中央委员会第一次全体会议公报",
+     "publisher": "学习时报网（来源：新华社）",
+     "url": "https://www.studytimes.cn/zggcdzywyhlcqthy/zggcddswjzywyhlcqthy/202111/t20211105_37499.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-15-02",
+   "kind": "plenum",
+   "term": 15,
+   "session": 2,
+   "name": "中国共产党第十五届中央委员会第二次全体会议",
+   "short": "十五届二中全会",
+   "start": "1998-02-25",
+   "end": "1998-02-26",
+   "location": "北京",
+   "theme": "为九届全国人大、全国政协换届作准备；国务院机构改革；应对亚洲金融危机",
+   "documents": "《国务院机构改革方案》；拟向九届全国人大、全国政协推荐的领导人员人选名单",
+   "personnel": "审议通过拟推荐的领导人员人选名单；未在全会直接改选中央领导机构",
+   "detail": {
+    "theme": "全会审议通过拟向九届全国人大一次会议、全国政协九届一次会议推荐的领导人员人选名单，决定分别向两个会议主席团推荐；审议通过《国务院机构改革方案》，建议国务院提交九届全国人大一次会议审议；分析亚洲金融危机影响和经济形势，强调做好国内经济工作。",
+    "documents": "审议通过拟向九届全国人大一次会议推荐的国家机构领导人员人选名单和拟向全国政协九届一次会议推荐的全国政协领导人员人选名单；审议通过《国务院机构改革方案》，建议国务院提交九届全国人大一次会议审议。",
+    "personnel": "审议通过拟推荐的领导人员人选名单；本次全会未改选中央政治局、中央书记处、中央军委，也未递补或处分中央委员会成员。"
+   },
+   "sources": [
+    {
+     "id": "P1502",
+     "title": "中国共产党第十五届中央委员会第二次全体会议公报",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64568/65401/4429280.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-19980807",
+   "kind": "standing_committee",
+   "term": 15,
+   "session": null,
+   "name": "政治局常委扩大会议",
+   "short": "政治局常委扩大会议",
+   "start": "1998-08-07",
+   "end": "1998-08-07",
+   "location": "河北北戴河",
+   "theme": "江泽民召开，听取国家防总汇报，作出《关于长江防汛抗洪抢险工作的决定》；要求把长江抗洪抢险作为当前头等大事，授权国家防总在沙市水位达到规定条件时决定荆江分洪事宜",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S23",
+     "title": "中国共产党大事记·1998 年",
+     "url": "http://cpc.people.com.cn/GB/64162/64164/4416170.html"
+    },
+    {
+     "id": "S24",
+     "title": "环球人物：北戴河往事",
+     "url": "http://paper.people.com.cn/hqrw/html/2012-08/26/content_1112223.htm"
+    }
+   ]
+  },
+  {
+   "id": "plenum-15-03",
+   "kind": "plenum",
+   "term": 15,
+   "session": 3,
+   "name": "中国共产党第十五届中央委员会第三次全体会议",
+   "short": "十五届三中全会",
+   "start": "1998-10-12",
+   "end": "1998-10-14",
+   "location": "北京",
+   "theme": "农业和农村跨世纪发展",
+   "documents": "《中共中央关于农业和农村工作若干重大问题的决定》",
+   "personnel": "递补欧泽高为中央委员；增补曹刚川为中央军委委员",
+   "detail": {
+    "theme": "全会集中研究农业和农村问题，审议通过《中共中央关于农业和农村工作若干重大问题的决定》，总结农村改革20年经验，提出到2010年建设有中国特色社会主义新农村的奋斗目标，强调长期稳定以家庭承包经营为基础、统分结合的双层经营体制。",
+    "documents": "审议通过《中共中央关于农业和农村工作若干重大问题的决定》。",
+    "personnel": "决定递补候补中央委员欧泽高为中央委员；决定增补曹刚川为中央军事委员会委员。"
+   },
+   "sources": [
+    {
+     "id": "P1503",
+     "title": "中国共产党第十五届中央委员会第三次全体会议公报",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64568/65402/4429278.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-15-04",
+   "kind": "plenum",
+   "term": 15,
+   "session": 4,
+   "name": "中国共产党第十五届中央委员会第四次全体会议",
+   "short": "十五届四中全会",
+   "start": "1999-09-19",
+   "end": "1999-09-22",
+   "location": "北京",
+   "theme": "国有企业改革和发展",
+   "documents": "《中共中央关于国有企业改革和发展若干重大问题的决定》；中央纪委关于许运鸿问题的审查报告",
+   "personnel": "增补胡锦涛为中央军委副主席，郭伯雄、徐才厚为委员；撤销许运鸿候补中央委员职务、开除党籍",
+   "detail": {
+    "theme": "全会集中研究国有企业改革和发展问题，审议通过《中共中央关于国有企业改革和发展若干重大问题的决定》，确定到2010年国有企业改革和发展的主要目标和指导方针，强调从战略上调整国有经济布局，建立现代企业制度，推进国有企业战略性改组、技术进步和产业升级。",
+    "documents": "审议通过《中共中央关于国有企业改革和发展若干重大问题的决定》；审议通过《中共中央纪律检查委员会关于许运鸿问题的审查报告》。",
+    "personnel": "决定增补胡锦涛为中央军事委员会副主席，郭伯雄、徐才厚为中央军事委员会委员。决定撤销许运鸿的中央委员会候补委员职务，开除其党籍；因其有些问题涉嫌触犯刑律，由司法机关依法处理。"
+   },
+   "sources": [
+    {
+     "id": "P1504",
+     "title": "中国共产党第十五届中央委员会第四次全体会议公报",
+     "publisher": "中国机构编制网",
+     "url": "https://www.scopsr.gov.cn/zlzx/ddh/ddh17_3954/ddh174/201811/t20181121_329104.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-15-05",
+   "kind": "plenum",
+   "term": 15,
+   "session": 5,
+   "name": "中国共产党第十五届中央委员会第五次全体会议",
+   "short": "十五届五中全会",
+   "start": "2000-10-09",
+   "end": "2000-10-11",
+   "location": "北京",
+   "theme": "制定国民经济和社会发展第十个五年计划的建议",
+   "documents": "《中共中央关于制定国民经济和社会发展第十个五年计划的建议》；中央纪委关于徐鹏航问题的审查报告",
+   "personnel": "递补岳海岩、黄智权、王正福为中央委员；撤销徐鹏航候补中央委员职务，给予留党察看二年处分",
+   "detail": {
+    "theme": "全会审议通过《中共中央关于制定国民经济和社会发展第十个五年计划的建议》，提出“十五”时期我国经济社会发展的主要奋斗目标，强调以发展为主题、以结构调整为主线、以改革开放和科技进步为动力、把提高人民生活水平作为根本出发点。",
+    "documents": "审议通过《中共中央关于制定国民经济和社会发展第十个五年计划的建议》；审议通过《中共中央纪律检查委员会关于徐鹏航同志问题的审查报告》。",
+    "personnel": "决定递补候补中央委员岳海岩、黄智权、王正福为中央委员；决定撤销徐鹏航的中央委员会候补委员职务，给予其留党察看二年处分。"
+   },
+   "sources": [
+    {
+     "id": "P1505",
+     "title": "中国共产党第十五届中央委员会第五次全体会议公报",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64568/65404/4429268.html"
+    }
+   ]
+  },
+  {
+   "id": "work-conference-20010212",
+   "kind": "work_conference",
+   "term": 15,
+   "session": null,
+   "name": "中央工作会议",
+   "short": "中央工作会议",
+   "start": "2001-02-12",
+   "end": "2001-02-14",
+   "location": "北京",
+   "theme": "江泽民主持并讲话；分析国际国内形势，研究和部署新世纪初全党必须做好的重要工作，要求认清形势、把握大局，为加快改革开放和社会主义现代化建设、实现“十五”计划目标而奋斗",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S29",
+     "title": "中国共产党大事记·2001 年",
+     "url": "https://cpc.people.com.cn/GB/64162/64164/4416177.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-15-06",
+   "kind": "plenum",
+   "term": 15,
+   "session": 6,
+   "name": "中国共产党第十五届中央委员会第六次全体会议",
+   "short": "十五届六中全会",
+   "start": "2001-09-24",
+   "end": "2001-09-26",
+   "location": "北京",
+   "theme": "加强和改进党的作风建设；决定2002年下半年召开十六大",
+   "documents": "《中共中央关于加强和改进党的作风建设的决定》；关于召开党的第十六次全国代表大会的决议；中央纪委关于石兆彬、李嘉廷问题的审查报告",
+   "personnel": "递补汤洪高为中央委员；撤销石兆彬、李嘉廷候补中央委员职务并开除党籍",
+   "detail": {
+    "theme": "全会着重研究党的作风建设，审议通过《中共中央关于加强和改进党的作风建设的决定》，提出“八个坚持、八个反对”，强调核心问题是保持党同人民群众的血肉联系；决定十六大于2002年下半年在北京召开。",
+    "documents": "审议通过《中共中央关于加强和改进党的作风建设的决定》；审议通过《关于召开党的第十六次全国代表大会的决议》，决定十六大于2002年下半年在北京召开；审议通过中央纪委关于石兆彬问题、李嘉廷问题的审查报告。",
+    "personnel": "决定递补候补中央委员汤洪高为中央委员；决定撤销石兆彬、李嘉廷的中央委员会候补委员职务，给予其开除党籍处分。"
+   },
+   "sources": [
+    {
+     "id": "P1506",
+     "title": "中国共产党第十五届中央委员会第六次全体会议公报",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64568/65407/4429284.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-20020204",
+   "kind": "standing_committee",
+   "term": 15,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2002-02-04",
+   "end": "2002-02-04",
+   "location": "北京",
+   "theme": "专门听取困难群众生产和生活情况汇报；江泽民强调深怀爱民之心、恪守为民之责",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S25",
+     "title": "扶贫助困送温暖",
+     "url": "http://www.xinhuanet.com/newscenter/fpzk/index.htm"
+    },
+    {
+     "id": "S26",
+     "title": "中央关注 11 个议题 官方刊物称展示勤政为民新风",
+     "url": "https://www.chinanews.com/n/2003-08-08/26/333152.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-15-07",
+   "kind": "plenum",
+   "term": 15,
+   "session": 7,
+   "name": "中国共产党第十五届中央委员会第七次全体会议",
+   "short": "十五届七中全会",
+   "start": "2002-11-03",
+   "end": "2002-11-05",
+   "location": "北京",
+   "theme": "十六大筹备；总结十五大以来五年和十三届四中全会以来十三年工作",
+   "documents": "十五届中央委员会向十六大的报告稿；《中国共产党章程（修正案）》稿；中央纪委关于王雪冰问题的审查报告",
+   "personnel": "撤销王雪冰候补中央委员职务并开除党籍；决定十六大于2002年11月8日召开",
+   "detail": {
+    "theme": "全会决定十六大于2002年11月8日在北京召开；讨论并通过十五届中央委员会向十六大的报告和《中国共产党章程（修正案）》，决定提请十六大审议；总结十五大以来五年工作和十三届四中全会以来十三年的工作。",
+    "documents": "讨论并通过十五届中央委员会向党的第十六次全国代表大会的报告；讨论并通过《中国共产党章程（修正案）》；审议通过《中共中央纪律检查委员会关于王雪冰问题的审查报告》。",
+    "personnel": "决定撤销王雪冰的中央委员会候补委员职务，给予其开除党籍处分。"
+   },
+   "sources": [
+    {
+     "id": "P1507",
+     "title": "中国共产党第十五届中央委员会第七次全体会议公报",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64568/65408/4429271.html"
+    }
+   ]
+  },
+  {
+   "id": "congress-16-1",
+   "kind": "congress",
+   "term": 16,
+   "session": 1,
+   "name": "中国共产党第十六次全国代表大会",
+   "short": "中共十六大",
+   "start": "2002-11-08",
+   "end": "2002-11-14",
+   "location": "北京",
+   "theme": "全面建设小康社会；把“三个代表”重要思想确立为党的指导思想",
+   "documents": "十六大报告；关于十五届中央委员会报告、党章修正案、中央纪委工作报告的决议",
+   "personnel": "选举十六届中央委员198人、候补委员158人；中央纪委委员121人",
+   "detail": {
+    "theme": "江泽民作《全面建设小康社会，开创中国特色社会主义事业新局面》的报告。大会提出全面建设小康社会的奋斗目标，把“三个代表”重要思想同马克思列宁主义、毛泽东思想、邓小平理论一道确立为党必须长期坚持的指导思想，对经济、政治、文化、国防和军队建设、祖国统一、外交和党的建设作出部署。",
+    "documents": "通过《关于十五届中央委员会报告的决议》《关于〈中国共产党章程（修正案）〉的决议》《关于中央纪律检查委员会工作报告的决议》，通过《中国共产党章程（修正案）》，把“三个代表”重要思想写入党章。",
+    "personnel": "大会选举产生第十六届中央委员会，由198名中央委员和158名候补委员组成；选举产生中央纪律检查委员会，由121名委员组成。十六届一中全会选举新一届中央领导机构。"
+   },
+   "sources": [
+    {
+     "id": "C16",
+     "title": "中国共产党第十六次全国代表大会简介",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64569/65444/6346418.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-16-01",
+   "kind": "plenum",
+   "term": 16,
+   "session": 1,
+   "name": "中国共产党第十六届中央委员会第一次全体会议",
+   "short": "十六届一中全会",
+   "start": "2002-11-15",
+   "end": "2002-11-15",
+   "location": "北京",
+   "theme": "选举十六届中央领导机构",
+   "documents": "十六届一中全会公报",
+   "personnel": "胡锦涛任总书记；政治局委员24人、候补委员1人，常委9人；批准中央纪委领导成员",
+   "detail": {
+    "theme": "全会选举中央政治局委员、候补委员，中央政治局常务委员会委员，中央委员会总书记；根据中央政治局常务委员会提名通过中央书记处成员；决定中央军委组成人员；批准中央纪律检查委员会第一次全体会议选举产生的书记、副书记和常务委员会委员人选。",
+    "documents": "通过《中国共产党第十六届中央委员会第一次全体会议公报》，公布中央政治局及其常委会、总书记、中央书记处、中央军委和中央纪委领导成员名单。",
+    "personnel": "中央政治局委员（按姓氏笔画）：王乐泉、王兆国、回良玉（回族）、刘淇、刘云山、李长春、吴仪（女）、吴邦国、吴官正、张立昌、张德江、陈良宇、罗干、周永康、胡锦涛、俞正声、贺国强、贾庆林、郭伯雄、黄菊、曹刚川、曾庆红、曾培炎、温家宝；候补委员：王刚。政治局常委：胡锦涛、吴邦国、温家宝、贾庆林、曾庆红、黄菊、吴官正、李长春、罗干；总书记：胡锦涛。中央书记处书记：曾庆红、刘云山、周永康、贺国强、王刚、徐才厚、何勇。中央军委主席：江泽民，副主席：胡锦涛、郭伯雄、曹刚川，委员：徐才厚、梁光烈、廖锡龙、李继耐。中央纪委书记：吴官正，副书记：何勇、夏赞忠、李至伦、张树田、刘锡荣、张惠新、刘峰岩。"
+   },
+   "sources": [
+    {
+     "id": "P1601",
+     "title": "中国共产党第十六届中央委员会第一次全体会议公报",
+     "publisher": "学习时报网（来源：新华社）",
+     "url": "https://www.studytimes.cn/llxxk/zggcdzywyhlcqthy/zggcddsljzywyhlcqthy/202111/t20211105_37492.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-20021212",
+   "kind": "standing_committee",
+   "term": 16,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2002-12-12",
+   "end": "2002-12-12",
+   "location": "北京",
+   "theme": "再次研究进一步解决困难群众生产生活问题",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S25",
+     "title": "扶贫助困送温暖",
+     "url": "http://www.xinhuanet.com/newscenter/fpzk/index.htm"
+    },
+    {
+     "id": "S26",
+     "title": "中央关注 11 个议题 官方刊物称展示勤政为民新风",
+     "url": "https://www.chinanews.com/n/2003-08-08/26/333152.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-16-02",
+   "kind": "plenum",
+   "term": 16,
+   "session": 2,
+   "name": "中国共产党第十六届中央委员会第二次全体会议",
+   "short": "十六届二中全会",
+   "start": "2003-02-24",
+   "end": "2003-02-26",
+   "location": "北京",
+   "theme": "为十届全国人大、全国政协换届作人事准备；深化行政管理体制和机构改革",
+   "documents": "《关于深化行政管理体制和机构改革的意见》；拟向十届全国人大、全国政协推荐的领导人员人选建议名单",
+   "personnel": "审议通过拟推荐的领导人员人选建议名单；未在全会直接改选中央领导机构",
+   "detail": {
+    "theme": "全会审议通过拟向十届全国人大一次会议、全国政协十届一次会议推荐的领导人员人选建议名单；审议通过《关于深化行政管理体制和机构改革的意见》，建议国务院据此形成《国务院机构改革方案》提交十届全国人大一次会议审议；强调全面贯彻十六大精神。",
+    "documents": "审议通过拟向十届全国人大一次会议推荐的国家机构领导人员人选建议名单和拟向全国政协十届一次会议推荐的全国政协领导人员人选建议名单，决定分别向两个会议主席团推荐；审议通过《关于深化行政管理体制和机构改革的意见》。",
+    "personnel": "审议通过拟推荐的领导人员人选建议名单；本次全会未改选中央政治局、中央书记处、中央军委，也未递补或处分中央委员会成员。"
+   },
+   "sources": [
+    {
+     "id": "P1602",
+     "title": "中国共产党第十六届中央委员会第二次全体会议公报",
+     "publisher": "中国共产党新闻网／新华社",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64569/65410/4519038.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-20030417",
+   "kind": "standing_committee",
+   "term": 16,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2003-04-17",
+   "end": "2003-04-17",
+   "location": "北京",
+   "theme": "胡锦涛主持，专门听取非典型肺炎防治工作汇报，研究部署防治工作；提出沉着应对、措施果断，依靠科学、有效防治，加强合作、完善机制，并要求如实报告疫情、不得缓报瞒报",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S27",
+     "title": "党史百年·天天读 4 月 17 日",
+     "url": "http://www.scjc.gov.cn/scjc/dangsbn/2021/4/17/2813ea7a891c4ea6a4634b4e3e22aa37.shtml"
+    },
+    {
+     "id": "S28",
+     "title": "弘扬抗击非典精神 捍卫人民生命安全",
+     "url": "https://www.qstheory.cn/qshyjx/2021-09/11/c_1127850872.htm"
+    }
+   ]
+  },
+  {
+   "id": "plenum-16-03",
+   "kind": "plenum",
+   "term": 16,
+   "session": 3,
+   "name": "中国共产党第十六届中央委员会第三次全体会议",
+   "short": "十六届三中全会",
+   "start": "2003-10-11",
+   "end": "2003-10-14",
+   "location": "北京",
+   "theme": "完善社会主义市场经济体制；修改宪法部分内容",
+   "documents": "《中共中央关于完善社会主义市场经济体制若干问题的决定》；《中共中央关于修改宪法部分内容的建议》",
+   "personnel": "本次全会未作中央委员会成员增补或处分",
+   "detail": {
+    "theme": "全会听取和讨论胡锦涛受中央政治局委托作的工作报告，审议通过《中共中央关于完善社会主义市场经济体制若干问题的决定》和《中共中央关于修改宪法部分内容的建议》。决定强调完善公有制为主体、多种所有制经济共同发展的基本经济制度，建立现代产权制度，统筹城乡、区域、经济社会、人与自然和谐发展及国内发展和对外开放。",
+    "documents": "审议通过《中共中央关于完善社会主义市场经济体制若干问题的决定》；审议通过《中共中央关于修改宪法部分内容的建议》并决定提交第十届全国人民代表大会常务委员会审议。",
+    "personnel": "本次全会未增选、递补或撤销中央委员会委员、候补委员，未调整中央政治局、中央书记处和中央军委成员。"
+   },
+   "sources": [
+    {
+     "id": "P1603",
+     "title": "中国共产党第十六届中央委员会第三次全体会议公报",
+     "publisher": "中国共产党新闻网／新华社",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64569/65411/4429167.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-16-04",
+   "kind": "plenum",
+   "term": 16,
+   "session": 4,
+   "name": "中国共产党第十六届中央委员会第四次全体会议",
+   "short": "十六届四中全会",
+   "start": "2004-09-16",
+   "end": "2004-09-19",
+   "location": "北京",
+   "theme": "加强党的执政能力建设；调整充实中央军委；审查田凤山问题",
+   "documents": "《中共中央关于加强党的执政能力建设的决定》；同意江泽民辞去中央军委主席职务的决定；关于调整充实中央军委组成人员的决定；中央纪委关于田凤山问题的审查报告",
+   "personnel": "胡锦涛任中央军委主席，徐才厚任副主席，增补陈炳德、乔清晨、张定发、靖志远为委员；递补艾斯海提·克里木拜、王正伟为中央委员；撤销田凤山中央委员职务并开除党籍",
+   "detail": {
+    "theme": "全会着重研究加强党的执政能力建设，审议通过《中共中央关于加强党的执政能力建设的决定》，总结党执政55年的主要经验，提出加强执政能力建设的指导思想、总体目标、主要任务；同意江泽民辞去中央军委主席职务，决定胡锦涛任中央军委主席并调整充实中央军委。",
+    "documents": "审议通过《中共中央关于加强党的执政能力建设的决定》；通过《中国共产党第十六届中央委员会第四次全体会议关于同意江泽民同志辞去中共中央军事委员会主席职务的决定》和《中国共产党第十六届中央委员会第四次全体会议关于调整充实中共中央军事委员会组成人员的决定》；审议通过中央纪委关于田凤山问题的审查报告。",
+    "personnel": "同意江泽民辞去中央军委主席职务；决定胡锦涛任中央军委主席，徐才厚任中央军委副主席，增补陈炳德、乔清晨、张定发、靖志远为中央军委委员。决定递补候补中央委员艾斯海提·克里木拜、王正伟为中央委员；决定撤销田凤山的中央委员会委员职务，给予其开除党籍处分。"
+   },
+   "sources": [
+    {
+     "id": "P1604",
+     "title": "中国共产党第十六届中央委员会第四次全体会议公报",
+     "publisher": "中国共产党新闻网／新华社",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64569/65412/4429181.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-16-05",
+   "kind": "plenum",
+   "term": 16,
+   "session": 5,
+   "name": "中国共产党第十六届中央委员会第五次全体会议",
+   "short": "十六届五中全会",
+   "start": "2005-10-08",
+   "end": "2005-10-11",
+   "location": "北京",
+   "theme": "制定国民经济和社会发展第十一个五年规划的建议",
+   "documents": "《中共中央关于制定国民经济和社会发展第十一个五年规划的建议》",
+   "personnel": "本次全会未作中央委员会成员增补或处分",
+   "detail": {
+    "theme": "全会审议通过《中共中央关于制定国民经济和社会发展第十一个五年规划的建议》，提出以科学发展观统领经济社会发展全局，强调保持经济平稳较快发展、加快转变经济增长方式、提高自主创新能力、促进城乡区域协调发展、加强和谐社会建设、深化改革开放。",
+    "documents": "审议通过《中共中央关于制定国民经济和社会发展第十一个五年规划的建议》。",
+    "personnel": "本次全会未增选、递补或撤销中央委员会委员、候补委员，未调整中央政治局、中央书记处和中央军委成员。"
+   },
+   "sources": [
+    {
+     "id": "P1605",
+     "title": "中国共产党第十六届中央委员会第五次全体会议公报",
+     "publisher": "中国共产党新闻网／新华社",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64569/65414/4429222.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-16-06",
+   "kind": "plenum",
+   "term": 16,
+   "session": 6,
+   "name": "中国共产党第十六届中央委员会第六次全体会议",
+   "short": "十六届六中全会",
+   "start": "2006-10-08",
+   "end": "2006-10-11",
+   "location": "北京",
+   "theme": "构建社会主义和谐社会；决定2007年下半年召开十七大",
+   "documents": "《中共中央关于构建社会主义和谐社会若干重大问题的决定》；关于召开党的第十七次全国代表大会的决议",
+   "personnel": "本次全会未作中央委员会成员增补或处分",
+   "detail": {
+    "theme": "全会审议通过《中共中央关于构建社会主义和谐社会若干重大问题的决定》，明确社会和谐是中国特色社会主义的本质属性，提出到2020年构建社会主义和谐社会的目标任务、原则和部署；决定十七大于2007年下半年在北京召开。",
+    "documents": "审议通过《中共中央关于构建社会主义和谐社会若干重大问题的决定》和《关于召开党的第十七次全国代表大会的决议》，决定十七大于2007年下半年在北京召开。",
+    "personnel": "本次全会未增选、递补或撤销中央委员会委员、候补委员，未调整中央政治局、中央书记处和中央军委成员。"
+   },
+   "sources": [
+    {
+     "id": "P1606",
+     "title": "中国共产党第十六届中央委员会第六次全体会议公报",
+     "publisher": "中国共产党新闻网／新华社",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64569/72347/4912748.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-16-07",
+   "kind": "plenum",
+   "term": 16,
+   "session": 7,
+   "name": "中国共产党第十六届中央委员会第七次全体会议",
+   "short": "十六届七中全会",
+   "start": "2007-10-09",
+   "end": "2007-10-12",
+   "location": "北京",
+   "theme": "十七大筹备；总结十六大以来五年工作；审议报告稿和党章修正案稿",
+   "documents": "十六届中央委员会向十七大的报告稿；《中国共产党章程（修正案）》稿；中央纪委关于陈良宇、杜世成问题的审查报告",
+   "personnel": "递补朱祖良、杜学芳、杨传堂、邱衍汉为中央委员；确认给予陈良宇、杜世成开除党籍处分",
+   "detail": {
+    "theme": "全会决定十七大于2007年10月15日在北京召开；讨论并通过十六届中央委员会向十七大的报告和《中国共产党章程（修正案）》；总结十六大以来五年的工作；决定递补中央委员并确认有关开除党籍处分。",
+    "documents": "讨论并通过十六届中央委员会向党的第十七次全国代表大会的报告和《中国共产党章程（修正案）》；审议并通过中央纪委关于陈良宇问题、杜世成问题的审查报告。",
+    "personnel": "决定递补候补中央委员朱祖良、杜学芳、杨传堂、邱衍汉为中央委员；确认中央政治局2007年7月26日给予陈良宇开除党籍、2007年4月23日给予杜世成开除党籍的处分。"
+   },
+   "sources": [
+    {
+     "id": "P1607",
+     "title": "中国共产党第十六届中央委员会第七次全体会议公报",
+     "publisher": "中国共产党新闻网／新华社",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/64569/104868/6375064.html"
+    }
+   ]
+  },
+  {
+   "id": "congress-17-1",
+   "kind": "congress",
+   "term": 17,
+   "session": 1,
+   "name": "中国共产党第十七次全国代表大会",
+   "short": "中共十七大",
+   "start": "2007-10-15",
+   "end": "2007-10-21",
+   "location": "北京",
+   "theme": "高举中国特色社会主义伟大旗帜，深入贯彻落实科学发展观，为夺取全面建设小康社会新胜利而奋斗",
+   "documents": "十七大报告；关于十六届中央委员会报告、中央纪委工作报告、党章修正案的决议",
+   "personnel": "选举十七届中央委员204人、候补委员167人；中央纪委委员127人",
+   "detail": {
+    "theme": "大会主题是：高举中国特色社会主义伟大旗帜，以邓小平理论和“三个代表”重要思想为指导，深入贯彻落实科学发展观，继续解放思想，坚持改革开放，推动科学发展，促进社会和谐，为夺取全面建设小康社会新胜利而奋斗。胡锦涛代表十六届中央委员会作报告，报告分十二个部分，阐述中国特色社会主义道路和理论体系、科学发展观以及实现全面建设小康社会奋斗目标的新要求，对经济、政治、文化、社会建设和党的建设作出部署。",
+    "documents": "通过《中国共产党第十七次全国代表大会关于十六届中央委员会报告的决议》《中国共产党第十七次全国代表大会关于中央纪律检查委员会工作报告的决议》《中国共产党第十七次全国代表大会关于〈中国共产党章程（修正案）〉的决议》，通过《中国共产党章程（修正案）》，把科学发展观写入党章。",
+    "personnel": "大会选举产生第十七届中央委员会，由204名中央委员和167名候补委员组成；选举产生中央纪律检查委员会，由127名委员组成。十七届一中全会选举新一届中央领导机构。"
+   },
+   "sources": [
+    {
+     "id": "C17",
+     "title": "中国共产党第十七次全国代表大会关于十六届中央委员会报告的决议",
+     "publisher": "中国共产党新闻网／新华社",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/106155/106156/6426822.html"
+    },
+    {
+     "id": "C17A",
+     "title": "高举中国特色社会主义伟大旗帜 为夺取全面建设小康社会新胜利而奋斗——在中国共产党第十七次全国代表大会上的报告",
+     "publisher": "中国共产党新闻网",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/106155/106156/6430009.html"
+    },
+    {
+     "id": "C17B",
+     "title": "新一届中共中央委员会和中共中央纪律检查委员会诞生记（5）",
+     "publisher": "中国共产党新闻网／新华社",
+     "url": "https://cpc.people.com.cn/GB/104019/6411196.html"
+    },
+    {
+     "id": "C17D2",
+     "title": "中国共产党第十七次全国代表大会关于中央纪律检查委员会工作报告的决议",
+     "publisher": "中国共产党新闻网／新华社",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/106155/106156/6426825.html"
+    },
+    {
+     "id": "C17D3",
+     "title": "中国共产党第十七次全国代表大会关于《中国共产党章程（修正案）》的决议",
+     "publisher": "中国共产党新闻网／新华社",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/106155/106156/6426821.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-17-01",
+   "kind": "plenum",
+   "term": 17,
+   "session": 1,
+   "name": "中国共产党第十七届中央委员会第一次全体会议",
+   "short": "十七届一中全会",
+   "start": "2007-10-22",
+   "end": "2007-10-22",
+   "location": "北京",
+   "theme": "选举十七届中央领导机构",
+   "documents": "十七届一中全会公报",
+   "personnel": "胡锦涛任总书记；政治局委员25人（公报未列候补委员），常委9人；批准中央纪委领导成员",
+   "detail": {
+    "theme": "全会选举中央政治局委员、中央政治局常务委员会委员、中央委员会总书记；根据中央政治局常务委员会提名通过中央书记处成员；决定中央军委组成人员；批准中央纪律检查委员会第一次全体会议选举产生的书记、副书记和常务委员会委员人选。",
+    "documents": "通过《中国共产党第十七届中央委员会第一次全体会议公报》，公布中央政治局及其常委会、总书记、中央书记处、中央军委和中央纪委领导成员名单。",
+    "personnel": "中央政治局委员（按姓氏笔画）：习近平、王刚、王乐泉、王兆国、王岐山、回良玉（回族）、刘淇、刘云山、刘延东（女）、李长春、李克强、李源潮、吴邦国、汪洋、张高丽、张德江、周永康、胡锦涛、俞正声、贺国强、贾庆林、徐才厚、郭伯雄、温家宝、薄熙来；公报未列中央政治局候补委员。政治局常委：胡锦涛、吴邦国、温家宝、贾庆林、李长春、习近平、李克强、贺国强、周永康；总书记：胡锦涛。中央书记处书记：习近平、刘云山、李源潮、何勇、令计划、王沪宁。中央军委主席：胡锦涛，副主席：郭伯雄、徐才厚，委员：梁光烈、陈炳德、李继耐、廖锡龙、常万全、靖志远、吴胜利、许其亮。中央纪委书记：贺国强，副书记：何勇、张惠新、马馼（女）、孙忠同、干以胜、张毅、黄树贤、李玉赋。"
+   },
+   "sources": [
+    {
+     "id": "P1701",
+     "title": "中国共产党第十七届中央委员会第一次全体会议公报",
+     "publisher": "中国人大网（来源：新华社）",
+     "url": "http://www.npc.gov.cn/zgrdw/npc/xinwen/szyw/zywj/2007-10/22/content_373356.htm"
+    }
+   ]
+  },
+  {
+   "id": "standing-20080203",
+   "kind": "standing_committee",
+   "term": 17,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2008-02-03",
+   "end": "2008-02-03",
+   "location": "北京",
+   "theme": "胡锦涛主持，进一步部署低温雨雪冰冻灾害抗灾救灾，强调千方百计保交通、保供电、保民生，优先保障春运和电煤运输",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S29",
+     "title": "中共中央政治局常务委员会召开会议 进一步部署雨雪冰冻灾害抗灾救灾工作",
+     "url": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/moe_1485/tnull_31336.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-17-02",
+   "kind": "plenum",
+   "term": 17,
+   "session": 2,
+   "name": "中国共产党第十七届中央委员会第二次全体会议",
+   "short": "十七届二中全会",
+   "start": "2008-02-25",
+   "end": "2008-02-27",
+   "location": "北京",
+   "theme": "为十一届全国人大、全国政协换届作准备；深化行政管理体制改革",
+   "documents": "《关于深化行政管理体制改革的意见》；《国务院机构改革方案》；拟向十一届全国人大、全国政协推荐的领导人员人选建议名单",
+   "personnel": "审议通过拟推荐的领导人员人选建议名单；未在全会直接改选中央领导机构",
+   "detail": {
+    "theme": "全会审议通过拟向十一届全国人大一次会议、全国政协十一届一次会议推荐的领导人员人选建议名单；审议通过《关于深化行政管理体制改革的意见》和《国务院机构改革方案》，同意把方案提请十一届全国人大一次会议审议；部署抗低温雨雪冰冻灾害、学习贯彻十七大精神等工作。",
+    "documents": "审议通过拟向十一届全国人大一次会议推荐的国家机构领导人员人选建议名单和拟向全国政协十一届一次会议推荐的全国政协领导人员人选建议名单；审议通过《关于深化行政管理体制改革的意见》和《国务院机构改革方案》。",
+    "personnel": "审议通过拟推荐的领导人员人选建议名单；本次全会未改选中央政治局、中央书记处、中央军委，也未递补或处分中央委员会成员。"
+   },
+   "sources": [
+    {
+     "id": "P1702",
+     "title": "中国共产党第十七届中央委员会第二次全体会议公报",
+     "publisher": "中国共产党新闻网／人民日报",
+     "url": "https://cpc.people.com.cn/GB/64162/64168/106155/116856/6938299.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-20080512",
+   "kind": "standing_committee",
+   "term": 17,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2008-05-12",
+   "end": "2008-05-12",
+   "location": "北京",
+   "theme": "汶川地震当晚召开，胡锦涛主持，全面部署抗震救灾；决定成立抗震救灾总指挥部，温家宝任总指挥，李克强、回良玉任副总指挥",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S30",
+     "title": "四川省汶川县发生 7.8 级地震",
+     "url": "https://fukuoka.china-consulate.gov.cn/chn/ggxw/200805/t20080513_5570190.htm"
+    }
+   ]
+  },
+  {
+   "id": "standing-20080514",
+   "kind": "standing_committee",
+   "term": 17,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2008-05-14",
+   "end": "2008-05-14",
+   "location": "北京",
+   "theme": "再次开会，进一步研究部署抗震救灾；要求把抢救被困群众放在第一位，增派解放军、武警、公安消防特警和专业救援力量",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S31",
+     "title": "中共中央政治局常务委员会再次召开会议 进一步研究部署抗震救灾工作",
+     "url": "https://www.pbc.gov.cn/redianzhuanti/118742/118714/119404/2820262/index.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-20080522",
+   "kind": "standing_committee",
+   "term": 17,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2008-05-22",
+   "end": "2008-05-22",
+   "location": "北京",
+   "theme": "胡锦涛主持，专门研究继续全力做好抗震救灾工作；会议后胡锦涛赴浙江湖州考察救灾帐篷生产，中央要求一个月内提供 90 万顶帐篷",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S32",
+     "title": "胡锦涛赶赴浙江湖州市实地考察救灾帐篷生产情况",
+     "url": "http://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/s3580/moe_2036/moe_2040/tnull_34999.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-20080605",
+   "kind": "standing_committee",
+   "term": 17,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2008-06-05",
+   "end": "2008-06-05",
+   "location": "北京",
+   "theme": "专门研究部署灾后恢复重建对口支援工作，确定“一省帮一重灾县”、举全国之力加快恢复重建",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S33",
+     "title": "写在《汶川地震灾后恢复重建对口支援方案》颁布执行之际",
+     "url": "http://www.npc.gov.cn/zgrdw//npc//////zt/2008-06/19/content_1434055.htm"
+    }
+   ]
+  },
+  {
+   "id": "plenum-17-03",
+   "kind": "plenum",
+   "term": 17,
+   "session": 3,
+   "name": "中国共产党第十七届中央委员会第三次全体会议",
+   "short": "十七届三中全会",
+   "start": "2008-10-09",
+   "end": "2008-10-12",
+   "location": "北京",
+   "theme": "推进农村改革发展",
+   "documents": "《中共中央关于推进农村改革发展若干重大问题的决定》；中央纪委关于于幼军问题的审查报告",
+   "personnel": "递补王新宪为中央委员；撤销于幼军中央委员职务，确认给予其留党察看二年处分",
+   "detail": {
+    "theme": "全会听取和讨论胡锦涛受中央政治局委托作的工作报告，审议通过《中共中央关于推进农村改革发展若干重大问题的决定》，总结农村改革发展30年的经验，提出到2020年农村改革发展的基本目标任务、重大原则和制度建设、现代农业、农村公共事业等部署。",
+    "documents": "审议通过《中共中央关于推进农村改革发展若干重大问题的决定》；审议通过《中共中央纪律检查委员会关于于幼军同志问题的审查报告》。",
+    "personnel": "决定递补候补中央委员王新宪为中央委员；决定撤销于幼军中央委员会委员职务，确认中央政治局2008年9月5日给予其留党察看两年的处分。"
+   },
+   "sources": [
+    {
+     "id": "P1703",
+     "title": "中国共产党第十七届中央委员会第三次全体会议公报",
+     "publisher": "中国机构编制网",
+     "url": "https://www.scopsr.gov.cn/zlzx/ddh/ddh17/ddh173/201811/t20181121_329167.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-20090708",
+   "kind": "standing_committee",
+   "term": 17,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2009-07-08",
+   "end": "2009-07-08",
+   "location": "北京",
+   "theme": "胡锦涛主持，研究部署维护新疆社会稳定工作，针对乌鲁木齐“7·5”事件提出依法严厉打击暴力犯罪、维护民族团结和社会稳定",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S34",
+     "title": "胡锦涛主持中央政治局常务委员会会议 研究部署维护新疆社会稳定工作",
+     "url": "https://sy.china-embassy.gov.cn/xwfb/200907/t20090715_1745705.htm"
+    }
+   ]
+  },
+  {
+   "id": "plenum-17-04",
+   "kind": "plenum",
+   "term": 17,
+   "session": 4,
+   "name": "中国共产党第十七届中央委员会第四次全体会议",
+   "short": "十七届四中全会",
+   "start": "2009-09-15",
+   "end": "2009-09-18",
+   "location": "北京",
+   "theme": "加强和改进新形势下党的建设",
+   "documents": "《中共中央关于加强和改进新形势下党的建设若干重大问题的决定》",
+   "personnel": "本次全会未作中央委员会成员增补或处分",
+   "detail": {
+    "theme": "全会听取和讨论胡锦涛受中央政治局委托作的工作报告，审议通过《中共中央关于加强和改进新形势下党的建设若干重大问题的决定》，总结党执政60年自身建设的基本经验，部署建设马克思主义学习型政党、坚持和健全民主集中制、深化干部人事制度改革、加强基层组织、作风建设和反腐倡廉建设。",
+    "documents": "审议通过《中共中央关于加强和改进新形势下党的建设若干重大问题的决定》。",
+    "personnel": "本次全会未增选、递补或撤销中央委员会委员、候补委员，未调整中央政治局、中央书记处和中央军委成员。"
+   },
+   "sources": [
+    {
+     "id": "P1704",
+     "title": "中国共产党第十七届中央委员会第四次全体会议公报",
+     "publisher": "中国共产党新闻网／新华社",
+     "url": "https://cpc.people.com.cn/GB/64093/64094/10080626.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-20100417",
+   "kind": "standing_committee",
+   "term": 17,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2010-04-17",
+   "end": "2010-04-17",
+   "location": "北京",
+   "theme": "胡锦涛主持，全面部署青海玉树抗震救灾，提出安排好群众生活、做好卫生防疫和受灾学生复课、尽早谋划灾后重建",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S35",
+     "title": "同人民在一起——胡锦涛主席获悉青海“4·14”玉树严重地震发生之后",
+     "url": "https://www.qhrd.gov.cn/zyfb/qhrd/lnqhrd/2010n/2010nqhrdd3q/zzcckzjz/201006/t20100618_72062.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-20100810",
+   "kind": "standing_committee",
+   "term": 17,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2010-08-10",
+   "end": "2010-08-10",
+   "location": "北京",
+   "theme": "胡锦涛主持，全面部署甘肃舟曲特大山洪泥石流灾害抢险救援，要求把抢救生命放在第一位，科学处置堰塞湖、淤泥和基础设施抢修",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S36",
+     "title": "中共中央政治局常委会召开会议 全面部署甘肃省甘南州舟曲县特大山洪泥石流灾害抢险救援工作",
+     "url": "https://jp.china-embassy.gov.cn/jpn/jzzg/201008/t20100811_2056576.htm"
+    }
+   ]
+  },
+  {
+   "id": "plenum-17-05",
+   "kind": "plenum",
+   "term": 17,
+   "session": 5,
+   "name": "中国共产党第十七届中央委员会第五次全体会议",
+   "short": "十七届五中全会",
+   "start": "2010-10-15",
+   "end": "2010-10-18",
+   "location": "北京",
+   "theme": "制定国民经济和社会发展第十二个五年规划的建议；调整中央军委；审查康日新问题",
+   "documents": "《中共中央关于制定国民经济和社会发展第十二个五年规划的建议》；中央纪委关于康日新问题的审查报告",
+   "personnel": "增补习近平为中央军委副主席；递补焉荣竹为中央委员；撤销康日新中央委员职务并确认开除党籍处分",
+   "detail": {
+    "theme": "全会审议通过《中共中央关于制定国民经济和社会发展第十二个五年规划的建议》，指出“十二五”时期是全面建设小康社会的关键时期，是深化改革开放、加快转变经济发展方式的攻坚时期，提出以科学发展为主题、以加快转变经济发展方式为主线。",
+    "documents": "审议通过《中共中央关于制定国民经济和社会发展第十二个五年规划的建议》；审议通过《中共中央纪律检查委员会关于康日新问题的审查报告》。",
+    "personnel": "决定增补习近平为中央军委副主席；决定递补候补中央委员焉荣竹为中央委员；决定撤销康日新的中央委员会委员职务，确认中央政治局2009年12月29日给予其开除党籍的处分。"
+   },
+   "sources": [
+    {
+     "id": "P1705",
+     "title": "中国共产党第十七届中央委员会第五次全体会议公报",
+     "publisher": "中国机构编制网",
+     "url": "https://scopsr.gov.cn/zlzx/ddh/ddh17/ddh175/201811/t20181121_329161.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-17-06",
+   "kind": "plenum",
+   "term": 17,
+   "session": 6,
+   "name": "中国共产党第十七届中央委员会第六次全体会议",
+   "short": "十七届六中全会",
+   "start": "2011-10-15",
+   "end": "2011-10-18",
+   "location": "北京",
+   "theme": "深化文化体制改革、推动社会主义文化大发展大繁荣；决定2012年下半年召开十八大",
+   "documents": "《中共中央关于深化文化体制改革、推动社会主义文化大发展大繁荣若干重大问题的决定》；关于召开党的第十八次全国代表大会的决议",
+   "personnel": "本次全会未作中央委员会成员增补或处分",
+   "detail": {
+    "theme": "全会听取和讨论胡锦涛受中央政治局委托作的工作报告，审议通过《中共中央关于深化文化体制改革、推动社会主义文化大发展大繁荣若干重大问题的决定》，提出到2020年文化改革发展奋斗目标，强调坚持中国特色社会主义文化发展道路、建设社会主义文化强国；决定十八大于2012年下半年在北京召开。",
+    "documents": "审议通过《中共中央关于深化文化体制改革、推动社会主义文化大发展大繁荣若干重大问题的决定》和《关于召开党的第十八次全国代表大会的决议》。",
+    "personnel": "本次全会未增选、递补或撤销中央委员会委员、候补委员，未调整中央政治局、中央书记处和中央军委成员。"
+   },
+   "sources": [
+    {
+     "id": "P1706",
+     "title": "中国共产党第十七届中央委员会第六次全体会议公报",
+     "publisher": "中国机构编制网",
+     "url": "https://www.scopsr.gov.cn/zlzx/ddh/ddh17/ddh176/201811/t20181121_329159.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-17-07",
+   "kind": "plenum",
+   "term": 17,
+   "session": 7,
+   "name": "中国共产党第十七届中央委员会第七次全体会议",
+   "short": "十七届七中全会",
+   "start": "2012-11-01",
+   "end": "2012-11-04",
+   "location": "北京",
+   "theme": "十八大筹备；总结十七大以来五年工作；审议报告稿和党章修正案稿；调整中央军委",
+   "documents": "十七届中央委员会向十八大的报告稿；《中国共产党章程（修正案）》稿；中央纪委关于薄熙来、刘志军严重违纪问题的审查报告",
+   "personnel": "增补范长龙、许其亮为中央军委副主席；递补王学军、王建平为中央委员；确认给予薄熙来、刘志军开除党籍处分",
+   "detail": {
+    "theme": "全会决定十八大于2012年11月8日在北京召开；讨论并通过十七届中央委员会向十八大的报告和《中国共产党章程（修正案）》；总结十七大以来五年的工作；调整中央军委并确认有关开除党籍处分，为十八大召开作准备。",
+    "documents": "讨论并通过十七届中央委员会向党的第十八次全国代表大会的报告和《中国共产党章程（修正案）》；审议并通过中央纪委关于薄熙来严重违纪问题、刘志军严重违纪问题的审查报告。",
+    "personnel": "决定增补范长龙、许其亮为中央军委副主席；决定递补候补中央委员王学军、王建平为中央委员；确认中央政治局2012年9月28日给予薄熙来开除党籍、2012年5月28日给予刘志军开除党籍的处分。"
+   },
+   "sources": [
+    {
+     "id": "P1707",
+     "title": "中国共产党第十七届中央委员会第七次全体会议公报",
+     "publisher": "中国人大网（来源：新华社）",
+     "url": "http://www.npc.gov.cn/zgrdw/npc/zggcddsbcqgdbdh/2012-11/05/content_1742121.htm"
+    }
+   ]
+  },
+  {
+   "id": "congress-18-1",
+   "kind": "congress",
+   "term": 18,
+   "session": 1,
+   "name": "中共十八大",
+   "short": "中共十八大",
+   "start": "2012-11-08",
+   "end": "2012-11-14",
+   "location": "北京",
+   "theme": "全面建成小康社会；科学发展观确立为党的指导思想",
+   "documents": "十八大报告；关于十七届中央委员会报告、党章修正案、中央纪委工作报告的决议",
+   "personnel": "选举十八届中央委员 205 人、候补委员 171 人；中央纪委委员 130 人",
+   "sources": [
+    {
+     "id": "S01",
+     "title": "S01｜十八大报告",
+     "url": "http://www.xinhuanet.com/18cpcnc/2012-11/17/c_113711665.htm"
+    }
+   ]
+  },
+  {
+   "id": "plenum-18-01",
+   "kind": "plenum",
+   "term": 18,
+   "session": 1,
+   "name": "十八届一中全会",
+   "short": "十八届一中全会",
+   "start": "2012-11-15",
+   "end": "2012-11-15",
+   "location": "北京",
+   "theme": "选举十八届中央领导机构",
+   "documents": "十八届一中全会公报",
+   "personnel": "习近平任总书记；政治局委员 25 人、常委 7 人；通过中央书记处；决定中央军委；批准中央纪委领导成员",
+   "sources": [
+    {
+     "id": "S02",
+     "title": "S02｜十八届一中全会公报",
+     "url": "https://www.12371.cn/2012/11/15/ARTI1352956504447204.shtml"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20121204",
+   "kind": "politburo",
+   "term": 18,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2012-12-04",
+   "end": "2012-12-04",
+   "location": "北京",
+   "theme": "审议通过《十八届中央政治局关于改进工作作风、密切联系群众的八项规定》",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S14",
+     "title": "十八届中央政治局会议",
+     "url": "http://cpc.people.com.cn/n/2012/1119/c352110-19621695.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-18-02",
+   "kind": "plenum",
+   "term": 18,
+   "session": 2,
+   "name": "十八届二中全会",
+   "short": "十八届二中全会",
+   "start": "2013-02-26",
+   "end": "2013-02-28",
+   "location": "北京",
+   "theme": "为十二届全国人大、全国政协换届作准备；国务院机构改革和职能转变",
+   "documents": "《国务院机构改革和职能转变方案》；拟推荐国家机构、全国政协领导人员人选建议名单",
+   "personnel": "审议通过拟推荐人选名单；未递补或处分中央委员会成员",
+   "sources": [
+    {
+     "id": "S03",
+     "title": "S03｜十八届二中全会",
+     "url": "https://www.12371.cn/special/18ezqh/"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20130419",
+   "kind": "politburo",
+   "term": 18,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2013-04-19",
+   "end": "2013-04-19",
+   "location": "北京",
+   "theme": "决定从 2013 年下半年开始，用一年左右时间在全党自上而下分批开展党的群众路线教育实践活动；中央政治局带头开展",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S15",
+     "title": "中共中央政治局召开会议 研究部署在全党深入开展党的群众路线教育实践活动工作",
+     "url": "https://www.gov.cn/ldhd/2013-04/19/content_2382511.htm"
+    }
+   ]
+  },
+  {
+   "id": "standing-20130423",
+   "kind": "standing_committee",
+   "term": 18,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2013-04-23",
+   "end": "2013-04-23",
+   "location": "北京",
+   "theme": "进一步全面部署四川芦山“4·20”地震抗震救灾工作，会议开始时常委全体起立，为遇难同胞和牺牲的救灾人员默哀",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S37",
+     "title": "中央政治局常务委员会会议（第十八、十九、二十届）",
+     "url": "https://www.12371.cn/special/zzjcwwyhhy/"
+    }
+   ]
+  },
+  {
+   "id": "standing-20130628",
+   "kind": "standing_committee",
+   "term": 18,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2013-06-28",
+   "end": "2013-06-28",
+   "location": "北京",
+   "theme": "习近平主持，研究部署维护新疆社会稳定、维护各族人民利益工作；次日俞正声率工作组赴新疆传达会议精神",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S37",
+     "title": "中央政治局常务委员会会议（第十八、十九、二十届）",
+     "url": "https://www.12371.cn/special/zzjcwwyhhy/"
+    },
+    {
+     "id": "S38",
+     "title": "俞正声在新疆干部大会上传达中共中央政治局常委会会议精神",
+     "url": "http://news.12371.cn/2013/06/29/ARTI1372513784417892.shtml"
+    }
+   ]
+  },
+  {
+   "id": "plenum-18-03",
+   "kind": "plenum",
+   "term": 18,
+   "session": 3,
+   "name": "十八届三中全会",
+   "short": "十八届三中全会",
+   "start": "2013-11-09",
+   "end": "2013-11-12",
+   "location": "北京",
+   "theme": "全面深化改革；使市场在资源配置中起决定性作用",
+   "documents": "《中共中央关于全面深化改革若干重大问题的决定》",
+   "personnel": "中央成立全面深化改革领导小组；设立国家安全委员会；公报未列递补或处分",
+   "sources": [
+    {
+     "id": "S04",
+     "title": "S04｜十八届三中全会公报",
+     "url": "https://www.gov.cn/jrzg/2013-11/12/content_2525960.htm"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20131230",
+   "kind": "politburo",
+   "term": 18,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2013-12-30",
+   "end": "2013-12-30",
+   "location": "北京",
+   "theme": "决定成立中央全面深化改革领导小组，习近平任组长；审议通过《党政领导干部选拔任用工作条例（修订稿）》",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S16",
+     "title": "中共中央政治局召开会议 决定成立中央全面深化改革领导小组",
+     "url": "http://news.12371.cn/2013/12/30/ARTI1388405290701105.shtml"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20140124",
+   "kind": "politburo",
+   "term": 18,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2014-01-24",
+   "end": "2014-01-24",
+   "location": "北京",
+   "theme": "研究决定中央国家安全委员会设置；听取一年来贯彻执行中央八项规定情况汇报，部署改进作风工作",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S14",
+     "title": "十八届中央政治局会议",
+     "url": "http://cpc.people.com.cn/n/2012/1119/c352110-19621695.html"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20140630",
+   "kind": "politburo",
+   "term": 18,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2014-06-30",
+   "end": "2014-06-30",
+   "location": "北京",
+   "theme": "审议通过《深化财税体制改革总体方案》《关于进一步推进户籍制度改革的意见》《党的纪律检查体制改革实施方案》",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S14",
+     "title": "十八届中央政治局会议",
+     "url": "http://cpc.people.com.cn/n/2012/1119/c352110-19621695.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-20140820",
+   "kind": "standing_committee",
+   "term": 18,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2014-08-20",
+   "end": "2014-08-20",
+   "location": "北京",
+   "theme": "全面部署云南鲁甸“8·03”地震抗震救灾和灾后重建工作",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S37",
+     "title": "中央政治局常务委员会会议（第十八、十九、二十届）",
+     "url": "https://www.12371.cn/special/zzjcwwyhhy/"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20140930",
+   "kind": "politburo",
+   "term": 18,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2014-09-30",
+   "end": "2014-09-30",
+   "location": "北京",
+   "theme": "研究全面推进依法治国重大问题；决定十八届四中全会于 10 月 20 日至 23 日在北京召开",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S14",
+     "title": "十八届中央政治局会议",
+     "url": "http://cpc.people.com.cn/n/2012/1119/c352110-19621695.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-18-04",
+   "kind": "plenum",
+   "term": 18,
+   "session": 4,
+   "name": "十八届四中全会",
+   "short": "十八届四中全会",
+   "start": "2014-10-20",
+   "end": "2014-10-23",
+   "location": "北京",
+   "theme": "全面推进依法治国",
+   "documents": "《中共中央关于全面推进依法治国若干重大问题的决定》；中央纪委、中央军委纪委有关审查报告",
+   "personnel": "递补马建堂、王作安、毛万春为中央委员；确认开除李东生、蒋洁敏、杨金山、王永春、李春城、万庆良党籍",
+   "sources": [
+    {
+     "id": "S05",
+     "title": "S05｜十八届四中全会公报",
+     "url": "https://www.idcpc.org.cn/zgzc/zyhy/201912/t20191216_105924.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-20150116",
+   "kind": "standing_committee",
+   "term": 18,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2015-01-16",
+   "end": "2015-01-16",
+   "location": "北京",
+   "theme": "全天专门听取全国人大常委会、国务院、全国政协、最高人民法院、最高人民检察院党组工作汇报；此后逐步成为党中央集中统一领导的制度性安排（2016-01-07、2017-01-10、2018-01-15、2019-01-07、2020-01-07、2021-01-07、2022-01-06、2024-01-04、2025-01-09、2026-01-08 等年度会议不另列）",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S37",
+     "title": "中央政治局常务委员会会议（第十八、十九、二十届）",
+     "url": "https://www.12371.cn/special/zzjcwwyhhy/"
+    },
+    {
+     "id": "S39",
+     "title": "中共中央政治局常务委员会召开会议 听取全国人大常委会、国务院等汇报",
+     "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/2164857/2810209/index.html"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20150123",
+   "kind": "politburo",
+   "term": 18,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2015-01-23",
+   "end": "2015-01-23",
+   "location": "北京",
+   "theme": "审议通过《国家安全战略纲要》；听取 2014 年贯彻执行中央八项规定情况汇报",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S14",
+     "title": "十八届中央政治局会议",
+     "url": "http://cpc.people.com.cn/n/2012/1119/c352110-19621695.html"
+    },
+    {
+     "id": "S17",
+     "title": "2015 年 13 次中央政治局会议作出哪些部署",
+     "url": "https://cpc.people.com.cn/xuexi/n1/2015/1221/c385474-27953224.html"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20150430",
+   "kind": "politburo",
+   "term": 18,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2015-04-30",
+   "end": "2015-04-30",
+   "location": "北京",
+   "theme": "分析研究当前经济形势和经济工作；审议通过《中国共产党统一战线工作条例（试行）》《京津冀协同发展规划纲要》",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S14",
+     "title": "十八届中央政治局会议",
+     "url": "http://cpc.people.com.cn/n/2012/1119/c352110-19621695.html"
+    },
+    {
+     "id": "S17",
+     "title": "2015 年 13 次中央政治局会议作出哪些部署",
+     "url": "https://cpc.people.com.cn/xuexi/n1/2015/1221/c385474-27953224.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-20150604",
+   "kind": "standing_committee",
+   "term": 18,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2015-06-04",
+   "end": "2015-06-04",
+   "location": "北京",
+   "theme": "听取“东方之星”号客轮翻沉事件情况汇报，就搜救和善后工作作出部署",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S37",
+     "title": "中央政治局常务委员会会议（第十八、十九、二十届）",
+     "url": "https://www.12371.cn/special/zzjcwwyhhy/"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20150720",
+   "kind": "politburo",
+   "term": 18,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2015-07-20",
+   "end": "2015-07-20",
+   "location": "北京",
+   "theme": "决定十八届五中全会于 10 月在北京召开；主要研究制定国民经济和社会发展第十三个五年规划的建议",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S14",
+     "title": "十八届中央政治局会议",
+     "url": "http://cpc.people.com.cn/n/2012/1119/c352110-19621695.html"
+    },
+    {
+     "id": "S17",
+     "title": "2015 年 13 次中央政治局会议作出哪些部署",
+     "url": "https://cpc.people.com.cn/xuexi/n1/2015/1221/c385474-27953224.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-20150820",
+   "kind": "standing_committee",
+   "term": 18,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2015-08-20",
+   "end": "2015-08-20",
+   "location": "北京",
+   "theme": "听取天津港“8·12”瑞海公司危险品仓库特别重大火灾爆炸事故抢险救援和应急处置情况汇报，部署下一步工作",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S37",
+     "title": "中央政治局常务委员会会议（第十八、十九、二十届）",
+     "url": "https://www.12371.cn/special/zzjcwwyhhy/"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20151012",
+   "kind": "politburo",
+   "term": 18,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2015-10-12",
+   "end": "2015-10-12",
+   "location": "北京",
+   "theme": "研究制定“十三五”规划重大问题；审议通过《中国共产党廉洁自律准则》《中国共产党纪律处分条例》",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S17",
+     "title": "2015 年 13 次中央政治局会议作出哪些部署",
+     "url": "https://cpc.people.com.cn/xuexi/n1/2015/1221/c385474-27953224.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-18-05",
+   "kind": "plenum",
+   "term": 18,
+   "session": 5,
+   "name": "十八届五中全会",
+   "short": "十八届五中全会",
+   "start": "2015-10-26",
+   "end": "2015-10-29",
+   "location": "北京",
+   "theme": "制定国民经济和社会发展第十三个五年规划的建议",
+   "documents": "《中共中央关于制定国民经济和社会发展第十三个五年规划的建议》；中央纪委有关审查报告",
+   "personnel": "递补刘晓凯、陈志荣、金振吉为中央委员；确认开除令计划、周本顺、杨栋梁、朱明国、王敏、陈川平、仇和、杨卫泽、潘逸阳、余远辉党籍",
+   "sources": [
+    {
+     "id": "S06",
+     "title": "S06｜十八届五中全会公报",
+     "url": "http://www.xinhuanet.com/politics/2015-10/29/c_1116983078.htm"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20151123",
+   "kind": "politburo",
+   "term": 18,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2015-11-23",
+   "end": "2015-11-23",
+   "location": "北京",
+   "theme": "审议《关于打赢脱贫攻坚战的决定》《关于加强和改进新形势下党校工作的意见》",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S17",
+     "title": "2015 年 13 次中央政治局会议作出哪些部署",
+     "url": "https://cpc.people.com.cn/xuexi/n1/2015/1221/c385474-27953224.html"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20151214",
+   "kind": "politburo",
+   "term": 18,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2015-12-14",
+   "end": "2015-12-14",
+   "location": "北京",
+   "theme": "分析研究 2016 年经济工作，研究部署城市工作；审议通过《关于实施全面两孩政策改革完善计划生育服务管理的决定》等",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S17",
+     "title": "2015 年 13 次中央政治局会议作出哪些部署",
+     "url": "https://cpc.people.com.cn/xuexi/n1/2015/1221/c385474-27953224.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-18-06",
+   "kind": "plenum",
+   "term": 18,
+   "session": 6,
+   "name": "十八届六中全会",
+   "short": "十八届六中全会",
+   "start": "2016-10-24",
+   "end": "2016-10-27",
+   "location": "北京",
+   "theme": "全面从严治党；加强和规范党内政治生活、加强党内监督",
+   "documents": "《关于新形势下党内政治生活的若干准则》；《中国共产党党内监督条例》；关于召开十九大的决议",
+   "personnel": "递补赵宪庚、咸辉为中央委员；确认开除王珉、吕锡文、范长秘、牛志忠党籍",
+   "sources": [
+    {
+     "id": "S07",
+     "title": "S07｜十八届六中全会公报",
+     "url": "http://cpc.people.com.cn/n1/2016/1027/c64094-28814120.html"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20161130",
+   "kind": "politburo",
+   "term": 18,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2016-11-30",
+   "end": "2016-11-30",
+   "location": "北京",
+   "theme": "审议通过规范党和国家领导人有关待遇等文件、《中国共产党工作机关条例（试行）》《关于县以上党和国家机关党员领导干部民主生活会的若干规定》",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S18",
+     "title": "中共中央政治局召开会议 审议规范党和国家领导人有关待遇等文件",
+     "url": "https://www.gov.cn/xinwen/2016-11/30/content_5140647.htm"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20170122",
+   "kind": "politburo",
+   "term": 18,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2017-01-22",
+   "end": "2017-01-22",
+   "location": "北京",
+   "theme": "决定设立中央军民融合发展委员会；审议中央政治局常委会听取相关工作汇报的综合情况报告",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S14",
+     "title": "十八届中央政治局会议",
+     "url": "http://cpc.people.com.cn/n/2012/1119/c352110-19621695.html"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20170831",
+   "kind": "politburo",
+   "term": 18,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2017-08-31",
+   "end": "2017-08-31",
+   "location": "北京",
+   "theme": "决定十八届七中全会于 10 月 11 日在北京召开；建议中国共产党第十九次全国代表大会于 10 月 18 日在北京召开",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S14",
+     "title": "十八届中央政治局会议",
+     "url": "http://cpc.people.com.cn/n/2012/1119/c352110-19621695.html"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20170918",
+   "kind": "politburo",
+   "term": 18,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2017-09-18",
+   "end": "2017-09-18",
+   "location": "北京",
+   "theme": "研究拟提请十八届七中全会讨论的十九大报告稿、党章修正案稿、中纪委工作报告稿；审议五年来中央政治局贯彻执行八项规定情况报告",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S14",
+     "title": "十八届中央政治局会议",
+     "url": "http://cpc.people.com.cn/n/2012/1119/c352110-19621695.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-18-07",
+   "kind": "plenum",
+   "term": 18,
+   "session": 7,
+   "name": "十八届七中全会",
+   "short": "十八届七中全会",
+   "start": "2017-10-11",
+   "end": "2017-10-14",
+   "location": "北京",
+   "theme": "十九大筹备；总结十八大以来五年工作",
+   "documents": "十八届中央委员会向十九大的报告；党章修正案；中央纪委工作报告；中央纪委、中央军委有关审查报告",
+   "personnel": "递补崔波、舒晓琴、马顺清、王建军、李强、陈武、陈鸣明、赵立雄、赵树丛、段春华、洛桑江村为中央委员；确认开除孙政才等 12 人党籍，李立国、杨焕宁留党察看二年，张喜武撤销党内职务",
+   "sources": [
+    {
+     "id": "S08",
+     "title": "S08｜十八届七中全会公报",
+     "url": "https://www.news.cn/politics/19cpcnc/2017-10/14/c_1121803301.htm"
+    }
+   ]
+  },
+  {
+   "id": "congress-19-1",
+   "kind": "congress",
+   "term": 19,
+   "session": 1,
+   "name": "中共十九大",
+   "short": "中共十九大",
+   "start": "2017-10-18",
+   "end": "2017-10-24",
+   "location": "北京",
+   "theme": "中国特色社会主义进入新时代；习近平新时代中国特色社会主义思想写入党章",
+   "documents": "十九大报告；关于十八届中央委员会报告、党章修正案、中央纪委工作报告的决议",
+   "personnel": "选举十九届中央委员 204 人、候补委员 172 人；中央纪委委员 133 人",
+   "sources": [
+    {
+     "id": "S09",
+     "title": "S09｜十九大",
+     "url": "https://www.12371.cn/special/19da/"
+    }
+   ]
+  },
+  {
+   "id": "plenum-19-01",
+   "kind": "plenum",
+   "term": 19,
+   "session": 1,
+   "name": "十九届一中全会",
+   "short": "十九届一中全会",
+   "start": "2017-10-25",
+   "end": "2017-10-25",
+   "location": "北京",
+   "theme": "选举十九届中央领导机构",
+   "documents": "十九届一中全会公报",
+   "personnel": "习近平任总书记；政治局委员 25 人、常委 7 人；通过中央书记处；决定中央军委；批准中央纪委领导成员",
+   "sources": [
+    {
+     "id": "S10",
+     "title": "S10｜十九届一中全会公报",
+     "url": "https://www.idcpc.org.cn/ztwy/hytl/sjjlzqhzt/xgtj/202111/t20211112_147441.html"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20171027",
+   "kind": "politburo",
+   "term": 19,
+   "session": null,
+   "name": "政治局会议（十九届中央政治局第一次会议）",
+   "short": "政治局会议（十九届中央政治局第一次会议）",
+   "start": "2017-10-27",
+   "end": "2017-10-27",
+   "location": "北京",
+   "theme": "研究部署学习宣传贯彻党的十九大精神；审议《中共中央政治局关于加强和维护党中央集中统一领导的若干规定》《中共中央政治局贯彻落实中央八项规定的实施细则》",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S19",
+     "title": "十九届中央政治局会议",
+     "url": "http://cpc.people.com.cn/n1/2017/1025/c414940-29608619.html"
+    },
+    {
+     "id": "S20",
+     "title": "十九大以来，政治局会议都关注了什么",
+     "url": "http://paper.people.com.cn/rmrbhwb/html/2019-12/04/content_1959668.htm"
+    }
+   ]
+  },
+  {
+   "id": "plenum-19-02",
+   "kind": "plenum",
+   "term": 19,
+   "session": 2,
+   "name": "十九届二中全会",
+   "short": "十九届二中全会",
+   "start": "2018-01-18",
+   "end": "2018-01-19",
+   "location": "北京",
+   "theme": "修改宪法部分内容",
+   "documents": "《中共中央关于修改宪法部分内容的建议》",
+   "personnel": "未作中央委员会成员递补或处分",
+   "sources": [
+    {
+     "id": "S11",
+     "title": "S11｜十九届二中全会公报",
+     "url": "http://www.xinhuanet.com/politics/2018-01/19/c_1122286278.htm"
+    }
+   ]
+  },
+  {
+   "id": "standing-20180222",
+   "kind": "standing_committee",
+   "term": 19,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2018-02-22",
+   "end": "2018-02-22",
+   "location": "北京",
+   "theme": "听取河北雄安新区规划编制情况汇报",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S37",
+     "title": "中央政治局常务委员会会议（第十八、十九、二十届）",
+     "url": "https://www.12371.cn/special/zzjcwwyhhy/"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20180224",
+   "kind": "politburo",
+   "term": 19,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2018-02-24",
+   "end": "2018-02-24",
+   "location": "北京",
+   "theme": "决定十九届三中全会于 2 月 26 日至 28 日在北京召开；讨论《中共中央关于深化党和国家机构改革的决定》稿和《深化党和国家机构改革方案》稿",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S21",
+     "title": "中共中央政治局召开会议 决定召开十九届三中全会",
+     "url": "https://www.gov.cn/xinwen/2018-02/24/content_5268455.htm"
+    }
+   ]
+  },
+  {
+   "id": "plenum-19-03",
+   "kind": "plenum",
+   "term": 19,
+   "session": 3,
+   "name": "十九届三中全会",
+   "short": "十九届三中全会",
+   "start": "2018-02-26",
+   "end": "2018-02-28",
+   "location": "北京",
+   "theme": "深化党和国家机构改革",
+   "documents": "《中共中央关于深化党和国家机构改革的决定》；《深化党和国家机构改革方案》",
+   "personnel": "同意将方案部分内容按法定程序提交十三届全国人大一次会议审议；未递补或处分中央委员会成员",
+   "sources": [
+    {
+     "id": "S12",
+     "title": "S12｜十九届三中全会公报",
+     "url": "http://www.xinhuanet.com/politics/2018-02/28/c_1122468000.htm"
+    }
+   ]
+  },
+  {
+   "id": "standing-20180816",
+   "kind": "standing_committee",
+   "term": 19,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2018-08-16",
+   "end": "2018-08-16",
+   "location": "北京",
+   "theme": "听取吉林长春长生公司问题疫苗案件调查及有关问责情况汇报",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S37",
+     "title": "中央政治局常务委员会会议（第十八、十九、二十届）",
+     "url": "https://www.12371.cn/special/zzjcwwyhhy/"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20190125",
+   "kind": "politburo",
+   "term": 19,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2019-01-25",
+   "end": "2019-01-25",
+   "location": "北京",
+   "theme": "审议《中共中央关于加强党的政治建设的意见》《中国共产党重大事项请示报告条例》《党政领导干部选拔任用工作条例》",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S19",
+     "title": "十九届中央政治局会议",
+     "url": "http://cpc.people.com.cn/n1/2017/1025/c414940-29608619.html"
+    },
+    {
+     "id": "S22",
+     "title": "会议纪要｜2019 年中央政治局会议",
+     "url": "https://cpc.people.com.cn/n1/2020/0102/c164113-31531982.html"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20190513",
+   "kind": "politburo",
+   "term": 19,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2019-05-13",
+   "end": "2019-05-13",
+   "location": "北京",
+   "theme": "研究部署在全党开展“不忘初心、牢记使命”主题教育",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S19",
+     "title": "十九届中央政治局会议",
+     "url": "http://cpc.people.com.cn/n1/2017/1025/c414940-29608619.html"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20191024",
+   "kind": "politburo",
+   "term": 19,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2019-10-24",
+   "end": "2019-10-24",
+   "location": "北京",
+   "theme": "决定十九届四中全会于 10 月 28 日至 31 日在北京召开；研究坚持和完善中国特色社会主义制度、推进国家治理体系和治理能力现代化若干重大问题",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S19",
+     "title": "十九届中央政治局会议",
+     "url": "http://cpc.people.com.cn/n1/2017/1025/c414940-29608619.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-19-04",
+   "kind": "plenum",
+   "term": 19,
+   "session": 4,
+   "name": "十九届四中全会",
+   "short": "十九届四中全会",
+   "start": "2019-10-28",
+   "end": "2019-10-31",
+   "location": "北京",
+   "theme": "坚持和完善中国特色社会主义制度、推进国家治理体系和治理能力现代化",
+   "documents": "《中共中央关于坚持和完善中国特色社会主义制度、推进国家治理体系和治理能力现代化若干重大问题的决定》",
+   "personnel": "递补马正武、马伟明为中央委员；确认给予刘士余留党察看二年处分",
+   "sources": [
+    {
+     "id": "S13",
+     "title": "S13｜十九届四中全会公报",
+     "url": "https://www.xinhuanet.com/politics/2019-10/31/c_1125178024.htm"
+    }
+   ]
+  },
+  {
+   "id": "standing-20200125",
+   "kind": "standing_committee",
+   "term": 19,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2020-01-25",
+   "end": "2020-01-25",
+   "location": "北京",
+   "theme": "农历正月初一召开，专门听取新冠肺炎疫情防控工作汇报；决定成立中央应对疫情工作领导小组，在常委会领导下开展工作，向湖北等疫情严重地区派出指导组",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S37",
+     "title": "中央政治局常务委员会会议（第十八、十九、二十届）",
+     "url": "https://www.12371.cn/special/zzjcwwyhhy/"
+    },
+    {
+     "id": "S40",
+     "title": "110 天 13 次中央政治局常委会会议 聚焦这三大议题",
+     "url": "http://politics.people.com.cn/n1/2020/0515/c1001-31711313.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-20200203",
+   "kind": "standing_committee",
+   "term": 19,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2020-02-03",
+   "end": "2020-02-03",
+   "location": "北京",
+   "theme": "听取中央应对疫情工作领导小组和有关部门汇报，研究下一步疫情防控；提出疫情防控要坚持全国一盘棋，在做好防控前提下推动复工复产",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S37",
+     "title": "中央政治局常务委员会会议（第十八、十九、二十届）",
+     "url": "https://www.12371.cn/special/zzjcwwyhhy/"
+    },
+    {
+     "id": "S40",
+     "title": "110 天 13 次中央政治局常委会会议 聚焦这三大议题",
+     "url": "http://politics.people.com.cn/n1/2020/0515/c1001-31711313.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-20200212",
+   "kind": "standing_committee",
+   "term": 19,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2020-02-12",
+   "end": "2020-02-12",
+   "location": "北京",
+   "theme": "分析疫情形势，研究加强防控；判断疫情形势出现积极变化、防控工作取得积极成效，同时指出到了“最吃劲的关键阶段”；部署应收尽收、应治尽治、对口支援",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S37",
+     "title": "中央政治局常务委员会会议（第十八、十九、二十届）",
+     "url": "https://www.12371.cn/special/zzjcwwyhhy/"
+    },
+    {
+     "id": "S40",
+     "title": "110 天 13 次中央政治局常委会会议 聚焦这三大议题",
+     "url": "http://politics.people.com.cn/n1/2020/0515/c1001-31711313.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-20200219",
+   "kind": "standing_committee",
+   "term": 19,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2020-02-19",
+   "end": "2020-02-19",
+   "location": "北京",
+   "theme": "听取疫情防控工作汇报，研究统筹做好疫情防控和经济社会发展工作，决定将有关意见提请中央政治局会议审议",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S45",
+     "title": "中共中央政治局召开会议 研究新冠肺炎疫情防控工作 部署统筹做好疫情防控和经济社会发展工作",
+     "url": "http://cpc.people.com.cn/n1/2020/0222/c64094-31599238.html"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20200221",
+   "kind": "politburo",
+   "term": 19,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2020-02-21",
+   "end": "2020-02-21",
+   "location": "北京",
+   "theme": "研究新冠肺炎疫情防控工作，部署统筹做好疫情防控和经济社会发展工作",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S24",
+     "title": "中央政治局会议",
+     "url": "https://www.gov.cn/toutiao/zyzzjhy/index.htm"
+    }
+   ]
+  },
+  {
+   "id": "standing-20200226",
+   "kind": "standing_committee",
+   "term": 19,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2020-02-26",
+   "end": "2020-02-26",
+   "location": "北京",
+   "theme": "听取中央应对疫情工作领导小组汇报，分析当前疫情形势，部署近期防控重点工作；要求精准稳妥推进复工复产",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S37",
+     "title": "中央政治局常务委员会会议（第十八、十九、二十届）",
+     "url": "https://www.12371.cn/special/zzjcwwyhhy/"
+    },
+    {
+     "id": "S40",
+     "title": "110 天 13 次中央政治局常委会会议 聚焦这三大议题",
+     "url": "http://politics.people.com.cn/n1/2020/0515/c1001-31711313.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-20200304",
+   "kind": "standing_committee",
+   "term": 19,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2020-03-04",
+   "end": "2020-03-04",
+   "location": "北京",
+   "theme": "研究当前疫情防控和稳定经济社会运行重点工作；强调分区分级复工复产，加快 5G 网络、数据中心等新型基础设施建设",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S37",
+     "title": "中央政治局常务委员会会议（第十八、十九、二十届）",
+     "url": "https://www.12371.cn/special/zzjcwwyhhy/"
+    },
+    {
+     "id": "S40",
+     "title": "110 天 13 次中央政治局常委会会议 聚焦这三大议题",
+     "url": "http://politics.people.com.cn/n1/2020/0515/c1001-31711313.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-20200318",
+   "kind": "standing_committee",
+   "term": 19,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2020-03-18",
+   "end": "2020-03-18",
+   "location": "北京",
+   "theme": "分析疫情防控和经济形势，部署统筹抓好疫情防控和经济社会发展重点工作；要求低风险省份全面恢复正常生产生活秩序",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S37",
+     "title": "中央政治局常务委员会会议（第十八、十九、二十届）",
+     "url": "https://www.12371.cn/special/zzjcwwyhhy/"
+    },
+    {
+     "id": "S40",
+     "title": "110 天 13 次中央政治局常委会会议 聚焦这三大议题",
+     "url": "http://politics.people.com.cn/n1/2020/0515/c1001-31711313.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-20200325",
+   "kind": "standing_committee",
+   "term": 19,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2020-03-25",
+   "end": "2020-03-25",
+   "location": "北京",
+   "theme": "听取疫情防控工作和当前经济形势汇报，研究当前疫情防控和经济工作，决定将有关意见提请中央政治局会议审议",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S46",
+     "title": "中共中央政治局召开会议 分析国内外新冠肺炎疫情防控和经济运行形势",
+     "url": "https://www.xinhuanet.com/politics/leaders/2020-03/27/c_1125778940.htm"
+    }
+   ]
+  },
+  {
+   "id": "standing-20200408",
+   "kind": "standing_committee",
+   "term": 19,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2020-04-08",
+   "end": "2020-04-08",
+   "location": "北京",
+   "theme": "听取疫情防控和复工复产情况调研汇报，分析形势；部署落实常态化疫情防控举措、全面推进复工复产",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S37",
+     "title": "中央政治局常务委员会会议（第十八、十九、二十届）",
+     "url": "https://www.12371.cn/special/zzjcwwyhhy/"
+    },
+    {
+     "id": "S40",
+     "title": "110 天 13 次中央政治局常委会会议 聚焦这三大议题",
+     "url": "http://politics.people.com.cn/n1/2020/0515/c1001-31711313.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-20200415",
+   "kind": "standing_committee",
+   "term": 19,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2020-04-15",
+   "end": "2020-04-15",
+   "location": "北京",
+   "theme": "听取疫情防控工作和当前经济形势汇报，研究当前防控和经济工作，决定提请 4 月 17 日中央政治局会议审议；随后政治局会议首次提出“六保”",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S40",
+     "title": "110 天 13 次中央政治局常委会会议 聚焦这三大议题",
+     "url": "http://politics.people.com.cn/n1/2020/0515/c1001-31711313.html"
+    },
+    {
+     "id": "S47",
+     "title": "中共中央政治局召开会议 分析国内外新冠肺炎疫情防控形势 研究部署抓紧抓实抓细常态化疫情防控工作",
+     "url": "http://www.12371.cn/2020/04/17/ARTI1587121500545171.shtml"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20200417",
+   "kind": "politburo",
+   "term": 19,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2020-04-17",
+   "end": "2020-04-17",
+   "location": "北京",
+   "theme": "分析国内外新冠肺炎疫情防控形势，研究部署抓紧抓实抓细常态化疫情防控和当前经济工作",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S24",
+     "title": "中央政治局会议",
+     "url": "https://www.gov.cn/toutiao/zyzzjhy/index.htm"
+    }
+   ]
+  },
+  {
+   "id": "standing-20200429",
+   "kind": "standing_committee",
+   "term": 19,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2020-04-29",
+   "end": "2020-04-29",
+   "location": "北京",
+   "theme": "分析疫情防控形势，部署完善常态化疫情防控举措；研究确定支持湖北省经济社会发展一揽子政策",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S37",
+     "title": "中央政治局常务委员会会议（第十八、十九、二十届）",
+     "url": "https://www.12371.cn/special/zzjcwwyhhy/"
+    }
+   ]
+  },
+  {
+   "id": "standing-20200506",
+   "kind": "standing_committee",
+   "term": 19,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2020-05-06",
+   "end": "2020-05-06",
+   "location": "北京",
+   "theme": "听取中央指导组工作汇报，研究完善常态化疫情防控体制机制",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S37",
+     "title": "中央政治局常务委员会会议（第十八、十九、二十届）",
+     "url": "https://www.12371.cn/special/zzjcwwyhhy/"
+    }
+   ]
+  },
+  {
+   "id": "standing-20200514",
+   "kind": "standing_committee",
+   "term": 19,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2020-05-14",
+   "end": "2020-05-14",
+   "location": "北京",
+   "theme": "分析疫情防控形势，部署抓好常态化防控措施落地见效；研究提升产业链供应链稳定性和竞争力。至此次，疫情暴发以来常委会已连续召开 13 次会议",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S37",
+     "title": "中央政治局常务委员会会议（第十八、十九、二十届）",
+     "url": "https://www.12371.cn/special/zzjcwwyhhy/"
+    },
+    {
+     "id": "S40",
+     "title": "110 天 13 次中央政治局常委会会议 聚焦这三大议题",
+     "url": "http://politics.people.com.cn/n1/2020/0515/c1001-31711313.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-20200717",
+   "kind": "standing_committee",
+   "term": 19,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2020-07-17",
+   "end": "2020-07-17",
+   "location": "北京",
+   "theme": "研究部署防汛救灾工作",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S37",
+     "title": "中央政治局常务委员会会议（第十八、十九、二十届）",
+     "url": "https://www.12371.cn/special/zzjcwwyhhy/"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20200928",
+   "kind": "politburo",
+   "term": 19,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2020-09-28",
+   "end": "2020-09-28",
+   "location": "北京",
+   "theme": "研究制定“十四五”规划和二〇三五年远景目标重大问题；审议《中国共产党中央委员会工作条例》；决定十九届五中全会于 10 月 26 日至 29 日召开",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S23",
+     "title": "中共中央政治局召开会议 讨论拟提请十九届五中全会审议的文件 审议《中国共产党中央委员会工作条例》",
+     "url": "http://cpc.people.com.cn/n1/2020/0929/c64036-31878860.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-20201022",
+   "kind": "standing_committee",
+   "term": 19,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2020-10-22",
+   "end": "2020-10-22",
+   "location": "北京",
+   "theme": "听取“十三五”规划实施总结评估汇报",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S37",
+     "title": "中央政治局常务委员会会议（第十八、十九、二十届）",
+     "url": "https://www.12371.cn/special/zzjcwwyhhy/"
+    }
+   ]
+  },
+  {
+   "id": "plenum-19-05",
+   "kind": "plenum",
+   "term": 19,
+   "session": 5,
+   "name": "十九届五中全会",
+   "short": "十九届五中全会",
+   "start": "2020-10-26",
+   "end": "2020-10-29",
+   "location": "北京",
+   "theme": "制定第十四个五年规划和二〇三五年远景目标的建议",
+   "documents": "《中共中央关于制定国民经济和社会发展第十四个五年规划和二〇三五年远景目标的建议》",
+   "personnel": "公报未列递补或处分",
+   "sources": [
+    {
+     "id": "S14",
+     "title": "S14｜十九届五中全会公报",
+     "url": "https://www.12371.cn/2020/10/29/ARTI1603964233795881.shtml"
+    }
+   ]
+  },
+  {
+   "id": "standing-20201203",
+   "kind": "standing_committee",
+   "term": 19,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2020-12-03",
+   "end": "2020-12-03",
+   "location": "北京",
+   "theme": "听取脱贫攻坚总结评估汇报",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S37",
+     "title": "中央政治局常务委员会会议（第十八、十九、二十届）",
+     "url": "https://www.12371.cn/special/zzjcwwyhhy/"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20210531",
+   "kind": "politburo",
+   "term": 19,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2021-05-31",
+   "end": "2021-05-31",
+   "location": "北京",
+   "theme": "听取“十四五”时期积极应对人口老龄化重大政策举措汇报；审议《关于优化生育政策促进人口长期均衡发展的决定》",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S19",
+     "title": "十九届中央政治局会议",
+     "url": "http://cpc.people.com.cn/n1/2017/1025/c414940-29608619.html"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20211018",
+   "kind": "politburo",
+   "term": 19,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2021-10-18",
+   "end": "2021-10-18",
+   "location": "北京",
+   "theme": "研究全面总结党的百年奋斗重大成就和历史经验问题；讨论拟提请十九届六中全会审议的文件；决定六中全会于 11 月 8 日至 11 日召开",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S19",
+     "title": "十九届中央政治局会议",
+     "url": "http://cpc.people.com.cn/n1/2017/1025/c414940-29608619.html"
+    }
+   ]
+  },
+  {
+   "id": "plenum-19-06",
+   "kind": "plenum",
+   "term": 19,
+   "session": 6,
+   "name": "十九届六中全会",
+   "short": "十九届六中全会",
+   "start": "2021-11-08",
+   "end": "2021-11-11",
+   "location": "北京",
+   "theme": "总结党的百年奋斗重大成就和历史经验",
+   "documents": "《中共中央关于党的百年奋斗重大成就和历史经验的决议》；《关于召开党的第二十次全国代表大会的决议》",
+   "personnel": "公报未列递补或处分",
+   "sources": [
+    {
+     "id": "S15",
+     "title": "S15｜十九届六中全会公报",
+     "url": "https://www.12371.cn/2021/11/11/ARTI1636625498968857.shtml"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20211118",
+   "kind": "politburo",
+   "term": 19,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2021-11-18",
+   "end": "2021-11-18",
+   "location": "北京",
+   "theme": "审议《国家安全战略（2021—2025 年）》《军队功勋荣誉表彰条例》等",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S19",
+     "title": "十九届中央政治局会议",
+     "url": "http://cpc.people.com.cn/n1/2017/1025/c414940-29608619.html"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20211206",
+   "kind": "politburo",
+   "term": 19,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2021-12-06",
+   "end": "2021-12-06",
+   "location": "北京",
+   "theme": "分析研究 2022 年经济工作；听取中央纪委国家监委工作汇报；审议《中国共产党纪律检查委员会工作条例》",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S19",
+     "title": "十九届中央政治局会议",
+     "url": "http://cpc.people.com.cn/n1/2017/1025/c414940-29608619.html"
+    },
+    {
+     "id": "S25",
+     "title": "中共中央政治局召开会议 分析研究二〇二二年经济工作 研究部署党风廉政建设和反腐败工作 审议《中国共产党纪律检查委员会工作条例》",
+     "url": "http://cpc.people.com.cn/n1/2021/1207/c64094-32301250.html"
+    }
+   ]
+  },
+  {
+   "id": "standing-20220317",
+   "kind": "standing_committee",
+   "term": 19,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2022-03-17",
+   "end": "2022-03-17",
+   "location": "北京",
+   "theme": "分析新冠肺炎疫情形势，部署从严抓好疫情防控工作",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S37",
+     "title": "中央政治局常务委员会会议（第十八、十九、二十届）",
+     "url": "https://www.12371.cn/special/zzjcwwyhhy/"
+    }
+   ]
+  },
+  {
+   "id": "standing-20220331",
+   "kind": "standing_committee",
+   "term": 19,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2022-03-31",
+   "end": "2022-03-31",
+   "location": "北京",
+   "theme": "听取“3·21”东航 MU5735 航空器飞行事故应急处置情况汇报，部署下一步工作",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S37",
+     "title": "中央政治局常务委员会会议（第十八、十九、二十届）",
+     "url": "https://www.12371.cn/special/zzjcwwyhhy/"
+    }
+   ]
+  },
+  {
+   "id": "standing-20220505",
+   "kind": "standing_committee",
+   "term": 19,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2022-05-05",
+   "end": "2022-05-05",
+   "location": "北京",
+   "theme": "分析当前新冠肺炎疫情防控形势，研究部署抓紧抓实疫情防控重点工作",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S37",
+     "title": "中央政治局常务委员会会议（第十八、十九、二十届）",
+     "url": "https://www.12371.cn/special/zzjcwwyhhy/"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20220527",
+   "kind": "politburo",
+   "term": 19,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2022-05-27",
+   "end": "2022-05-27",
+   "location": "北京",
+   "theme": "审议《中国共产党政治协商工作条例》",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S19",
+     "title": "十九届中央政治局会议",
+     "url": "http://cpc.people.com.cn/n1/2017/1025/c414940-29608619.html"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20220830",
+   "kind": "politburo",
+   "term": 19,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2022-08-30",
+   "end": "2022-08-30",
+   "location": "北京",
+   "theme": "研究十九届七中全会和二十大筹备工作；建议中国共产党第二十次全国代表大会于 10 月 16 日在北京召开",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S26",
+     "title": "中共中央政治局会议相关报道",
+     "url": "https://www.gov.cn/xinwen/2022-08/30/content_5707457.htm"
+    }
+   ]
+  },
+  {
+   "id": "plenum-19-07",
+   "kind": "plenum",
+   "term": 19,
+   "session": 7,
+   "name": "十九届七中全会",
+   "short": "十九届七中全会",
+   "start": "2022-10-09",
+   "end": "2022-10-12",
+   "location": "北京",
+   "theme": "二十大筹备；总结十九大以来五年工作",
+   "documents": "十九届中央委员会向二十大的报告；党章修正案；中央纪委工作报告；中央纪委有关审查报告",
+   "personnel": "递补马国强、王宁、王伟中为中央委员；确认开除傅政华、沈德咏、张敬华党籍，给予李佳撤销党内职务处分",
+   "sources": [
+    {
+     "id": "S16",
+     "title": "S16｜十九届七中全会公报",
+     "url": "https://www.12371.cn/2022/10/12/ARTI1665566755812853.shtml"
+    }
+   ]
+  },
+  {
+   "id": "congress-20-1",
+   "kind": "congress",
+   "term": 20,
+   "session": 1,
+   "name": "中共二十大",
+   "short": "中共二十大",
+   "start": "2022-10-16",
+   "end": "2022-10-22",
+   "location": "北京",
+   "theme": "全面建设社会主义现代化国家；以中国式现代化全面推进中华民族伟大复兴",
+   "documents": "二十大报告；关于十九届中央委员会报告、党章修正案、中央纪委工作报告的决议",
+   "personnel": "选举二十届中央委员 205 人、候补委员 171 人；中央纪委委员 133 人",
+   "sources": [
+    {
+     "id": "S17",
+     "title": "S17｜二十大",
+     "url": "https://www.12371.cn/special/20da/"
+    }
+   ]
+  },
+  {
+   "id": "plenum-20-01",
+   "kind": "plenum",
+   "term": 20,
+   "session": 1,
+   "name": "二十届一中全会",
+   "short": "二十届一中全会",
+   "start": "2022-10-23",
+   "end": "2022-10-23",
+   "location": "北京",
+   "theme": "选举二十届中央领导机构",
+   "documents": "二十届一中全会公报",
+   "personnel": "习近平任总书记；政治局委员 24 人、常委 7 人；通过中央书记处；决定中央军委；批准中央纪委领导成员",
+   "sources": [
+    {
+     "id": "S18",
+     "title": "S18｜二十届一中全会公报",
+     "url": "https://www.12371.cn/2022/10/23/ARTI1666499465185426.shtml"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20221025",
+   "kind": "politburo",
+   "term": 20,
+   "session": null,
+   "name": "政治局会议（二十届中央政治局第一次会议）",
+   "short": "政治局会议（二十届中央政治局第一次会议）",
+   "start": "2022-10-25",
+   "end": "2022-10-25",
+   "location": "北京",
+   "theme": "研究部署学习宣传贯彻党的二十大精神；审议《中共中央政治局关于加强和维护党中央集中统一领导的若干规定》《中共中央政治局贯彻落实中央八项规定实施细则》",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S26",
+     "title": "中共中央政治局会议相关报道",
+     "url": "https://www.gov.cn/xinwen/2022-08/30/content_5707457.htm"
+    }
+   ]
+  },
+  {
+   "id": "standing-20221110",
+   "kind": "standing_committee",
+   "term": 20,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2022-11-10",
+   "end": "2022-11-10",
+   "location": "北京",
+   "theme": "听取疫情防控工作汇报，研究部署进一步优化防控工作的二十条措施；强调科学精准防控，纠正“层层加码”“一刀切”",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S37",
+     "title": "中央政治局常务委员会会议（第十八、十九、二十届）",
+     "url": "https://www.12371.cn/special/zzjcwwyhhy/"
+    },
+    {
+     "id": "S41",
+     "title": "中共中央政治局常务委员会召开会议 听取新冠肺炎疫情防控工作汇报 研究部署进一步优化防控工作的二十条措施",
+     "url": "http://www.news.cn/politics/leaders/2022-11/10/c_1129118595.htm"
+    }
+   ]
+  },
+  {
+   "id": "standing-20230216",
+   "kind": "standing_committee",
+   "term": 20,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2023-02-16",
+   "end": "2023-02-16",
+   "location": "北京",
+   "theme": "听取近期新冠疫情防控工作情况汇报；指出我国较短时间实现疫情防控平稳转段，取得疫情防控重大决定性胜利，部署“乙类乙管”常态化防控",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S37",
+     "title": "中央政治局常务委员会会议（第十八、十九、二十届）",
+     "url": "https://www.12371.cn/special/zzjcwwyhhy/"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20230221",
+   "kind": "politburo",
+   "term": 20,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2023-02-21",
+   "end": "2023-02-21",
+   "location": "北京",
+   "theme": "决定二十届二中全会于 2 月 26 日至 28 日在北京召开；讨论《党和国家机构改革方案》稿",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S26",
+     "title": "中共中央政治局会议相关报道",
+     "url": "https://www.gov.cn/xinwen/2022-08/30/content_5707457.htm"
+    }
+   ]
+  },
+  {
+   "id": "plenum-20-02",
+   "kind": "plenum",
+   "term": 20,
+   "session": 2,
+   "name": "二十届二中全会",
+   "short": "二十届二中全会",
+   "start": "2023-02-26",
+   "end": "2023-02-28",
+   "location": "北京",
+   "theme": "为十四届全国人大、全国政协换届作准备；党和国家机构改革",
+   "documents": "《党和国家机构改革方案》；拟推荐国家机构、全国政协领导人员人选建议名单",
+   "personnel": "审议通过拟推荐人选名单；未递补或处分中央委员会成员",
+   "sources": [
+    {
+     "id": "S19",
+     "title": "S19｜二十届二中全会公报",
+     "url": "https://www.12371.cn/2023/02/28/ARTI1677574898879944.shtml"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20230330",
+   "kind": "politburo",
+   "term": 20,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2023-03-30",
+   "end": "2023-03-30",
+   "location": "北京",
+   "theme": "研究部署在全党深入开展学习贯彻习近平新时代中国特色社会主义思想主题教育；审议《领导干部报告个人有关事项规定》",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S26",
+     "title": "中共中央政治局会议相关报道",
+     "url": "https://www.gov.cn/xinwen/2022-08/30/content_5707457.htm"
+    }
+   ]
+  },
+  {
+   "id": "standing-20230817",
+   "kind": "standing_committee",
+   "term": 20,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2023-08-17",
+   "end": "2023-08-17",
+   "location": "北京",
+   "theme": "研究部署防汛抗洪救灾和灾后恢复重建工作，要求慎终如始做好防汛救灾各项措施",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S37",
+     "title": "中央政治局常务委员会会议（第十八、十九、二十届）",
+     "url": "https://www.12371.cn/special/zzjcwwyhhy/"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20240430",
+   "kind": "politburo",
+   "term": 20,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2024-04-30",
+   "end": "2024-04-30",
+   "location": "北京",
+   "theme": "决定 2024 年 7 月在北京召开二十届三中全会，主要研究进一步全面深化改革、推进中国式现代化问题",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S24",
+     "title": "中央政治局会议",
+     "url": "https://www.gov.cn/toutiao/zyzzjhy/index.htm"
+    }
+   ]
+  },
+  {
+   "id": "plenum-20-03",
+   "kind": "plenum",
+   "term": 20,
+   "session": 3,
+   "name": "二十届三中全会",
+   "short": "二十届三中全会",
+   "start": "2024-07-15",
+   "end": "2024-07-18",
+   "location": "北京",
+   "theme": "进一步全面深化改革、推进中国式现代化",
+   "documents": "《中共中央关于进一步全面深化改革、推进中国式现代化的决定》；中央军委有关审查报告",
+   "personnel": "接受秦刚辞职、免去其中央委员职务；递补丁向群、于立军、于吉红为中央委员；确认开除李尚福、李玉超、孙金明党籍",
+   "sources": [
+    {
+     "id": "S20",
+     "title": "S20｜二十届三中全会公报",
+     "url": "https://www.12371.cn/2024/07/18/ARTI1721291343859528.shtml"
+    }
+   ]
+  },
+  {
+   "id": "standing-20240725",
+   "kind": "standing_committee",
+   "term": 20,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2024-07-25",
+   "end": "2024-07-25",
+   "location": "北京",
+   "theme": "研究部署防汛抗洪救灾工作，强调把保障人民生命安全放在第一位，落实临灾预警和转移避险",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S37",
+     "title": "中央政治局常务委员会会议（第十八、十九、二十届）",
+     "url": "https://www.12371.cn/special/zzjcwwyhhy/"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20240926",
+   "kind": "politburo",
+   "term": 20,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2024-09-26",
+   "end": "2024-09-26",
+   "location": "北京",
+   "theme": "分析研究当前经济形势，部署下一步经济工作；部署财政货币、房地产、资本市场等增量政策",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S27",
+     "title": "中共中央政治局召开会议 分析研究当前经济形势和经济工作",
+     "url": "https://www.gov.cn/yaowen/liebiao/202409/content_6976686.htm"
+    }
+   ]
+  },
+  {
+   "id": "standing-20250109",
+   "kind": "standing_committee",
+   "term": 20,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2025-01-09",
+   "end": "2025-01-09",
+   "location": "北京",
+   "theme": "研究部署西藏定日 6.8 级地震抗震救灾工作，要求全力救治伤员、做好安置、加快灾后恢复重建",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S42",
+     "title": "中共中央政治局常务委员会召开会议 研究部署西藏定日抗震救灾工作",
+     "url": "https://www.gov.cn/yaowen/liebiao/202501/content_6997503.htm"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20250730",
+   "kind": "politburo",
+   "term": 20,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2025-07-30",
+   "end": "2025-07-30",
+   "location": "北京",
+   "theme": "决定二十届四中全会于 10 月在北京召开，研究制定“十五五”规划建议；分析当前经济形势、部署下半年经济工作",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S28",
+     "title": "中共中央政治局召开会议 决定召开二十届四中全会 分析研究当前经济形势和经济工作",
+     "url": "https://www.gov.cn/yaowen/liebiao/202507/content_7034454.htm"
+    }
+   ]
+  },
+  {
+   "id": "plenum-20-04",
+   "kind": "plenum",
+   "term": 20,
+   "session": 4,
+   "name": "二十届四中全会",
+   "short": "二十届四中全会",
+   "start": "2025-10-20",
+   "end": "2025-10-23",
+   "location": "北京",
+   "theme": "制定第十五个五年规划的建议",
+   "documents": "《中共中央关于制定国民经济和社会发展第十五个五年规划的建议》；中央纪委、中央军委有关审查报告",
+   "personnel": "增补张升民为中央军委副主席；递补于会文、马汉成、王健、王曦、王永红、王庭凯、王新伟、韦韬、邓亦武、邓修明、卢红为中央委员；确认开除何卫东等 14 人党籍",
+   "sources": [
+    {
+     "id": "S21",
+     "title": "S21｜二十届四中全会公报",
+     "url": "https://www.gov.cn/yaowen/liebiao/202510/content_7045444.htm"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20251208",
+   "kind": "politburo",
+   "term": 20,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2025-12-08",
+   "end": "2025-12-08",
+   "location": "北京",
+   "theme": "分析研究 2026 年经济工作；审议《中国共产党领导全面依法治国工作条例》",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S29",
+     "title": "中共中央政治局召开会议 分析研究 2026 年经济工作 审议《中国共产党领导全面依法治国工作条例》",
+     "url": "https://www.gov.cn/yaowen/liebiao/202512/content_7050601.htm"
+    }
+   ]
+  },
+  {
+   "id": "politburo-20260730",
+   "kind": "politburo",
+   "term": 20,
+   "session": null,
+   "name": "政治局会议",
+   "short": "政治局会议",
+   "start": "2026-07-30",
+   "end": "2026-07-30",
+   "location": "北京",
+   "theme": "决定召开二十届五中全会；分析研究当前经济形势和经济工作",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S30",
+     "title": "中共中央政治局召开会议 决定召开二十届五中全会 分析研究当前经济形势和经济工作",
+     "url": "https://www.gov.cn/yaowen/liebiao/202607/content_7077056.htm?id=15778"
+    }
+   ]
+  },
+  {
+   "id": "plenum-20-05",
+   "kind": "plenum",
+   "term": 20,
+   "session": 5,
+   "name": "二十届五中全会",
+   "short": "二十届五中全会",
+   "start": "2026-10-26",
+   "end": "2026-10-29",
+   "location": "北京",
+   "theme": "持之以恒推进全面从严治党；决定二十一大 2027 年下半年召开",
+   "documents": "《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》；中央纪委、中央军委有关审查报告",
+   "personnel": "增选张升民为中央政治局委员；递补卢东亮、包钢、邢善萍、曲莹璞、吕军、朱天舒、朱国贤、刘珺、刘捷、刘强为中央委员；确认开除马兴瑞、张又侠等 33 人党籍，给予李云泽撤销党内职务处分",
+   "sources": [
+    {
+     "id": "S22",
+     "title": "S22｜二十届五中全会公报",
+     "url": "https://www.mfa.gov.cn/web/wjb_673085/zzjg_673183/xws_674681/xgxw_674683/202610/t20261029_12049538.shtml"
+    }
+   ]
+  },
+  {
+   "id": "standing-20261222",
+   "kind": "standing_committee",
+   "term": 20,
+   "session": null,
+   "name": "政治局常委会会议",
+   "short": "政治局常委会会议",
+   "start": "2026-12-22",
+   "end": "2026-12-22",
+   "location": "北京",
+   "theme": "研究部署甘肃会宁 5.8 级地震抗震救灾工作，要求全力救治伤员、妥善安置受灾群众、做好灾损评估和恢复重建",
+   "documents": "",
+   "personnel": "",
+   "sources": [
+    {
+     "id": "S43",
+     "title": "中共中央政治局常务委员会召开会议 研究部署甘肃会宁抗震救灾工作",
+     "url": "https://www.12371.cn/2026/12/22/ARTI1797918618063181.shtml"
+    }
+   ]
+  }
+ ]
+}

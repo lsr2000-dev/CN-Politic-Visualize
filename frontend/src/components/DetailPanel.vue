@@ -1,10 +1,10 @@
 <script setup lang="ts">
-import { computed, onBeforeUnmount, ref, watch } from "vue";
+import { computed, defineAsyncComponent, onBeforeUnmount, ref, watch } from "vue";
 import { useMediaQuery } from "@vueuse/core";
 import RegionDetail from "./panel/RegionDetail.vue";
 import PanelEmpty from "./panel/PanelEmpty.vue";
-import CentralTeamDetail from "./central/CentralTeamDetail.vue";
-import CentralInstitutionDetail from "./central/CentralInstitutionDetail.vue";
+const CentralTeamDetail = defineAsyncComponent(() => import("./central/CentralTeamDetail.vue"));
+const CentralInstitutionDetail = defineAsyncComponent(() => import("./central/CentralInstitutionDetail.vue"));
 import InstitutionDrawer from "./institution/InstitutionDrawer.vue";
 import AppIcon from "./ui/AppIcon.vue";
 import { useMapStore } from "@/stores/map";
@@ -95,24 +95,24 @@ const panelStyle = computed(() =>
 );
 
 const rootClass = computed(() => {
-  const base = "relative z-40 flex min-h-0 flex-col";
+  const base = "z-40 min-h-0 flex-col";
   if (map.viewMode === "sidebar") {
     return [
       base,
       "fixed bottom-0 right-0 top-16 border-l border-white/[0.07] bg-ink-900/95 shadow-panel backdrop-blur-xl",
       "lg:relative lg:inset-auto lg:z-20 lg:h-full lg:shrink-0 lg:bg-ink-900/35 lg:shadow-none",
-      hasEntity.value ? "flex" : "hidden lg:flex",
+      hasEntity.value ? "flex" : "hidden",
     ];
   }
   if (map.viewMode === "floating") {
     return [
-      base,
+      base, hasEntity.value ? "flex" : "hidden",
       "fixed max-h-[calc(100vh-11rem)] overflow-hidden rounded-xl border border-white/10 bg-ink-900/95 shadow-panel backdrop-blur-2xl",
       "max-lg:inset-x-0 max-lg:bottom-0 max-lg:top-auto max-lg:max-h-[78vh] max-lg:w-full max-lg:rounded-t-2xl max-lg:pb-[env(safe-area-inset-bottom)]",
     ];
   }
   return [
-    base,
+    base, hasEntity.value ? "flex" : "hidden",
     "fixed inset-x-0 bottom-0 top-16 z-30 bg-ink-950/95 backdrop-blur-2xl",
   ];
 });
@@ -150,7 +150,7 @@ function closeInstitution(): void {
       <div class="flex gap-[3px]">
         <span v-for="dot in 3" :key="dot" class="h-[3px] w-[3px] rounded-full bg-paper-faint/60" />
       </div>
-      <span class="text-[9px] tracking-[0.22em] text-paper-faint">FLOATING · 拖动移动</span>
+      <span class="text-[9px] tracking-[0.16em] text-paper-faint">浮动窗 · 拖动移动</span>
       <button
         class="btn-icon ml-auto h-6 w-6"
         data-no-drag
@@ -176,10 +176,10 @@ function closeInstitution(): void {
     >
       <div class="flex items-center gap-2">
         <span class="h-1.5 w-1.5 rounded-full bg-vermilion live-dot" />
-        <span class="label-eyebrow">IMMERSIVE VIEW / 全屏沉浸浏览</span>
+        <span class="label-eyebrow">全屏浏览</span>
       </div>
       <div class="flex items-center gap-2">
-        <span class="hidden text-[10px] text-paper-faint md:inline">Esc 退出 · 点击官员查看履历</span>
+        <span class="hidden text-[10px] text-paper-faint md:inline">Esc 退出 · 点击官员看履历</span>
         <button class="btn-ghost h-7" @click="map.setViewMode('sidebar')">
           <AppIcon name="panel" :size="12" /> 退出全屏
         </button>

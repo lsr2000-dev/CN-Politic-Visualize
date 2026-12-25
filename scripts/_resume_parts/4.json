@@ -1,0 +1,115 @@
+{
+  "officer_id": 4,
+  "source_url": "http://www.chinanews.com.cn/m/gn/2018/04-03/8482429.shtml",
+  "source_publisher": "人民网·中国共产党新闻网（中国新闻网转载）",
+  "entries": [
+    {
+      "kind": "work",
+      "reported_text": "河南省黄河河务局辉县石料厂工人",
+      "start_date": "1975-07-01",
+      "start_precision": "month",
+      "end_date": "1977-12-31",
+      "end_precision": "month",
+      "locator": "简历 1975.07–1977.12 段"
+    },
+    {
+      "kind": "work",
+      "reported_text": "地矿部河南石油普查勘探指挥部第四物探大队钻工、指挥部“七·二一”大学学员、团委干事",
+      "start_date": "1977-12-01",
+      "start_precision": "month",
+      "end_date": "1982-09-30",
+      "end_precision": "month",
+      "locator": "简历 1977.12–1982.09 段"
+    },
+    {
+      "kind": "education",
+      "reported_text": "武汉地质学院地质系地质管理专业学习",
+      "start_date": "1982-09-01",
+      "start_precision": "month",
+      "end_date": "1984-08-31",
+      "end_precision": "month",
+      "locator": "简历 1982.09–1984.08 段"
+    },
+    {
+      "kind": "work",
+      "reported_text": "地矿部华北石油地质局第四物探大队团委书记、四四一队队长；地矿部塔里木油气联合勘探指挥部办公室秘书；地矿部华北石油地质局第四物探大队副大队长、大队长",
+      "start_date": "1984-08-01",
+      "start_precision": "month",
+      "end_date": "1990-08-31",
+      "end_precision": "month",
+      "locator": "简历 1984.08–1990.08 段"
+    },
+    {
+      "kind": "work",
+      "reported_text": "地矿部吉林石油普查勘探指挥所主任、党委书记；地矿部华北石油地质局副局长、党委委员；地矿部石油海洋地质局副局长兼东北石油地质局局长、党委书记（兼吉林松辽天然气勘探开发总公司总经理、党委书记）",
+      "start_date": "1990-08-01",
+      "start_precision": "month",
+      "end_date": "1996-04-30",
+      "end_precision": "month",
+      "locator": "简历 1990.08–1996.04 段"
+    },
+    {
+      "kind": "work",
+      "reported_text": "地矿部人事司副司长、司长；国土资源部人事教育司司长",
+      "start_date": "1996-04-01",
+      "start_precision": "month",
+      "end_date": "1999-06-30",
+      "end_precision": "month",
+      "locator": "简历 1996.04–1999.06 段"
+    },
+    {
+      "kind": "education",
+      "reported_text": "南开大学经济研究所政治经济学专业在职研究生班学习，获经济学硕士学位",
+      "start_date": "1993-09-01",
+      "start_precision": "month",
+      "end_date": "1997-07-31",
+      "end_precision": "month",
+      "locator": "简历 1996.12–1998.07 段括注"
+    },
+    {
+      "kind": "work",
+      "reported_text": "甘肃省委常委、组织部部长",
+      "start_date": "1999-06-01",
+      "start_precision": "month",
+      "end_date": "2001-09-30",
+      "end_precision": "month",
+      "locator": "简历 1999.06–2001.09 段"
+    },
+    {
+      "kind": "work",
+      "reported_text": "上海市委常委、组织部部长；上海市委副书记（兼市委党校校长、中国浦东干部学院第一副院长）",
+      "start_date": "2001-09-01",
+      "start_precision": "month",
+      "end_date": "2007-03-31",
+      "end_precision": "month",
+      "locator": "简历 2001.09–2007.03 段"
+    },
+    {
+      "kind": "work",
+      "reported_text": "北京市委副书记、政法委书记；北京市政协主席（2012年7月任北京市政府党组书记、副市长、代市长）",
+      "start_date": "2007-03-01",
+      "start_precision": "month",
+      "end_date": "2013-01-31",
+      "end_precision": "month",
+      "locator": "简历 2007.03–2013.01 段"
+    },
+    {
+      "kind": "work",
+      "reported_text": "北京市委副书记，北京市政府党组书记、市长",
+      "start_date": "2013-01-01",
+      "start_precision": "month",
+      "end_date": "2016-10-31",
+      "end_precision": "month",
+      "locator": "简历 2013.01–2016.10 段"
+    },
+    {
+      "kind": "work",
+      "reported_text": "国务院发展研究中心党组书记；后任国务院发展研究中心副主任、党组成员（正部长级）",
+      "start_date": "2016-10-01",
+      "start_precision": "month",
+      "end_date": null,
+      "end_precision": null,
+      "locator": "简历 2016.10 起至文末段"
+    }
+  ]
+}

@@ -10,6 +10,19 @@ permissions:
   contents: read
 
 jobs:
+  docs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check documentation links and headers
+        run: python scripts/check_docs.py
+
   data-and-backend:
     runs-on: ubuntu-latest
     timeout-minutes: 20
@@ -29,6 +42,15 @@ jobs:
 
       - name: Validate normalized data
         run: python scripts/validate_all.py
+
+      - name: Replay published profile references and pending leads
+        run: python scripts/apply_term20_profiles.py
+
+      - name: Check committee and organization snapshots
+        run: python scripts/check_term20.py docs/term20-current.json
+
+      - name: Check representative read-path performance budgets
+        run: python scripts/perf_check.py
 
       - name: Backend tests
         working-directory: backend
@@ -55,6 +77,10 @@ jobs:
       - name: Install frontend
         working-directory: frontend
         run: pnpm install --frozen-lockfile
+
+      - name: Test map comparisons
+        working-directory: frontend
+        run: pnpm test
 
       - name: Build frontend
         working-directory: frontend

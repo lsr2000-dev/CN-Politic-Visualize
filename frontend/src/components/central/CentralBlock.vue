@@ -8,7 +8,7 @@ const central = useCentralStore();
 const map = useMapStore();
 const timeline = useTimelineStore();
 
-const mainTeams = ["party", "congress", "government", "cppcc"] as const;
+const mainTeams = ["party", "congress", "president", "government", "military", "cppcc"] as const;
 function teamStart(team: string): string {
   return central.overview?.team_coverage?.[team]?.start ?? "2012-11-08";
 }
@@ -32,6 +32,11 @@ function teamFloor(team: string): string {
   return teamStart(team).slice(0, 7).replace("-", ".");
 }
 
+function leaderName(team: string): string {
+  const leader = central.overview?.teams[team]?.leader;
+  return leader?.name ?? (team === "party" ? "集体领导" : "待收录");
+}
+
 onMounted(() => load(timeline.currentDate));
 watch(() => timeline.currentDate, load);
 </script>
@@ -40,7 +45,7 @@ watch(() => timeline.currentDate, load);
   <div class="central-block">
     <div class="mb-1.5 flex items-center gap-2">
       <span class="h-3 w-[2px] bg-gold" />
-      <span class="label-eyebrow">CENTRAL / 中央领导机构</span>
+      <span class="label-eyebrow">中央机构</span>
     </div>
 
     <div class="grid grid-cols-2 gap-1.5">
@@ -57,11 +62,11 @@ watch(() => timeline.currentDate, load);
             {{ central.overview?.teams[key]?.label ?? key }}
           </span>
           <span class="text-[9px] tabular-nums text-paper-faint">
-            {{ central.overview?.teams[key]?.count ?? "—" }}
+            {{ central.overview?.teams[key]?.count ?? "—" }}<template v-if="central.overview?.teams[key]?.count != null"> 个机构</template>
           </span>
         </div>
         <div class="mt-1 truncate text-[10px] text-paper-dim">
-          {{ central.overview?.teams[key]?.leader?.name ?? "待收录" }}
+          {{ leaderName(key) }}
         </div>
         <div class="mt-0.5 text-[8px] tracking-wider text-paper-faint/70">
           {{ central.overview?.teams[key]?.leader?.title ?? (teamAvailable(key) ? "点击查看架构" : teamFloor(key) + " 起收录") }}
@@ -77,7 +82,7 @@ watch(() => timeline.currentDate, load);
         :disabled="!otherAvailable"
         @click.stop="open('other')"
       >
-        {{ item.label }} <span class="tabular-nums opacity-60">{{ item.count }}</span>
+        {{ item.label }} <span class="tabular-nums opacity-60">{{ item.count }} 个</span>
       </button>
     </div>
 

@@ -26,7 +26,7 @@ const isCollective = computed(() =>
 );
 function fullTitle(title: string): string {
   if (props.node.id === "party:general_secretary") return props.node.name;
-  const isDepartment = ["ministry", "agency", "service", "institution", "special", "administration", "office", "public_institution", "admin_bureau", "outpost"].includes(props.node.institution_type);
+  const isDepartment = ["ministry", "agency", "service", "institution", "special", "administration", "office", "public_institution", "admin_bureau", "outpost", "cppcc_committee"].includes(props.node.institution_type);
   return isDepartment && !title.startsWith(props.node.name) ? `${props.node.name}${title}` : title;
 }
 function rankLabel(value: string): string {
@@ -43,10 +43,11 @@ function rankLabel(value: string): string {
       @click="emit('select', node)"
     >
       <div class="org-card-title">{{ node.short_name || node.name }}</div>
+      <div v-if="node.nature" class="org-card-nature" :title="node.nature">{{ node.nature }}</div>
       <div class="org-card-rank">{{ rankLabel(node.institution_rank) }}</div>
 
       <div v-if="node.leaders.length" class="mt-1 space-y-0.5">
-        <div v-for="leader in node.leaders" :key="leader.name + leader.title" class="org-leader">
+        <div v-for="leader in node.leaders" :key="leader.officer_id + ':' + leader.seat_id" class="org-leader">
           <div class="flex flex-wrap items-center gap-1">
             <span class="text-[10px] text-paper">{{ leader.name }}</span>
             <PartyRoleBadge :roles="visiblePartyRoles(leader.party_roles, node.id)" compact />
@@ -63,7 +64,9 @@ function rankLabel(value: string): string {
         </div>
       </div>
       <div v-else-if="node.id === 'party:central_committee'" class="mt-1 text-[8px] text-paper-faint/60">集体领导机构 · 总书记单列</div>
-      <div v-else class="mt-1 text-[8px] text-paper-faint/60">待收录</div>
+      <div v-else class="mt-1 text-[8px] leading-snug text-paper-faint/60">
+        {{ node.data_note || (node.team === "cppcc" ? "负责人／成员待核" : "待收录") }}
+      </div>
     </button>
 
     <div v-else class="org-group-label">
@@ -130,6 +133,15 @@ function rankLabel(value: string): string {
   letter-spacing: 0.06em;
   color: rgba(232, 224, 205, 0.4);
   text-transform: uppercase;
+}
+.org-card-nature {
+  margin-top: 1px;
+  font-size: 7px;
+  line-height: 1.35;
+  color: rgba(181, 210, 196, 0.7);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .org-leader + .org-leader {
   border-top: 1px solid rgba(255, 255, 255, 0.05);

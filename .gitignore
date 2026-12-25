@@ -13,11 +13,13 @@ __pycache__/
 .env.local
 backend/.env
 
-# generated / scratch
+# generated / scratch / local backups
 shots/
 *.log
 .DS_Store
 Thumbs.db
+.tmp-military/
+backend/app/data/*.bak-*
 
 # IDE
 .idea/

@@ -1,28 +1,38 @@
 <script setup lang="ts">
-import { computed, ref, watch } from "vue";
+import { computed, ref, watch, onUnmounted } from "vue";
 import { useDebounceFn } from "@vueuse/core";
 import AppIcon from "./ui/AppIcon.vue";
+import { useAppStore } from "@/stores/app";
 import { useMapStore } from "@/stores/map";
 import { useTimelineStore } from "@/stores/timeline";
 import { getCompare } from "@/api/client";
+import { useFocusTrap } from "@/composables/useFocusTrap";
 import { categoryColor, formatDate, formatDuration } from "@/utils/format";
 import type { CompareResponse, Member } from "@/types";
 
+const app = useAppStore();
 const map = useMapStore();
 const timeline = useTimelineStore();
+const compareDialog = ref<HTMLElement | null>(null);
+useFocusTrap(computed(() => map.compareOpen), compareDialog);
 
 const data = ref<CompareResponse | null>(null);
+const baseline = ref<CompareResponse | null>(null);
+const baselineDate = ref("");
+const lastBaseline = computed(() => [timeline.currentDate, timeline.coverageEnd].sort()[0]);
 const loading = ref(false);
 const error = ref<string | null>(null);
 let controller: AbortController | null = null;
+let requestKey = "";
+let loadedKey = "";
 
 const regions = computed(() => data.value?.regions ?? []);
-const teams = [
-  { key: "party", label: "党委" },
-  { key: "congress", label: "人大" },
-  { key: "government", label: "政府" },
-  { key: "cppcc", label: "政协" },
-] as const;
+type TeamKey = keyof CompareResponse["regions"][number]["teams"];
+const TEAM_KEYS: readonly TeamKey[] = ["party", "congress", "government", "cppcc"];
+const teams = computed(() => (app.meta?.categories ?? [])
+  .filter((category): category is (typeof category) & { key: TeamKey } =>
+    TEAM_KEYS.includes(category.key as TeamKey))
+  .map(category => ({ key: category.key, label: category.label })));
 
 const metrics = [
   { key: "party_days", label: "书记在任", format: (value: number) => formatDuration(value) },
@@ -35,29 +45,65 @@ const gridStyle = computed(() => ({
   gridTemplateColumns: `118px repeat(${Math.max(regions.value.length, 1)}, minmax(196px, 1fr))`,
 }));
 
+function compareKey(): string {
+  return `${timeline.currentDate}|${baselineDate.value}|${map.pinnedRegions.join(",")}`;
+}
+
 async function load(): Promise<void> {
   if (!map.compareOpen || map.pinnedRegions.length < 2) return;
+  const key = compareKey();
+  requestKey = key;
   controller?.abort();
   const current = new AbortController();
   controller = current;
   loading.value = true;
   error.value = null;
   try {
-    data.value = await getCompare(map.pinnedRegions, timeline.currentDate, current.signal);
+    const [now, before] = await Promise.all([
+      getCompare(map.pinnedRegions, timeline.currentDate, current.signal),
+      baselineDate.value ? getCompare(map.pinnedRegions, baselineDate.value, current.signal) : null,
+    ]);
+    if (current.signal.aborted || requestKey !== key) return;
+    data.value = now;
+    baseline.value = before;
+    loadedKey = key;
   } catch (caught) {
-    if ((caught as Error).name === "CanceledError") return;
+    if (current.signal.aborted || requestKey !== key || (caught as Error).name === "CanceledError") return;
+    loadedKey = "";
     error.value = caught instanceof Error ? caught.message : "对比数据加载失败";
   } finally {
-    loading.value = false;
+    if (controller === current) loading.value = false;
   }
 }
 
 const debouncedLoad = useDebounceFn(load, 180);
 
+onUnmounted(() => controller?.abort());
+
 watch(
-  [() => map.compareOpen, () => map.pinnedRegions.join(","), () => timeline.currentDate],
+  [() => map.compareOpen, () => map.pinnedRegions.join(","), () => timeline.currentDate, baselineDate],
   ([open]) => {
-    if (open) void debouncedLoad();
+    if (!open) {
+      controller?.abort();
+      requestKey = loadedKey = "";
+      data.value = baseline.value = null;
+      error.value = null;
+      loading.value = false;
+      return;
+    }
+    if (baselineDate.value && (baselineDate.value < timeline.rangeStart || baselineDate.value > lastBaseline.value)) {
+      baselineDate.value = "";
+      return;
+    }
+    const key = compareKey();
+    if (key === requestKey && (loading.value || key === loadedKey)) return;
+    if (key === loadedKey && data.value && !error.value) return;
+    controller?.abort();
+    requestKey = key;
+    data.value = baseline.value = null;
+    error.value = null;
+    loading.value = true;
+    void debouncedLoad();
   },
   { immediate: true },
 );
@@ -78,10 +124,14 @@ function inspect(code: string): void {
   close();
 }
 
-function membersOf(regionCode: string, category: string): Member[] {
+function membersOf(regionCode: string, category: TeamKey): Member[] {
   const region = regions.value.find((item) => item.region_code === regionCode);
   if (!region) return [];
-  return region.teams[category as keyof typeof region.teams]?.members ?? [];
+  return region.teams[category]?.members ?? [];
+}
+
+function priorMembers(code: string, category: keyof CompareResponse["regions"][number]["teams"]) {
+  return baseline.value?.regions.find(region => region.region_code === code)?.teams[category]?.members ?? [];
 }
 
 function metricValue(regionCode: string, key: string): number {
@@ -96,9 +146,12 @@ function metricValue(regionCode: string, key: string): number {
     <Transition name="fade">
       <div
         v-if="map.compareOpen"
-        class="fixed inset-0 z-[70] flex items-center justify-center bg-ink-950/80 p-3 backdrop-blur-md sm:p-6"
+        ref="compareDialog"
+        class="fixed inset-0 z-[70] flex items-center justify-center bg-ink-950/80 p-3 backdrop-blur-md sm:p-6 outline-none"
         role="dialog"
-        aria-label="跨省班子对比"
+        aria-modal="true"
+        aria-labelledby="compare-title"
+        tabindex="-1"
         @click.self="close"
       >
         <div class="flex max-h-[90vh] w-full max-w-[1400px] flex-col overflow-hidden rounded-xl border border-white/10 bg-ink-950 shadow-panel">
@@ -106,12 +159,12 @@ function metricValue(regionCode: string, key: string): number {
           <div>
             <div class="flex items-center gap-2">
               <span class="h-3 w-[2px] bg-vermilion" />
-              <span class="label-eyebrow">COMPARATIVE VIEW</span>
+              <span class="label-eyebrow">跨省对比</span>
             </div>
-            <h2 class="mt-1 font-display text-[24px] tracking-wide text-paper">跨省班子对比</h2>
+            <h2 id="compare-title" class="mt-1 font-display text-[24px] tracking-wide text-paper">跨省班子对比</h2>
             <p class="mt-1 text-[10px] text-paper-faint">
               {{ formatDate(data?.as_of ?? timeline.currentDate, "YYYY 年 MM 月 DD 日") }} ·
-              {{ map.pinnedRegions.length }} 省并置 · 同一时点
+              {{ map.pinnedRegions.length }} 省并置 · {{ baselineDate ? "双时点" : "同一时点" }}
             </p>
           </div>
           <div class="flex items-center gap-2">
@@ -124,6 +177,15 @@ function metricValue(regionCode: string, key: string): number {
           </div>
         </header>
 
+        <div class="flex flex-wrap items-center gap-3 border-b border-white/10 px-5 py-3 text-xs text-paper-dim sm:px-8">
+          <label class="flex items-center gap-2">基准日期
+            <input v-model="baselineDate" type="date" :min="timeline.rangeStart" :max="lastBaseline"
+              class="rounded border border-white/15 bg-ink-900 px-2 py-1 text-paper [color-scheme:dark]" />
+          </label>
+          <button v-if="baselineDate" class="text-gold" @click="baselineDate = ''">清除</button>
+          <span class="text-paper-faint">选择较早日期，查看各班子成员变化。指标按当前时点计算。</span>
+          <span v-if="timeline.currentDate > timeline.coverageEnd" class="text-gold">当前日期超出数据范围，待更新</span>
+        </div>
         <div class="min-h-0 flex-1 overflow-auto p-4 sm:p-8">
           <div v-if="error" class="mx-auto max-w-md rounded-xl border border-vermilion/25 bg-ink-900 p-6 text-center">
             <AppIcon name="info" :size="22" class="mx-auto text-vermilion-bright" />
@@ -215,6 +277,13 @@ function metricValue(regionCode: string, key: string): number {
                   :key="`${team.key}-${region.region_code}`"
                   class="min-h-[74px] bg-ink-900/40 px-3 py-2.5"
                 >
+                  <div v-if="baseline" class="mb-2 border-b border-white/10 pb-2 text-[11px] text-paper-faint">
+                    <div class="mb-1 text-[10px]">{{ baseline.as_of }}</div>
+                    <div v-for="prior in priorMembers(region.region_code, team.key)" :key="prior.tenure_id">
+                      {{ prior.officer.name }} · {{ prior.title }}{{ prior.is_acting ? "（代）" : "" }}
+                    </div>
+                    <span v-if="!priorMembers(region.region_code, team.key).length">未收录</span>
+                  </div>
                   <template v-if="membersOf(region.region_code, team.key).length">
                     <div
                       v-for="member in membersOf(region.region_code, team.key)"
@@ -230,6 +299,11 @@ function metricValue(regionCode: string, key: string): number {
                           class="shrink-0 rounded border border-vermilion/35 px-1 py-px text-[8px] text-vermilion-bright"
                         >
                           代
+                        </span>
+                        <span v-if="baseline && priorMembers(region.region_code, team.key).length"
+                          class="shrink-0 text-[10px] text-jade">
+                          {{ priorMembers(region.region_code, team.key).some(prior => prior.officer.id === member.officer.id)
+                            ? "两期均在" : "本期新增" }}
                         </span>
                         <span class="ml-auto shrink-0 text-[8px] tabular-nums text-paper-faint">
                           {{ formatDuration(member.duration_days) }}
@@ -247,14 +321,13 @@ function metricValue(regionCode: string, key: string): number {
 
             <p class="mt-3 flex items-center gap-1.5 px-1 text-[9px] text-paper-faint/70">
               <AppIcon name="info" :size="10" />
-              对比基于同一 as_of 时点；代理与兼任记录一并展示，任职时长按数据覆盖截止日计算。
+              {{ baseline ? "仅比较两期收录名单；两期均在≠连续任职。" : "同时展示代理与兼任；时长计算至数据截止日。" }}
             </p>
             </div>
           </div>
 
         <footer class="flex shrink-0 items-center justify-between border-t border-white/[0.06] px-5 py-2.5 text-[9px] text-paper-faint sm:px-8">
-          <span>钉住省份最多 6 个 · 在详情面板点击图钉加入</span>
-          <span class="tabular-nums">POLVIS / COMPARE</span>
+          <span>钉住省份最多 6 个 · 在省份详情点击图钉加入</span>
         </footer>
         </div>
       </div>

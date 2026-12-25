@@ -1,0 +1,346 @@
+<HTML>
+<HEAD>
+<TITLE>中国共产党历次全国代表大会数据库</TITLE>
+<meta http-equiv="content-type" content="text/html;charset=GB2312"/>
+<style type="text/css">
+body{
+	margin:0;
+	padding:0;
+	color:#000;
+	text-align:center;
+	font-size:14px;
+	background-color: DDDADA;
+}
+td{ font-size:14px;line-height: 180%;}
+a.red{
+	color:#BB0300;
+	text-decoration:none;
+	font-weight:bold;
+	font-size: 14px;
+}
+a.blue{
+	color:#023E82;
+	text-decoration:none;
+	font-weight:bold;
+	font-size: 12px;
+}
+a.blue12{
+	color:#023E82;
+	text-decoration:none;
+	font-weight:bold;
+	font-size: 14px;
+}
+a.black{color:#000000;text-decoration:none;font-weight:400;}
+.bt1 {
+	font-size: 16px;
+	font-weight: bold;
+	color: #040404;
+}
+.td2 {
+	font-size: 14px;
+	color: #040404;
+}
+a.white{color:#FFFFFF;text-decoration:none;font-weight:400;}
+.STYLE2 {
+	color: #BB0300;
+	font-weight: bold;
+}
+.STYLE3 {color: #FFFFFF}
+.STYLE5 {color: #BA0404; font-weight: bold; }
+.STYLE6 {color: #023E82}
+</style>
+<SCRIPT language=JavaScript src="/img/2007cpc_wenben/content.js"></SCRIPT>
+<script language="JavaScript">
+//加到频道的脚本
+function FieldSearchFormTwo_onsubmit(){
+	var SQLTitle="";
+	if(document.FieldSearchFormTwo.Content.value!=""){
+		var oldStr=document.FieldSearchFormTwo.Content.value;
+		 var searchStr=searchWordPro(oldStr);
+			 SQLTitle="("+"正文=("+ searchStr + ") or "+"标题=("+searchStr+ ") or "+"作者=("+searchStr  + "))";
+			SQLTitle=searchStr;
+			document.FieldSearchFormTwo.searchword.value=SQLTitle;
+			return true;
+	}else
+	{
+	alert("检索表达式不允许为空！");
+	return false;
+	}
+}
+function searchWordPro(vsearchWord){
+	var tempStr="";
+	var isSpace=false;
+	vsearchWord=alltrim(vsearchWord);
+	var word_array =vsearchWord.split(" ");
+	if(word_array.length<2) return vsearchWord;
+	for (loop=0; loop < word_array.length;loop++)
+	{
+		if((alltrim(word_array[loop]).toLowerCase()=="or") ||(alltrim(word_array[loop]).toLowerCase()=="and")){
+			return vsearchWord;
+		}else{
+			if(loop==0)
+				tempStr=word_array[loop];
+			else{
+				if(alltrim(word_array[loop])!="")
+					tempStr=tempStr+" and "+word_array[loop];
+				}
+		}
+	}
+	return tempStr;
+}
+function alltrim(a_strVarContent) 
+{ 
+var pos1, pos2, newstring; 
+pos1 = 0; 
+pos2 = 0; 
+newstring = "" 
+if ( a_strVarContent.length > 0 ) 
+{ 
+for( i=0; i<a_strVarContent.length; i++) 
+{ 
+if ( a_strVarContent.charAt(i) == " " ) 
+pos1 = pos1 + 1; 
+else 
+break; 
+} 
+for( i=a_strVarContent.length-1; i>=0 ; i--) 
+{ 
+if ( a_strVarContent.charAt(i) == " " ) 
+pos2 = pos2 + 1; 
+else 
+break; 
+} 
+newstring = a_strVarContent.substring(pos1, a_strVarContent.length-pos2) 
+} 
+return newstring; 
+} 
+
+</script>
+</HEAD>
+<BODY BGCOLOR=#FFFFFF LEFTMARGIN=0 TOPMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0>
+<!-- ImageReady Slices (head) -->
+<table width="994" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" background="/img/17dadata/images/bj_1.jpg"><TABLE WIDTH=980 BORDER=0 CELLPADDING=0 CELLSPACING=0>
+      <TR>
+        <TD COLSPAN=4><IMG SRC="/img/17dadata/images/head_1.jpg" WIDTH=980 HEIGHT=52 ALT=""></TD>
+      </TR>
+      <TR>
+        <TD COLSPAN=4><IMG SRC="/img/17dadata/images/head_2.jpg" WIDTH=980 HEIGHT=56 ALT=""></TD>
+      </TR>
+      <TR>
+        <TD COLSPAN=4><IMG SRC="/img/17dadata/images/head_3.jpg" WIDTH=980 HEIGHT=19 ALT=""></TD>
+      </TR>
+      <TR>
+          <TD width="252" align="center" bgcolor="#F30000"><span class="STYLE3"><a href="aa" class="white">&nbsp;&nbsp;</a></span></TD>
+        <TD><IMG SRC="/img/17dadata/images/head_5.jpg" WIDTH=440 HEIGHT=43 ALT=""></TD>
+        <TD><IMG SRC="/img/17dadata/images/head_6.jpg" ALT="" WIDTH=110 HEIGHT=43 border="0" usemap="#Map"></TD>
+        <TD><IMG SRC="/img/17dadata/images/head_7.jpg" ALT="" WIDTH=178 HEIGHT=43 border="0" usemap="#Map2"></TD>
+      </TR>
+    </TABLE></td>
+  </tr>
+  <tr>
+    <td align="center" background="/img/17dadata/images/bj_1.jpg"><table width="980" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="43" valign="top"><img src="/img/17dadata/images/bj_left.jpg" width="43" height="484"></td>
+        <td valign="top"><table width="97%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td align="center" valign="top"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+              
+			  <tr><FORM name=FieldSearchFormTwo onsubmit="return FieldSearchFormTwo_onsubmit();" 
+    action=http://search.people.com.cn/was40/cpc/GB/cpccongressindex.jsp?type=1&channel=历次党代会 method=post>
+                <td width="32%" height="34" align="center" valign="bottom">
+                  <input name="Content" type="text" size="25" maxlength="50"><input  type="hidden"name="searchword">
+                  &nbsp;<input type="image" src="/img/17dadata/images/js_2.jpg" width="37" height="20" border="0" align="absmiddle"  name="Submit" value="submit"></td></form>
+                <td width="68%" height="34"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td background="/img/17dadata/images/top_bj.jpg"><a href="http://cpc.people.com.cn/" class="red">中国共产党新闻</a> &gt;&gt; <a href="http://cpc.people.com.cn/GB/64162/index.html" class="red">资料中心</a> &gt;&gt; <a href="http://cpc.people.com.cn/GB/64162/64168/index.html" class="red">历次党代会</a> &gt;&gt; <a href="http://cpc.people.com.cn/GB/64162/64168/64568/index.html" class="red">第十五次（1997年9月12日至18日 北京）</a> &gt;&gt; <a href="http://cpc.people.com.cn/GB/64162/64168/64568/65402/index.html" class="red">三中全会</a></td>
+                  </tr>
+                  <tr>
+                    <td><img src="/img/17dadata/images/top_p1.jpg" width="586" height="3"></td>
+                  </tr>
+                </table></td>
+                </tr>
+            </table>
+              <table width="99%" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td width="32%" align="center" valign="top"><table width="237" border="0" cellspacing="0" cellpadding="0">
+                    <tr>
+                      <td width="7" valign="middle"><img src="/img/17dadata/images/td_left.jpg" width="7" height="33"></td>
+                      <td align="center" background="/img/17dadata/images/td_bj.jpg"><a href="/GB/64162/64168/index.html" class="blue12">返回首页</a></td>
+                      <td width="7"><img src="/img/17dadata/images/td_right.jpg" width="7" height="33"></td>
+                    </tr>
+                  </table>
+                    <table width="242" border="0" cellspacing="0" cellpadding="0">
+                      <tr>
+                        <td width="7" valign="middle"><img src="/img/17dadata/images/td_left.jpg" width="7" height="33"></td>
+                        <td align="center" background="/img/17dadata/images/td_bj.jpg"><a href='http://cpc.people.com.cn/GB/64162/64168/415039/index.html' target='_blank' class="red">中国共产党第十九次全国代表大会</a></td>
+                        <td width="7"><img src="/img/17dadata/images/td_right.jpg" width="7" height="33"></td>
+                      </tr>
+                    </table><table width="242" border="0" cellspacing="0" cellpadding="0">
+                      <tr>
+                        <td width="7" valign="middle"><img src="/img/17dadata/images/td_left.jpg" width="7" height="33"></td>
+                        <td align="center" background="/img/17dadata/images/td_bj.jpg"><a href='http://cpc.people.com.cn/GB/64162/64168/351850/index.html' target='_blank' class="red">中国共产党第十八次全国代表大会</a></td>
+                        <td width="7"><img src="/img/17dadata/images/td_right.jpg" width="7" height="33"></td>
+                      </tr>
+                    </table><table width="242" border="0" cellspacing="0" cellpadding="0">
+                      <tr>
+                        <td width="7" valign="middle"><img src="/img/17dadata/images/td_left.jpg" width="7" height="33"></td>
+                        <td align="center" background="/img/17dadata/images/td_bj.jpg"><a href='http://cpc.people.com.cn/GB/64162/64168/106155/index.html' target='_blank' class="red">中国共产党第十七次全国代表大会</a></td>
+                        <td width="7"><img src="/img/17dadata/images/td_right.jpg" width="7" height="33"></td>
+                      </tr>
+                    </table><table width="242" border="0" cellspacing="0" cellpadding="0">
+                      <tr>
+                        <td width="7" valign="middle"><img src="/img/17dadata/images/td_left.jpg" width="7" height="33"></td>
+                        <td align="center" background="/img/17dadata/images/td_bj.jpg"><a href='http://cpc.people.com.cn/GB/64162/64168/64569/index.html' target='_blank' class="red">中国共产党第十六次全国代表大会</a></td>
+                        <td width="7"><img src="/img/17dadata/images/td_right.jpg" width="7" height="33"></td>
+                      </tr>
+                    </table><table width="242" border="0" cellspacing="0" cellpadding="0">
+                      <tr>
+                        <td width="7" valign="middle"><img src="/img/17dadata/images/td_left.jpg" width="7" height="33"></td>
+                        <td align="center" background="/img/17dadata/images/td_bj.jpg"><a href='http://cpc.people.com.cn/GB/64162/64168/64568/index.html' target='_blank' class="red">中国共产党第十五次全国代表大会</a></td>
+                        <td width="7"><img src="/img/17dadata/images/td_right.jpg" width="7" height="33"></td>
+                      </tr>
+                    </table><table width="242" border="0" cellspacing="0" cellpadding="0">
+                      <tr>
+                        <td width="7" valign="middle"><img src="/img/17dadata/images/td_left.jpg" width="7" height="33"></td>
+                        <td align="center" background="/img/17dadata/images/td_bj.jpg"><a href='http://cpc.people.com.cn/GB/64162/64168/64567/index.html' target='_blank' class="red">中国共产党第十四次全国代表大会</a></td>
+                        <td width="7"><img src="/img/17dadata/images/td_right.jpg" width="7" height="33"></td>
+                      </tr>
+                    </table><table width="242" border="0" cellspacing="0" cellpadding="0">
+                      <tr>
+                        <td width="7" valign="middle"><img src="/img/17dadata/images/td_left.jpg" width="7" height="33"></td>
+                        <td align="center" background="/img/17dadata/images/td_bj.jpg"><a href='http://cpc.people.com.cn/GB/64162/64168/64566/index.html' target='_blank' class="red">中国共产党第十三次全国代表大会</a></td>
+                        <td width="7"><img src="/img/17dadata/images/td_right.jpg" width="7" height="33"></td>
+                      </tr>
+                    </table><table width="242" border="0" cellspacing="0" cellpadding="0">
+                      <tr>
+                        <td width="7" valign="middle"><img src="/img/17dadata/images/td_left.jpg" width="7" height="33"></td>
+                        <td align="center" background="/img/17dadata/images/td_bj.jpg"><a href='http://cpc.people.com.cn/GB/64162/64168/64565/index.html' target='_blank' class="red">中国共产党第十二次全国代表大会</a></td>
+                        <td width="7"><img src="/img/17dadata/images/td_right.jpg" width="7" height="33"></td>
+                      </tr>
+                    </table><table width="242" border="0" cellspacing="0" cellpadding="0">
+                      <tr>
+                        <td width="7" valign="middle"><img src="/img/17dadata/images/td_left.jpg" width="7" height="33"></td>
+                        <td align="center" background="/img/17dadata/images/td_bj.jpg"><a href='http://cpc.people.com.cn/GB/64162/64168/64563/index.html' target='_blank' class="red">中国共产党第十一次全国代表大会</a></td>
+                        <td width="7"><img src="/img/17dadata/images/td_right.jpg" width="7" height="33"></td>
+                      </tr>
+                    </table><table width="242" border="0" cellspacing="0" cellpadding="0">
+                      <tr>
+                        <td width="7" valign="middle"><img src="/img/17dadata/images/td_left.jpg" width="7" height="33"></td>
+                        <td align="center" background="/img/17dadata/images/td_bj.jpg"><a href='http://cpc.people.com.cn/GB/64162/64168/64562/index.html' target='_blank' class="red">中国共产党第十次全国代表大会</a></td>
+                        <td width="7"><img src="/img/17dadata/images/td_right.jpg" width="7" height="33"></td>
+                      </tr>
+                    </table><table width="242" border="0" cellspacing="0" cellpadding="0">
+                      <tr>
+                        <td width="7" valign="middle"><img src="/img/17dadata/images/td_left.jpg" width="7" height="33"></td>
+                        <td align="center" background="/img/17dadata/images/td_bj.jpg"><a href='http://cpc.people.com.cn/GB/64162/64168/64561/index.html' target='_blank' class="red">中国共产党第九次全国代表大会</a></td>
+                        <td width="7"><img src="/img/17dadata/images/td_right.jpg" width="7" height="33"></td>
+                      </tr>
+                    </table><table width="242" border="0" cellspacing="0" cellpadding="0">
+                      <tr>
+                        <td width="7" valign="middle"><img src="/img/17dadata/images/td_left.jpg" width="7" height="33"></td>
+                        <td align="center" background="/img/17dadata/images/td_bj.jpg"><a href='http://cpc.people.com.cn/GB/64162/64168/64560/index.html' target='_blank' class="red">中国共产党第八次全国代表大会</a></td>
+                        <td width="7"><img src="/img/17dadata/images/td_right.jpg" width="7" height="33"></td>
+                      </tr>
+                    </table><table width="242" border="0" cellspacing="0" cellpadding="0">
+                      <tr>
+                        <td width="7" valign="middle"><img src="/img/17dadata/images/td_left.jpg" width="7" height="33"></td>
+                        <td align="center" background="/img/17dadata/images/td_bj.jpg"><a href='http://cpc.people.com.cn/GB/64162/64168/64559/index.html' target='_blank' class="red">中国共产党第七次全国代表大会</a></td>
+                        <td width="7"><img src="/img/17dadata/images/td_right.jpg" width="7" height="33"></td>
+                      </tr>
+                    </table><table width="242" border="0" cellspacing="0" cellpadding="0">
+                      <tr>
+                        <td width="7" valign="middle"><img src="/img/17dadata/images/td_left.jpg" width="7" height="33"></td>
+                        <td align="center" background="/img/17dadata/images/td_bj.jpg"><a href='http://cpc.people.com.cn/GB/64162/64168/64558/index.html' target='_blank' class="red">中国共产党第六次全国代表大会</a></td>
+                        <td width="7"><img src="/img/17dadata/images/td_right.jpg" width="7" height="33"></td>
+                      </tr>
+                    </table><table width="242" border="0" cellspacing="0" cellpadding="0">
+                      <tr>
+                        <td width="7" valign="middle"><img src="/img/17dadata/images/td_left.jpg" width="7" height="33"></td>
+                        <td align="center" background="/img/17dadata/images/td_bj.jpg"><a href='http://cpc.people.com.cn/GB/64162/64168/64557/index.html' target='_blank' class="red">中国共产党第五次全国代表大会</a></td>
+                        <td width="7"><img src="/img/17dadata/images/td_right.jpg" width="7" height="33"></td>
+                      </tr>
+                    </table><table width="242" border="0" cellspacing="0" cellpadding="0">
+                      <tr>
+                        <td width="7" valign="middle"><img src="/img/17dadata/images/td_left.jpg" width="7" height="33"></td>
+                        <td align="center" background="/img/17dadata/images/td_bj.jpg"><a href='http://cpc.people.com.cn/GB/64162/64168/64556/index.html' target='_blank' class="red">中国共产党第四次全国代表大会</a></td>
+                        <td width="7"><img src="/img/17dadata/images/td_right.jpg" width="7" height="33"></td>
+                      </tr>
+                    </table><table width="242" border="0" cellspacing="0" cellpadding="0">
+                      <tr>
+                        <td width="7" valign="middle"><img src="/img/17dadata/images/td_left.jpg" width="7" height="33"></td>
+                        <td align="center" background="/img/17dadata/images/td_bj.jpg"><a href='http://cpc.people.com.cn/GB/64162/64168/64555/index.html' target='_blank' class="red">中国共产党第三次全国代表大会</a></td>
+                        <td width="7"><img src="/img/17dadata/images/td_right.jpg" width="7" height="33"></td>
+                      </tr>
+                    </table><table width="242" border="0" cellspacing="0" cellpadding="0">
+                      <tr>
+                        <td width="7" valign="middle"><img src="/img/17dadata/images/td_left.jpg" width="7" height="33"></td>
+                        <td align="center" background="/img/17dadata/images/td_bj.jpg"><a href='http://cpc.people.com.cn/GB/64162/64168/64554/index.html' target='_blank' class="red">中国共产党第二次全国代表大会</a></td>
+                        <td width="7"><img src="/img/17dadata/images/td_right.jpg" width="7" height="33"></td>
+                      </tr>
+                    </table><table width="242" border="0" cellspacing="0" cellpadding="0">
+                      <tr>
+                        <td width="7" valign="middle"><img src="/img/17dadata/images/td_left.jpg" width="7" height="33"></td>
+                        <td align="center" background="/img/17dadata/images/td_bj.jpg"><a href='http://cpc.people.com.cn/GB/64162/64168/64553/index.html' target='_blank' class="red">中国共产党第一次全国代表大会</a></td>
+                        <td width="7"><img src="/img/17dadata/images/td_right.jpg" width="7" height="33"></td>
+                      </tr>
+                    </table> 
+                        <p>&nbsp;</p>                    </td>
+                  <td width="68%" align="center" valign="top"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+ <tr>
+                      <td height="35" align="center" ></td>
+                    </tr>
+                    <tr>
+                      <td height="35" align="center" class="bt1">中国共产党第十五届中央委员会第三次全体会议公报</td>
+                    </tr>
+ <tr>
+                      <td height="35" align="center">（１９９８年１０月１４日）</td>
+                    </tr>
+                    <tr>
+                      <td align="right"><span class="STYLE6">【</span><a href="#" class="blue">字号</a> <a onclick="return doZoom(16)" class="blue">大</a> <a onclick="return doZoom(14)" class="blue">中</a> <a onclick="return doZoom(12)" class="blue">小</a><span class="STYLE6">】【</span><a href='http://bbs1.people.com.cn/boardList.do?action=postList&boardId=12' class="blue">论坛</a><span class="STYLE6">】</span><a  href="#" onclick="window.print();" class="blue">【打印</a><span class="STYLE6">】</span><a 
+					  onclick="window.close();" href="#" class="blue">【关闭</a><span class="STYLE6">】</span></td>
+                    </tr>
+                    <tr>
+                      <td align="center"></td>
+                    </tr>
+                    <tr>
+                      <td><img src="/img/17dadata/images/td_bjt.jpg" width="573" height="13"></td>
+                    </tr>
+                    <tr>
+                      <td><p><FONT class=fbody id=zoom>　　中国共产党第十五届中央委员会第三次全体会议，于１９９８年１０月１２日至１４日在北京举行。<br><br>　　出席这次会议的中央委员１８５人，中央候补委员１４８人。中央纪律检查委员会常务委员会委员和有关方面的负责同志列席会议。<br><br>　　全会由中央政治局主持。中央委员会总书记江泽民同志作了重要讲话。<br><br>　　全会认为，农业、农村和农民问题是关系我国改革开放和现代化建设全局的重大问题。完成十五大确定的我国跨世纪发展的宏伟任务，必须进一步加强农业的基础地位，保持农业和农村经济的持续发展，保持农民收入的稳定增长，保持农村社会的稳定。我国改革率先从农村突破，在改革开放二十周年之际，面对亚洲金融危机的冲击和经济全球化的挑战，这次会议集中研究农业和农村问题是适时和必要的。会议审议通过了《中共中央关于农业和农村工作若干重大问题的决定》。<br><br>　　全会高度评价农村改革二十年所取得的巨大成就和创造的丰富经验。一致认为，实行家庭联产承包责任制，废除人民公社，突破计划经济模式，发展社会主义市场经济，极大地调动了亿万农民的积极性，解放和发展了生产力，带来了农村经济和社会发展的历史性巨大变化。这场伟大变革，带动和促进了国家的全面改革，进而探索出一条适合国情的建设有中国特色社会主义道路，并为国民经济持续快速增长和保持社会稳定作出了重要贡献。农村改革的成功是邓小平理论的伟大胜利。继续推进农村改革，必须坚持解放思想、实事求是，一切从实际出发，牢牢掌握邓小平理论这一强大思想武器。<br><br>　　全会按照十五大确定的我国社会主义初级阶段的基本纲领和总体部署，从经济、政治、文化三个方面，提出了从现在起到２０１０年，建设有中国特色社会主义新农村的奋斗目标，确定了实现这些目标必须坚持的方针。全会强调指出，我国社会主义初级阶段是不发达阶段，农村尤其不发达。必须全面贯彻党的基本路线，始终把发展农村经济、提高农业生产力水平作为整个农村工作的中心，一切政策都要有利于增强农村经济活力，依靠农民运用现代科技向生产的深度和广度进军，不断提高农民的物质文化生活水平。<br><br>　　全会强调，以公有制为主体、多种所有制经济共同发展的基本经济制度，以家庭承包经营为基础、统分结合的经营制度，以劳动所得为主和按生产要素分配相结合的分配制度，必须长期坚持。家庭承包经营，不仅适应以手工劳动为主的传统农业，也能适应采用先进科学技术和生产手段的现代农业，具有广泛的适应性和旺盛的生命力。要坚定不移地贯彻土地承包期再延长三十年的政策，同时抓紧制定确保农村土地承包关系长期稳定的法律法规，赋予农民长期而有保障的土地使用权。要积极探索实现农业现代化的具体途径，大力发展产业化经营。继续完善所有制结构，在积极发展公有制经济的同时，采取灵活有效的政策措施，鼓励和引导农村个体、私营等非公有制经济有更大的发展。要深化农产品流通体制改革，在国家宏观调控下充分发挥市场对资源配置的基础性作用。加强市场设施建设，健全市场法规，维护市场秩序。<br><br>　　全会指出，发展农村生产力，推进农业现代化，是一项长期任务。必须着力解决制约我国农业长期稳定发展的突出问题，全面提高农业综合生产能力。要加快以水利为重点的农业基本建设，改善农业生态环境，切实保护耕地、森林植被和水资源，为农业和农村经济的可持续发展奠定更加坚实的基础。水利建设要坚持全面规划，统筹兼顾，标本兼治，综合治理的原则，实行兴利除害结合，开源节流并重，防洪抗旱并举。当务之急要加大投入，加快长江黄河等大江大河大湖的综合治理，提高防洪能力。要把推广节水灌溉作为一项革命性措施来抓，大幅度提高水的利用率。农业的根本出路在科技、在教育。由传统农业向现代农业转变，由粗放经营向集约经营转变，必然要求农业科技有一个大的发展，进行一次新的农业科技革命。要加强农业科学研究和技术推广，调整和优化农村经济结构，确保粮食等主要农产品的产量稳定增长，品种质量得到改善，经济效益不断提高。加快乡镇企业的结构调整和体制创新，制定和完善促进小城镇健康发展的政策措施，增强农村经济的活力。要推进农村小康建设，加大扶贫攻坚力度，努力增加农民收入，切实减轻农民负担。<br><br>　　全会认为，实现农村经济和社会的协调发展，保持农村社会稳定，必须切实加强农村基层民主法制建设、社会主义精神文明建设、基层党组织和干部队伍建设。实行村民自治，是党领导亿万农民建设有中国特色社会主义民主政治的伟大创造。这项工作要在党的统一领导下有步骤、有秩序地进行，建立健全各项制度，并同健全法制紧密结合。要加强农村的思想道德教育和法制教育，广泛开展创建“文明户”、“文明村镇”活动，大力发展农村教育事业，全面提高农民的思想道德素质和科学文化素质。建设富裕民主文明的社会主义新农村，关键在于加强和改善党的领导。要充分发挥乡镇党委和村党支部的领导核心作用，造就一支高素质的农村基层干部队伍。从中央到地方各级党委和政府，都要把农业和农村工作摆在重要地位，各行各业都要大力支持农业。<br><br>　　全会按照党章规定，决定递补中央委员会候补委员欧泽高同志为中央委员会委员；决定增补曹刚川同志为中央军事委员会委员。<br><br>　　全会认真分析了国际国内形势。一致认为，一年来，中央贯彻十五大精神，在经济、政治、文化、外交等各个方面所采取的一系列方针、政策和部署，特别是应对亚洲金融危机的措施是正确的和富有成效的。全会高度评价在党中央坚强领导下，广大军民团结奋战所取得的抗洪斗争的伟大胜利。<br><br>　　全会指出，当前我国改革和发展正处在一个非常关键的时期，全党同志特别是高级干部，要坚定不移地贯彻十五大提出的基本纲领和战略部署；集中精力抓好当前的经济工作，认真落实中央关于扩大内需，保持经济稳定增长的政策措施；进一步解放思想，大力推进各项改革；加强学习，努力提高领导现代化建设的本领；坚持不懈地搞好党风廉政建设。<br><br>　　全会号召，全党动员起来，团结全国各族人民，在以江泽民同志为核心的党中央领导下，高举邓小平理论伟大旗帜，认真贯彻党的十五大精神，艰苦奋斗，扎实工作，努力开创我国农业和农村工作新局面，全面推进建设有中国特色社会主义伟大事业！</font></p>
+                            <br>
+                          来源：<a href="http://www.xinhuanet.com/" target="_blank">zzzzzz</a> <br>
+                        </p></td>
+                    </tr>
+                  </table></td>
+                </tr>
+              </table></td>
+          </tr>
+        </table></td>
+        <td width="49" valign="top"><img src="/img/17dadata/images/bj_right.jpg" width="50" height="555"></td>
+      </tr>
+    </table>
+      <table width="994" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td height="21"><table width="994" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td>&nbsp;</td>
+            </tr>
+          </table>
+          <img src="/img/17dadata/images/bottom.jpg" width="994" height="35"></td>
+        </tr>
+        <tr>
+          <td height="79" align="center" valign="middle" bgcolor="#DDDADA">人 民 网 版 权 所 有 ，未 经 书 面 授 权 禁 止 使 用<br>
+Copyright &copy; 1997-2007 by www.people.com.cn. all rights reserved<br></td>
+        </tr>
+      </table>
+    </tr>
+      </table></td>
+  </tr>
+</table>
+<!-- End ImageReady Slices -->
+<img src="http://counter.people.cn:8000/c.gif?id=4429278" width=0 height=0 style="display:none;"> 
+<map name="Map"><area shape="rect" coords="11,1,104,38" href="#"></map>
+<map name="Map2"><area shape="rect" coords="4,2,130,42" href="#"></map></BODY>
+</HTML>

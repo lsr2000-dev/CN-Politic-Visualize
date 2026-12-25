@@ -9,7 +9,11 @@ const props = withDefaults(
   defineProps<{ team: Team; defaultOpen?: boolean; capacity?: number }>(),
   { defaultOpen: true, capacity: 1 },
 );
-defineEmits<{ (event: "select", member: Member): void; (event: "history", member: Member): void }>();
+defineEmits<{
+  (event: "select", member: Member): void;
+  (event: "history", member: Member): void;
+  (event: "historyTeam", team: Team): void;
+}>();
 
 const open = ref(props.defaultOpen);
 const color = categoryColor(props.team.key);
@@ -41,8 +45,9 @@ const english: Record<string, string> = {
       </span>
       <span
         v-if="team.members.length === 0"
-        class="ml-auto text-[9px] text-paper-faint"
-      >待收录</span>
+        class="ml-auto text-[9px]"
+        :class="team.vacant ? 'text-gold' : 'text-paper-faint'"
+      >{{ team.vacant ? "空缺" : "待收录" }}</span>
       <AppIcon
         v-else
         name="chevron-down"
@@ -64,11 +69,29 @@ const english: Record<string, string> = {
         />
       </template>
       <div
+        v-else-if="team.vacant"
+        class="mx-1 mb-1 flex items-center justify-between gap-2 rounded-lg border border-gold/25 bg-gold/[0.04] px-3 py-3"
+      >
+        <span class="min-w-0 text-[10px] text-gold">
+          空缺（当前无在任{{ team.label }}主官）
+          <span class="mt-0.5 block text-[9px] text-gold/60">可查看历任记录</span>
+        </span>
+        <button
+          type="button"
+          class="flex shrink-0 items-center gap-0.5 rounded border border-white/10 px-2 py-1 text-[10px] text-paper-dim transition hover:border-gold/40 hover:text-paper"
+          title="查看该席位历任"
+          @click="$emit('historyTeam', team)"
+        >
+          历任
+          <AppIcon name="chevron-right" :size="10" />
+        </button>
+      </div>
+      <div
         v-else
         class="mx-1 mb-1 flex items-center justify-between rounded-lg border border-dashed border-white/10 px-3 py-3"
       >
-        <span class="text-[10px] text-paper-faint">该日期暂无{{ team.label }}主官记录</span>
-        <span class="text-[9px] tracking-widest text-paper-faint/60">NO DATA</span>
+        <span class="text-[10px] text-paper-faint">该日期暂未收录{{ team.label }}主官记录</span>
+        <span class="text-[9px] text-paper-faint/60">未收录</span>
       </div>
     </div>
   </section>

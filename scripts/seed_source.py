@@ -515,6 +515,14 @@ CENTRAL: dict[str, list[tuple[str, str, str | None, str, str]]] = {
 
 # 重点人物公开履历字段；未列出的官员以「待补充」呈现，不做臆测
 OFFICER_META: dict[str, dict] = {
+    # Verified against the cited official profiles on 2026-12-24. These entries
+    # take precedence over legacy enrichment values when the base seed is rebuilt.
+    "温家宝": dict(birth_year=1942),
+    "张克俭": dict(birth_year=1961),
+    "张毅": dict(birth_year=1950),
+    "王侠": dict(birth_year=1954),
+    "周波": dict(birth_year=1962),
+    "程凯": dict(birth_year=1964),
     "蔡奇": dict(gender="M", birth_year=1955, native="福建尤溪", ethnicity="汉族",
                  party_join="1975-08", work_start="1975-08", education="研究生", degree="博士",
                  school="福建师范大学", bio="曾任浙江省委常委、组织部长，北京市委副书记、市长；2017年起任北京市委书记，2022年进入中央政治局常委会。"),

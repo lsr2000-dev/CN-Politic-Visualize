@@ -23,59 +23,59 @@ export const useCentralStore = defineStore("central", () => {
   const error = ref<string | null>(null);
   const committeeCache = ref<Record<string, CentralCommittee | null>>({});
   const partyRoleCache = ref<Record<string, CentralPartyRole[]>>({});
+  const MAX_CACHE_ENTRIES = 200;
   const loadedDate = ref<string | null>(null);
 
+  function remember<T>(cache: Record<string, T>, key: string, value: T): void {
+    cache[key] = value;
+    const keys = Object.keys(cache);
+    if (keys.length > MAX_CACHE_ENTRIES) {
+      for (const old of keys.slice(0, keys.length - MAX_CACHE_ENTRIES)) delete cache[old];
+    }
+  }
+
   const isOpen = computed(() => Boolean(selectedTeam.value));
+  let orgRequest: AbortController | undefined;
+  let detailRequest: AbortController | undefined;
+  let overviewRevision = 0;
 
   async function loadOverview(date: string): Promise<void> {
+    const revision = ++overviewRevision;
     try {
-      overview.value = await getCentralOverview(date);
+      const next = await getCentralOverview(date);
+      if (revision === overviewRevision) overview.value = next;
     } catch (caught) {
+      if (revision !== overviewRevision) return;
       error.value = caught instanceof Error ? caught.message : "中央机构加载失败";
     }
   }
 
   async function openTeam(team: string, date: string): Promise<void> {
+    close();
     selectedTeam.value = team;
-    selectedInstitution.value = null;
-    selectedDetail.value = null;
-    loading.value = true;
-    error.value = null;
-    try {
-      org.value = await getCentralOrg(team, date);
-      loadedDate.value = date;
-    } catch (caught) {
-      error.value = caught instanceof Error ? caught.message : "组织架构加载失败";
-    } finally {
-      loading.value = false;
-    }
+    await refresh(date);
   }
 
   async function refresh(date: string): Promise<void> {
     if (!selectedTeam.value) return;
-    const currentId = selectedInstitution.value?.id ?? null;
+    orgRequest?.abort();
+    const request = orgRequest = new AbortController();
     loading.value = true;
     error.value = null;
     try {
-      const [nextOrg] = await Promise.all([
-        getCentralOrg(selectedTeam.value, date),
-        loadOverview(date),
-      ]);
+      const nextOrg = await getCentralOrg(selectedTeam.value, date, request.signal);
+      if (request.signal.aborted || date !== timeline.currentDate) return;
+      const currentId = selectedInstitution.value?.id;
       org.value = nextOrg;
       loadedDate.value = date;
       if (currentId) {
         const next = nextOrg.institutions.find((item) => item.id === currentId) ?? null;
-        if (next) {
-          await selectInstitution(next, date);
-        } else {
-          selectedInstitution.value = null;
-          selectedDetail.value = null;
-        }
+        await selectInstitution(next, date);
       }
     } catch (caught) {
-      error.value = caught instanceof Error ? caught.message : "中央机构加载失败";
+      if (!request.signal.aborted) error.value = caught instanceof Error ? caught.message : "中央机构加载失败";
     } finally {
-      loading.value = false;
+      if (!request.signal.aborted) loading.value = false;
     }
   }
 
@@ -85,6 +85,8 @@ export const useCentralStore = defineStore("central", () => {
   watch(
     () => timeline.currentDate,
     (date) => {
+      orgRequest?.abort();
+      detailRequest?.abort();
       if (refreshTimer) window.clearTimeout(refreshTimer);
       refreshTimer = window.setTimeout(() => {
         refreshTimer = undefined;
@@ -94,6 +96,10 @@ export const useCentralStore = defineStore("central", () => {
   );
 
   function close(): void {
+    if (refreshTimer) window.clearTimeout(refreshTimer);
+    orgRequest?.abort();
+    detailRequest?.abort();
+    loading.value = detailLoading.value = false;
     selectedTeam.value = null;
     selectedInstitution.value = null;
     selectedDetail.value = null;
@@ -101,39 +107,42 @@ export const useCentralStore = defineStore("central", () => {
   }
 
   async function selectInstitution(inst: CentralInstitution | null, date: string): Promise<void> {
+    detailRequest?.abort();
+    detailLoading.value = false;
     selectedInstitution.value = inst;
     selectedDetail.value = null;
     if (!inst) return;
+    const request = detailRequest = new AbortController();
     detailLoading.value = true;
     try {
-      selectedDetail.value = await getCentralInstitution(inst.id, date);
-    } catch {
-      selectedDetail.value = null;
+      const next = await getCentralInstitution(inst.id, date, request.signal);
+      if (!request.signal.aborted && date === timeline.currentDate) selectedDetail.value = next;
+    } catch (caught) {
+      if (!request.signal.aborted) error.value = caught instanceof Error ? caught.message : "机构详情加载失败";
     } finally {
-      detailLoading.value = false;
+      if (!request.signal.aborted) detailLoading.value = false;
     }
   }
 
-  async function loadCommittee(name: string, date: string): Promise<CentralCommittee | null> {
-    const key = `${name}:${date}`;
+  async function loadCommittee(officerId: number, date: string): Promise<CentralCommittee | null> {
+    const key = `${officerId}:${date}`;
     if (key in committeeCache.value) return committeeCache.value[key];
     try {
-      const response = await getCentralCommittee(name, date);
-      committeeCache.value[key] = response.committee;
-      partyRoleCache.value[key] = response.party_roles ?? [];
+      const response = await getCentralCommittee(officerId, date);
+      remember(committeeCache.value, key, response.committee);
+      remember(partyRoleCache.value, key, response.party_roles ?? []);
       return response.committee;
     } catch {
-      committeeCache.value[key] = null;
       return null;
     }
   }
 
-  function committeeFor(name: string, date: string): CentralCommittee | null {
-    return committeeCache.value[`${name}:${date}`] ?? null;
+  function committeeFor(officerId: number, date: string): CentralCommittee | null {
+    return committeeCache.value[`${officerId}:${date}`] ?? null;
   }
 
-  function partyRolesFor(name: string, date: string): CentralPartyRole[] {
-    return partyRoleCache.value[`${name}:${date}`] ?? [];
+  function partyRolesFor(officerId: number, date: string): CentralPartyRole[] {
+    return partyRoleCache.value[`${officerId}:${date}`] ?? [];
   }
 
   return {

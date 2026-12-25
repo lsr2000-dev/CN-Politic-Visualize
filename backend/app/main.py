@@ -8,6 +8,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
 from .api.v1 import router as v1_router
+from .api.maintenance import router as maintenance_router
+from .services.maintenance import Maintenance, ROOT, admin
 from .core.cache import CacheLayer
 from .core.config import Settings, get_settings
 from .repositories import build_repository
@@ -52,6 +54,11 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     app.state.repository = repository
     app.state.cache = cache
     app.state.service = service
+    app.state.maintenance = None
+    if (admin and settings.data_mode == "json" and settings.environment != "prod"
+            and settings.dataset_path.resolve() == ROOT / admin.DATA):
+        token = settings.maintenance_token
+        app.state.maintenance = Maintenance(ROOT, token.get_secret_value() if token else None)
 
     @app.middleware("http")
     async def data_version_header(request: Request, call_next):
@@ -93,6 +100,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         )
 
     app.include_router(v1_router, prefix=settings.api_prefix)
+    app.include_router(maintenance_router, prefix=settings.api_prefix)
 
     @app.get("/", include_in_schema=False)
     def index() -> dict[str, str]:

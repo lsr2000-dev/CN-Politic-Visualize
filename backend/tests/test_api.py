@@ -16,6 +16,31 @@ def build_client() -> TestClient:
 client = build_client()
 
 
+def test_officer_profile_field_sources():
+    result = client.get("/api/v1/officers/333", params={"date": "2026-10-29"})
+    assert result.status_code == 200
+    person = result.json()["officer"]
+    assert person["birth_month"] == 6
+    assert person["work_start_date_precision"] == person["party_join_date_precision"] == "month"
+    references = person["profile_evidence"]
+    assert any("bio" in ref["fields"] and "birth_month" in ref["fields"] for ref in references)
+    for ref in references:
+        assert ref["source_id"] == ref["source"]["id"]
+        assert ref["source"]["url"].startswith("https://")
+        assert ref["locator"]
+
+
+def test_officer_profile_same_name_separation():
+    # A provincial governor's biography must not be assigned to the PLA roster entry.
+    governor, other = [client.get(f"/api/v1/officers/{oid}", params={"date": "2026-10-29"})
+                       .json()["officer"] for oid in (125, 796)]
+    assert governor["id"] != other["id"]
+    assert "河南" in governor["bio"]
+    source_ids = {ref["source_id"] for ref in governor["profile_evidence"] if "bio" in ref["fields"]}
+    assert source_ids
+    assert all(ref["source_id"] not in source_ids for ref in other["profile_evidence"])
+
+
 def test_health() -> None:
     response = client.get("/api/v1/health")
     assert response.status_code == 200
@@ -30,7 +55,7 @@ def test_meta() -> None:
     assert response.status_code == 200
     body = response.json()
     assert body["dataset"]["id"] == "2026.10"
-    assert body["dataset"]["coverage_end"] == "2026-10-29"
+    assert body["dataset"]["coverage_end"] == "2026-12-24"
     assert len(body["categories"]) == 4
     assert body["events"][0]["date"] == "2012-11-15"
     assert any(event["date"] == "2026-10-29" for event in body["events"])
@@ -147,7 +172,7 @@ def test_coverage_report() -> None:
     response = client.get("/api/v1/coverage")
     assert response.status_code == 200
     body = response.json()
-    assert body["as_of"] == "2026-10-29"
+    assert body["as_of"] == "2026-12-24"
     assert body["provinces_total"] == 31
     assert body["principal_slots"] == 124
     assert body["provinces_complete"] == 31
@@ -245,3 +270,48 @@ def test_unknown_region() -> None:
     response = client.get("/api/v1/regions/999999/leaders", params={"date": "2020-01-01"})
     assert response.status_code == 404
     assert response.json()["error"]["code"] == "not_found"
+
+
+def test_career_exposes_precision_and_source_without_upgrading_confidence() -> None:
+    career = client.get("/api/v1/officers/1/career").json()
+    span = next(span for lane in career["lanes"] for span in lane["spans"]
+                if span["tenure_id"] == 16)
+    assert span["position_uid"] == "110000:party_secretary"
+    assert span["end_precision"] == "month"
+    assert span["source"]["id"] == 1
+    assert span["source"]["confidence"] == "provisional"
+    assert span["source"]["url"] is None
+    assert span["verified"] is False
+
+
+def test_rank_uses_person_id_and_inclusive_identity_end(monkeypatch) -> None:
+    from datetime import date
+
+    from app.services.central import central_service
+    from app.services.query import QueryService
+
+    monkeypatch.setattr(central_service, "_reload_dataset", lambda: None)
+    monkeypatch.setattr(central_service, "_identities_by_person", {
+        11: [{"role": "politburo_member", "start_date": "2017-10-25", "end_date": "2022-10-22"}],
+    })
+    fallback = "provincial_principal"
+    assert QueryService.rank_at(11, date(2022, 10, 22), fallback) == "vice_national_leader"
+    assert QueryService.rank_at(12, date(2022, 10, 22), fallback) == fallback
+    assert QueryService.rank_at(11, date(2022, 10, 23), fallback) == fallback
+
+
+def test_coverage_checkpoint_uses_first_plenum_close() -> None:
+    dates = {row["date"] for row in client.get("/api/v1/coverage").json()["checkpoints"]}
+    assert "2022-10-23" in dates
+    assert "2022-10-16" not in dates
+
+
+def test_same_name_roster_changes_are_distinct() -> None:
+    from app.services.central import central_service
+
+    elected = [{"officer_id": 1, "name": "同名测试"}]
+    current = [{"officer_id": 2, "name": "同名测试"}]
+    inst = {"id": "party:secretariat"}
+    counts = central_service._composition(inst, elected, current)
+    assert counts["removed"] == counts["added"] == 1
+    assert [row["officer_id"] for row in central_service._roster_members(elected, current)] == [1, 2]

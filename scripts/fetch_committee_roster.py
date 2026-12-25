@@ -10,7 +10,7 @@ DATASET = json.loads((ROOT / "backend/app/data/dataset.json").read_text(encoding
 NAMES = {officer["name"] for officer in DATASET["officers"]}
 
 EXPEL_20 = {"马兴瑞", "蓝天立", "王莉霞", "孙绍骋"}
-TERM_DATES = {18: ("2012-11-15", "2017-10-24"), 19: ("2017-10-25", "2022-10-15"), 20: ("2022-10-16", "2026-10-29")}
+TERM_DATES = {18: ("2012-11-15", "2017-10-24"), 19: ("2017-10-25", "2022-10-22"), 20: ("2022-10-23", "2026-10-29")}
 
 
 def links(title: str) -> set[str]:

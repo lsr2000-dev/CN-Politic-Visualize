@@ -1,0 +1,106 @@
+{
+  "officer_id": 22,
+  "source_url": "http://www.xinhuanet.com/politics/2017-04/26/c_1120879126.htm",
+  "source_publisher": "新华网（来源：新华社）",
+  "entries": [
+    {
+      "kind": "education",
+      "reported_text": "北京工业学院光学工程系光学系统设计与检验专业学习",
+      "start_date": "1978-10-01",
+      "start_precision": "month",
+      "end_date": "1982-07-31",
+      "end_precision": "month",
+      "locator": "简历 1978.10-1982.07 段"
+    },
+    {
+      "kind": "education",
+      "reported_text": "北京理工大学光电工程系光学仪器专业硕士研究生",
+      "start_date": "1984-09-01",
+      "start_precision": "month",
+      "end_date": "1987-07-31",
+      "end_precision": "month",
+      "locator": "简历 1984.09-1987.07 段"
+    },
+    {
+      "kind": "work",
+      "reported_text": "国家计委机电司电子处副处长",
+      "start_date": "1992-07-01",
+      "start_precision": "month",
+      "end_date": "1997-08-31",
+      "end_precision": "month",
+      "locator": "简历 1992.07-1997.08 段"
+    },
+    {
+      "kind": "education",
+      "reported_text": "北京大学光华管理学院EMBA学习",
+      "start_date": "1999-09-01",
+      "start_precision": "month",
+      "end_date": "2001-07-31",
+      "end_precision": "month",
+      "locator": "简历 2001.02-2003.05 段（其间）"
+    },
+    {
+      "kind": "education",
+      "reported_text": "香港理工大学工商管理专业学习，获管理学博士学位",
+      "start_date": "2001-11-01",
+      "start_precision": "month",
+      "end_date": "2004-11-30",
+      "end_precision": "month",
+      "locator": "简历 2003.05-2005.07 段（其间）"
+    },
+    {
+      "kind": "work",
+      "reported_text": "国家发展改革委高技术产业司司长",
+      "start_date": "2005-07-01",
+      "start_precision": "month",
+      "end_date": "2008-04-30",
+      "end_precision": "month",
+      "locator": "简历 2005.07-2008.04 段"
+    },
+    {
+      "kind": "secondment",
+      "reported_text": "广东省深圳市委常委，市政府副市长、党组副书记（挂职），国家发展改革委高技术产业司司长",
+      "start_date": "2008-04-01",
+      "start_precision": "month",
+      "end_date": "2010-05-31",
+      "end_precision": "month",
+      "locator": "简历 2008.04-2010.05 段"
+    },
+    {
+      "kind": "work",
+      "reported_text": "广东省深圳市委副书记，市政府市长、党组书记",
+      "start_date": "2010-06-01",
+      "start_precision": "month",
+      "end_date": "2016-12-31",
+      "end_precision": "month",
+      "locator": "简历 2010.06-2016.12 段"
+    },
+    {
+      "kind": "work",
+      "reported_text": "广东省委常委、深圳市委书记，市政府市长、党组书记",
+      "start_date": "2016-12-01",
+      "start_precision": "month",
+      "end_date": "2017-03-31",
+      "end_precision": "month",
+      "locator": "简历 2016.12-2017.03 段"
+    },
+    {
+      "kind": "work",
+      "reported_text": "河北省委副书记，省政府代省长、省长、党组书记",
+      "start_date": "2017-04-01",
+      "start_precision": "month",
+      "end_date": "2021-10-31",
+      "end_precision": "month",
+      "locator": "简历 2017.04- 段"
+    },
+    {
+      "kind": "work",
+      "reported_text": "黑龙江省委书记，省人大常委会主任",
+      "start_date": "2021-10-01",
+      "start_precision": "month",
+      "end_date": null,
+      "end_precision": null,
+      "locator": "新华网 2021-10-19 报道《黑龙江省委主要负责同志职务调整 许勤任黑龙江省委书记》及黑龙江人大网现任简介"
+    }
+  ]
+}

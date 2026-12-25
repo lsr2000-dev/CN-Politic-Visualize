@@ -5,10 +5,12 @@ import json
 import logging
 from dataclasses import replace
 from datetime import date, datetime
-from pathlib import Path
 from typing import Any, Iterable, Sequence
 
 from ..core.cache import CacheLayer, dumps
+from ..core.vocabulary import rank_from_party_roles, status_label
+from ..temporal.identities import identity_bands, is_identity_tenure
+from ..temporal.membership import START, END
 from .central import central_service
 from ..domain import (
     CATEGORY_META,
@@ -24,18 +26,6 @@ from ..domain import (
 from ..repositories.base import Repository
 
 log = logging.getLogger(__name__)
-
-# 中央政治局委员/常委的「就任」时间。行政级别随时间变化：
-# 同一人在进入政治局前是正省部级，进入后按副国级/正国级展示。
-_RANK_PERIODS = json.loads(
-    (Path(__file__).resolve().parent.parent / "data" / "rank_periods.json")
-    .read_text(encoding="utf-8")
-)
-_POLITBURO_SINCE = {name: date.fromisoformat(value)
-                    for name, value in _RANK_PERIODS["politburo"].items()}
-_PSC_SINCE = {name: date.fromisoformat(value)
-              for name, value in _RANK_PERIODS["psc"].items()}
-
 
 class NotFoundError(Exception):
     pass
@@ -120,15 +110,18 @@ class QueryService:
         self.today = date.today()
 
     # -- helpers ------------------------------------------------------
+    def _repo_at(self, day: date) -> Repository:
+        return self.repo.for_day(day) if hasattr(self.repo, "for_day") else self.repo
+
     def _key(self, *parts: object) -> str:
         self.repo.reload_if_changed()
         self.coverage_start = date.fromisoformat(str(self.repo.meta["coverage_start"]))
         self.coverage_end = date.fromisoformat(str(self.repo.meta["coverage_end"]))
         version = getattr(self.repo, "dataset_version", 0)
         if parts and parts[0] == "meta":
-            return f"polvis:{self.repo.dataset_id}:{version}:meta:v4"
-        # v4: include the dataset file version so hot reload cannot serve stale cache.
-        scope = hashlib.sha1("|".join(map(str, (*parts, "v4", version))).encode()).hexdigest()[:12]
+            return f"polvis:{self.repo.dataset_id}:{version}:meta:v5"
+        # v5: include the dataset file version so hot reload cannot serve stale cache.
+        scope = hashlib.sha1("|".join(map(str, (*parts, "v7", version))).encode()).hexdigest()[:12]
         prefix = ":".join(str(part) for part in parts[:2])
         return f"polvis:{self.repo.dataset_id}:{version}:{prefix}:{scope}"
 
@@ -165,7 +158,7 @@ class QueryService:
                     "id": self.repo.dataset_id,
                     "coverage_start": _iso(self.coverage_start),
                     "coverage_end": _iso(self.coverage_end),
-                    "plenum_date": _iso(self.coverage_end),
+                    "plenum_date": self.repo.meta.get("plenum_date") or _iso(self.coverage_end),
                     "status": self.repo.meta.get("status", "demo"),
                     "disclaimer": self.repo.meta.get("disclaimer"),
                     "counts": counts,
@@ -188,22 +181,17 @@ class QueryService:
 
     # -- snapshot -----------------------------------------------------
     @staticmethod
-    def rank_at(officer_name: str, at: date, fallback: str) -> str:
-        """Return the administrative rank at a given date.
-
-        A provincial party secretary who is also a Politburo member is
-        ／副国级／, not ／正省部级／. The same person may have been 正省部级
-        before entering the Politburo, so this is date-aware rather than a
-        blanket per-person override.
-        """
-        if officer_name in _PSC_SINCE and at >= _PSC_SINCE[officer_name]:
-            return "national_leader"
-        if officer_name in _POLITBURO_SINCE and at >= _POLITBURO_SINCE[officer_name]:
-            return "vice_national_leader"
-        return fallback
+    def rank_at(officer_id: int, at: date, fallback: str) -> str:
+        roles = central_service.active_roles(officer_id, at)
+        return rank_from_party_roles(roles) or fallback
 
     def _member(self, tenure: Tenure, as_of: date) -> dict[str, Any]:
         effective = self.effective_as_of(as_of)
+        tenure = tenure.at_date(as_of)
+        in_scope = START <= as_of.isoformat() <= END
+        status = tenure.status_at(as_of) if in_scope else ("active" if tenure.is_incumbent else "ended")
+        if status == "ended":
+            status = "left"
         snapshot_only = tenure.start_precision == "snapshot"
         # 现任名册的起始月份已按公开报道/届次推定；仍保留 snapshot 标记，
         # 但可以计算“约在任多久”，不再一律显示 0 天。
@@ -211,7 +199,7 @@ class QueryService:
         if snapshot_only and tenure.start_date >= effective:
             duration = 0
         rank_date = min(effective, tenure.end_date or effective)
-        rank_level = self.rank_at(tenure.officer_name, rank_date, tenure.rank_level)
+        rank_level = self.rank_at(tenure.officer_id, rank_date, tenure.rank_level)
         return {
             "tenure_id": tenure.id,
             "officer": tenure.officer_brief(),
@@ -232,11 +220,11 @@ class QueryService:
             "end_date": _iso(tenure.end_date),
             "start_precision": tenure.start_precision,
             "duration_days": duration,
-            "is_incumbent": tenure.is_incumbent,
+            "is_incumbent": status == "active",
             "is_provisional": tenure.is_incumbent and as_of > self.coverage_end,
             "is_roster_snapshot": snapshot_only,
-            "status": "active" if tenure.end_date is None else "left",
-            "status_label": STATUS_LABELS["active" if tenure.end_date is None else "left"],
+            "status": status,
+            "status_label": status_label("tenure", status) if in_scope else STATUS_LABELS[status],
             "exit_reason": tenure.end_reason,
             "exit_reason_label": END_REASON_LABELS.get(tenure.end_reason or "", None),
             "verified": tenure.verified,
@@ -257,20 +245,29 @@ class QueryService:
                 filled += 1
             acting += sum(1 for t in members if t.is_acting)
             total_members += len(members)
+            # A team without a current member is "vacant" only when the seat
+            # has a recorded holder history; otherwise it is still uncollected.
+            recorded_seat = any(
+                t.category == category and t.start_date <= as_of for t in history
+            )
             teams[category] = {
                 "key": category,
                 "label": CATEGORY_META[category]["label"],
                 "members": [self._member(t, as_of) for t in members],
+                "vacant": not members and recorded_seat,
             }
 
         def lead_of(category: str) -> dict[str, Any] | None:
             members = teams[category]["members"]
             return members[0] if members else None
 
+        # "兼任" is still a substantive office: Zhang Guoqing, for example,
+        # serves as Shanghai party secretary concurrently with his central
+        # posts and must count as a secretary in the region's history.
         party_members = [t for t in history if t.seat_key == "party_secretary"
-                         and not t.is_acting and not t.is_concurrent]
+                         and not t.is_acting]
         governor_members = [t for t in history if t.seat_key == "governor"
-                            and not t.is_acting and not t.is_concurrent]
+                            and not t.is_acting]
         party_lead = lead_of("party")
         governor = lead_of("government")
 
@@ -313,9 +310,11 @@ class QueryService:
             ]
             regions.sort(key=lambda r: r.sort_order)
             current = self.repo.tenures_at(as_of, codes, categories)
-            history = self.repo.tenures_in_range(
-                self.coverage_start, self.effective_as_of(as_of), codes
-            )
+            if START <= as_of.isoformat() <= END:
+                history = [t for region in regions
+                           for t in self.repo.tenures_for_region(region.code, self.coverage_start, as_of)]
+            else:
+                history = self.repo.tenures_in_range(self.coverage_start, self.effective_as_of(as_of), codes)
             current_by_region: dict[str, list[Tenure]] = {}
             for tenure in current:
                 if tenure.region_code:
@@ -391,7 +390,7 @@ class QueryService:
             region = self.repo.get_region(region_code)
             if region is None:
                 raise NotFoundError(f"region {region_code} not found")
-            tenures = self.repo.tenures_for_region(region_code, start, end)
+            tenures = [t.at_date(end) for t in self.repo.tenures_for_region(region_code, start, end)]
             catalog = {
                 item["seat_key"]: item for item in self.repo.seat_catalog()
                 if item["region_code"] == region_code
@@ -449,10 +448,13 @@ class QueryService:
             "source_url": event.source_url,
             "source_title": event.source_title,
             "verified": event.verified,
+            "source_id": event.source_id,
+            "source_locator": event.source_locator,
+            "investigation": event.investigation,
         }
 
     def _directory_rows(self, as_of: date) -> list[dict[str, Any]]:
-        tenures = self.repo.all_tenures()
+        tenures = self._repo_at(as_of).all_tenures()
         events = self.repo.all_events()
         by_officer: dict[int, list[Tenure]] = {}
         for tenure in tenures:
@@ -474,18 +476,38 @@ class QueryService:
         items: list[dict[str, Any]] = []
         for officer in self.repo.list_officers(limit=10000):
             rows = by_officer.get(officer.id, [])
+            rows.sort(key=lambda t: (t.start_date, t.end_date or date.max, t.id))
             past = [t for t in rows if t.start_date <= as_of]
-            current = past[-1] if past else None
+            current = None
+            if START <= as_of.isoformat() <= END:
+                active_rows = [t for t in past if t.status_at(as_of) == "active"]
+            else:
+                active_rows = [t for t in past if t.end_date is None or t.end_date >= as_of]
+            if active_rows:
+                # Prefer a principal appointment over a concurrent one; for several
+                # principals keep the longest-running newest appointment.
+                current = max(active_rows, key=lambda t: (
+                    1 if not t.is_concurrent else 0, t.start_date,
+                    t.end_date or date.max, t.id,
+                ))
+            else:
+                completed = [t for t in past if t.end_date]
+                # A former officeholder's last role is the role that ended last,
+                # not the one that happened to start last or sit last in JSON.
+                current = max(completed, key=lambda t: (t.end_date, t.start_date, -t.id)) if completed else None
             previous = None
             next_position = None
             if current is not None:
-                index = past.index(current)
-                if index > 0:
-                    previous = past[index - 1]
-                future = [t for t in rows if t.start_date > (current.end_date or as_of)]
+                earlier = [t for t in past if t.end_date and t.end_date < current.start_date]
+                if earlier:
+                    previous = max(earlier, key=lambda t: (t.end_date, t.start_date, t.id))
+                after = current.end_date or as_of
+                future = [t for t in rows if t.start_date > after]
                 if future:
-                    next_position = future[0]
+                    next_position = min(future, key=lambda t: (t.start_date, t.id))
 
+            if current:
+                current = current.at_date(as_of)
             status = "unknown"
             status_date = None
             status_title = None
@@ -510,27 +532,43 @@ class QueryService:
             if status == "unknown":
                 if current is None:
                     status = "unknown"
+                elif START <= as_of.isoformat() <= END:
+                    status = {"active": "active", "uncertain": "unknown"}.get(current.status_at(as_of), "left")
                 elif current.end_date is None:
                     status = "active"
                 else:
                     status = "left"
 
             rank_date = min(as_of, current.end_date or as_of) if current else as_of
-            current_rank = (self.rank_at(officer.name, rank_date, current.rank_level)
+            current_rank = (self.rank_at(officer.id, rank_date, current.rank_level)
                             if current else "unknown")
-            previous_rank = (self.rank_at(officer.name,
+            previous_rank = (self.rank_at(officer.id,
                                           min(as_of, previous.end_date or as_of),
                                           previous.rank_level)
                              if previous else None)
-            next_rank = (self.rank_at(officer.name,
+            next_rank = (self.rank_at(officer.id,
                                       min(as_of, next_position.end_date or as_of),
                                       next_position.rank_level)
                          if next_position else None)
+            committee = central_service.committee(officer.id, as_of)
+            if committee and committee.get("status") == "review_pending" and status == "active":
+                status = "review_pending"
+                status_label = STATUS_LABELS.get(status, "状态待核")
+            source_ids = {
+                source_id for t in rows
+                for source_id in (
+                    (t.extra.get("source") or {}).get("id"),
+                    (t.extra.get("end_source") or {}).get("id"),
+                )
+                if source_id not in (None, 1)
+            }
             items.append({
                 "officer_id": officer.id,
                 "name": officer.name,
+                "aliases": officer.aliases,
                 "gender": officer.gender,
                 "birth_year": officer.birth_year,
+                "birth_year_verified": officer.birth_year_verified,
                 "native_place": officer.native_place,
                 "ethnicity": officer.ethnicity,
                 "current_title": current.title if current else None,
@@ -544,16 +582,16 @@ class QueryService:
                 "end_date": _iso(current.end_date) if current else None,
                 "start_precision": current.start_precision if current else None,
                 "status": status,
-                "status_label": STATUS_LABELS.get(status, "待补充"),
+                "status_label": status_label if status == "review_pending" else STATUS_LABELS.get(status, "待补充"),
                 "status_date": status_date,
                 "status_title": status_title,
                 "previous_title": previous.title if previous else None,
                 "previous_rank_label": RANK_LABELS.get(previous_rank, None) if previous_rank else None,
                 "next_title": next_position.title if next_position else None,
                 "next_rank_label": RANK_LABELS.get(next_rank, None) if next_rank else None,
-                "central_committee": central_service.committee(officer.name, as_of),
-                "party_roles": central_service.party_roles_for(officer.name),
-                "source_count": 0,
+                "central_committee": committee,
+                "party_roles": central_service.party_roles_for(officer.id),
+                "source_count": len(source_ids),
                 "verified": any(t.verified for t in rows),
                 "updated_at": self.coverage_end.isoformat(),
             })
@@ -574,7 +612,8 @@ class QueryService:
                 needle = query.strip().lower()
                 items = [item for item in items
                          if needle in item["name"].lower()
-                         or needle in (item["native_place"] or "").lower()]
+                         or needle in (item["native_place"] or "").lower()
+                         or any(needle in alias.lower() for alias in item.get("aliases", []))]
             if region:
                 items = [item for item in items if item["region_code"] == region]
             if category:
@@ -643,13 +682,13 @@ class QueryService:
                     "member_count": len(members),
                     "roster_snapshots": sum(1 for t in members if t.start_precision == "snapshot"),
                 })
-            all_tenures = self.repo.all_tenures()
+            all_tenures = self._repo_at(as_of).all_tenures()
             all_events = self.repo.all_events()
             verified = sum(1 for t in all_tenures if t.verified)
             total_principal_slots = len(provinces) * 4
             checkpoints = []
             for checkpoint in (self.coverage_start, date(2017, 10, 25),
-                               date(2022, 10, 16), self.coverage_end):
+                               date(2022, 10, 23), self.coverage_end):
                 at = self.repo.tenures_at(checkpoint)
                 present_regions: dict[str, set[str]] = {}
                 for tenure in at:
@@ -667,7 +706,7 @@ class QueryService:
             return {
                 "as_of": _iso(as_of),
                 "dataset_version": self.repo.dataset_id,
-                "plenum_date": _iso(self.coverage_end),
+                "plenum_date": self.repo.meta.get("plenum_date") or _iso(self.coverage_end),
                 "provinces_total": len(provinces),
                 "provinces_complete": complete,
                 "provinces_accounted": accounted,
@@ -716,15 +755,18 @@ class QueryService:
                 item for item in self.repo.seat_catalog()
                 if item["region_code"] == region_code and item["seat_key"] == seat_key
             ]
-            tenures = sorted(self.repo.seat_history(region_code, seat_key),
-                             key=lambda t: t.start_date)
+            if START <= as_of.isoformat() <= END:
+                records = self.repo.tenures_for_region(region_code, date.min, date.fromisoformat(END))
+                tenures = sorted((t for t in records if t.seat_key == seat_key), key=lambda t: t.start_date)
+            else:
+                tenures = sorted(self.repo.seat_history(region_code, seat_key), key=lambda t: t.start_date)
             if not catalog and not tenures:
                 raise NotFoundError(f"seat {seat_key} not found in {region_code}")
             spans = []
             effective = self.effective_as_of(as_of)
             latest_events: dict[int, OfficerEvent] = {}
             for event in self.repo.all_events():
-                if event.event_type not in EVENT_TYPES:
+                if event.event_type not in EVENT_TYPES or (START <= as_of.isoformat() <= END and event.event_date > as_of):
                     continue
                 previous = latest_events.get(event.officer_id)
                 if previous is None or event.event_date > previous.event_date:
@@ -738,9 +780,8 @@ class QueryService:
                     duration = (effective - tenure.start_date).days + 1
                 else:
                     duration = 0
-                in_office = (tenure.start_date <= effective
-                             and (tenure.end_date is None or tenure.end_date >= effective))
-                is_future = tenure.start_date > effective
+                in_office = tenure.status_at(effective) == "active"
+                is_future = tenure.status_at(effective) == "future"
                 gap_before = None
                 if index > 0:
                     previous = tenures[index - 1]
@@ -761,13 +802,13 @@ class QueryService:
                 })
             substantive = [t for t in tenures
                            if not t.is_acting and not t.is_concurrent and t.start_date <= effective]
-            incumbent = next((t for t in tenures if t.start_date <= effective and
-                              (t.end_date is None or t.end_date >= effective)), None)
+            incumbent = next((t for t in tenures if t.status_at(effective) == "active"), None)
             return {
                 "region_code": region_code,
                 "region_name": region.name,
                 "seat_key": seat_key,
-                "title": (catalog[0]["title"] if catalog else tenures[-1].title if tenures else seat_key),
+                "title": (incumbent.at_date(effective).title if incumbent and START <= as_of.isoformat() <= END
+                          else catalog[0]["title"] if catalog else tenures[-1].title if tenures else seat_key),
                 "category": (catalog[0]["category"] if catalog else tenures[0].category
                              if tenures else "other"),
                 "as_of": _iso(as_of),
@@ -775,6 +816,7 @@ class QueryService:
                 "holder_count": len({t.officer_id for t in substantive}),
                 "acting_count": sum(1 for t in tenures if t.is_acting and t.start_date <= effective),
                 "incumbent": self._member(incumbent, as_of) if incumbent else None,
+                "vacant": incumbent is None,
             }
 
         return self._cached(key, build)
@@ -800,24 +842,32 @@ class QueryService:
         return [tenure for tenure in tenures if not overlaps(tenure)]
 
     def officer_profile(self, officer_id: int, as_of: date) -> dict[str, Any]:
+        self.repo.reload_if_changed()
         officer = self.repo.get_officer(officer_id)
         if officer is None:
             raise NotFoundError(f"officer {officer_id} not found")
-        tenures = self.repo.tenures_for_officer(officer_id)
+        tenures = [t for t in self._repo_at(as_of).tenures_for_officer(officer_id)
+                   if not is_identity_tenure(t)]
         events = self.repo.list_officer_events(officer_id)
-        current = [
-            t for t in tenures
-            if t.start_date <= as_of and (t.end_date is None or t.end_date >= as_of)
-        ]
+        in_scope = START <= as_of.isoformat() <= END
+        if in_scope:
+            events = [e for e in events if e.event_date <= as_of]
+        current = [t for t in tenures if t.status_at(as_of) == "active"]
         past = self._without_lower_politburo([t for t in tenures if t.start_date <= as_of])
         previous = past[-2] if len(past) > 1 else None
         future = [t for t in tenures if current and t.start_date > (current[-1].end_date or as_of)]
-        current = self._without_lower_politburo(current)
+        if not in_scope:
+            current = self._without_lower_politburo(current)
         future = self._without_lower_politburo(future)
         regions = {t.region_code for t in tenures if t.region_code}
+        temporal = central_service.temporal()
+        bands = identity_bands(temporal, officer_id, as_of.isoformat()) if temporal else []
         latest_event = events[-1] if events else None
         status = "active" if any(t.end_date is None for t in current) else (
             "left" if current else "unknown")
+        if in_scope:
+            status = "active" if current else "unknown" if any(
+                t.status_at(as_of) == "uncertain" for t in past) else "left" if past else "unknown"
         if latest_event and latest_event.event_type in (
             "retired", "under_investigation", "expelled_from_party",
             "expelled_from_public_office", "deceased",
@@ -829,11 +879,15 @@ class QueryService:
                 "expelled_from_public_office": "expelled",
                 "deceased": "deceased",
             }[latest_event.event_type]
+        committee = central_service.committee(officer_id, as_of)
+        if committee and committee.get("status") == "review_pending" and status == "active":
+            status = "review_pending"
         return {
             "officer": self._officer(officer),
             "current": [self._member(t, as_of) for t in sorted(current, key=lambda t: t.seat_rank)],
             "previous": self._member(previous, as_of) if previous else None,
             "next": self._member(future[0], as_of) if future else None,
+            "identity_bands": bands,
             "events": [self._event_dict(event) for event in events],
             "status": status,
             "status_label": STATUS_LABELS.get(status, "待补充"),
@@ -857,6 +911,7 @@ class QueryService:
             "name": officer.name,
             "gender": officer.gender,
             "birth_year": officer.birth_year,
+            "birth_year_verified": officer.birth_year_verified,
             "native_place": officer.native_place,
             "ethnicity": officer.ethnicity,
             "party_join_date": _iso(officer.party_join_date),
@@ -865,6 +920,11 @@ class QueryService:
             "degree": officer.degree,
             "school": officer.school,
             "bio": officer.bio,
+            "birth_month": officer.birth_month,
+            "party_join_date_precision": officer.party_join_date_precision,
+            "work_start_date_precision": officer.work_start_date_precision,
+            "profile_evidence": officer.profile_evidence,
+            "aliases": officer.aliases,
             "portrait_url": officer.portrait_url,
             "is_deceased": officer.is_deceased,
         }
@@ -881,8 +941,10 @@ class QueryService:
             officer = self.repo.get_officer(officer_id)
             if officer is None:
                 raise NotFoundError(f"officer {officer_id} not found")
+            all_rows = [t for t in self._repo_at(end).tenures_for_officer(officer_id)
+                        if not is_identity_tenure(t)]
             tenures = [
-                t for t in self.repo.tenures_for_officer(officer_id)
+                t for t in all_rows
                 if t.start_date <= end and (t.end_date is None or t.end_date >= start)
             ]
             psc = [
@@ -899,14 +961,21 @@ class QueryService:
                     for other in psc
                 )
 
-            tenures = [t for t in tenures if not overlaps_psc(t)]
+            tenures = [t.at_date(end) for t in tenures
+                       if (START <= end.isoformat() <= END and "period" in t.extra) or not overlaps_psc(t)]
 
             merged: list[Tenure] = []
             for tenure in sorted(tenures, key=lambda item: (item.seat_key, item.start_date)):
                 previous = merged[-1] if merged else None
                 if (
                     previous
-                    and previous.seat_key == tenure.seat_key
+                    and not (START <= end.isoformat() <= END and "period" in tenure.extra)
+                    and previous.position_id == tenure.position_id
+                    and previous.extra.get("end_source") == tenure.extra.get("end_source")
+                    and previous.extra.get("source") == tenure.extra.get("source")
+                    and previous.verified == tenure.verified
+                    and previous.is_acting == tenure.is_acting
+                    and previous.is_concurrent == tenure.is_concurrent
                     and previous.region_code == tenure.region_code
                 ):
                     previous_end = previous.end_date
@@ -916,6 +985,7 @@ class QueryService:
                         merged[-1] = replace(
                             previous,
                             end_date=tenure.end_date,
+                            end_precision=tenure.end_precision,
                         )
                         continue
                 merged.append(tenure)
@@ -935,6 +1005,9 @@ class QueryService:
                 lane["spans"].append({
                     **self._member(tenure, end),
                     "lane_key": lane_key,
+                    "source": tenure.extra.get("source"),
+                    "end_source": tenure.extra.get("end_source"),
+                    "end_precision": tenure.end_precision,
                     "officer_name": tenure.officer_name,
                     "officer_id": tenure.officer_id,
                     "org_name": tenure.org_name,
@@ -945,11 +1018,16 @@ class QueryService:
                 key=lambda lane: min(span["start_date"] for span in lane["spans"]),
             )
             summary_days = sum(span["duration_days"] for lane in ordered for span in lane["spans"])
-            all_rows = self.repo.tenures_for_officer(officer_id)
             previous_rows = [t for t in all_rows if t.start_date < start]
             next_rows = [t for t in all_rows if t.start_date > end]
+            temporal = central_service.temporal()
+            bands = identity_bands(temporal, officer_id, end.isoformat()) if temporal else []
             events = self.repo.list_officer_events(officer_id)
             status = "active" if any(t.end_date is None for t in all_rows) else "left"
+            if START <= end.isoformat() <= END:
+                events = [e for e in events if e.event_date <= end]
+                states = {t.status_at(end) for t in all_rows}
+                status = "active" if "active" in states else "unknown" if "uncertain" in states else "left"
             if events and events[-1].event_type in (
                 "retired", "under_investigation", "expelled_from_party",
                 "expelled_from_public_office", "deceased",
@@ -970,6 +1048,7 @@ class QueryService:
                     "requested_to": _iso(to_date) if to_date else None,
                 },
                 "lanes": ordered,
+                "identity_bands": bands,
                 "events": [self._event_dict(event) for event in events],
                 "context": {
                     "previous": self._member(previous_rows[-1], start) if previous_rows else None,
@@ -990,6 +1069,9 @@ class QueryService:
 
     def search_officers(self, query: str, limit: int) -> list[dict[str, Any]]:
         return [self._officer(o) for o in self.repo.list_officers(query, limit)]
+
+    def count_officers(self, query: str) -> int:
+        return self.repo.count_officers(query)
 
     # -- events -------------------------------------------------------
     def events(self) -> list[dict[str, Any]]:

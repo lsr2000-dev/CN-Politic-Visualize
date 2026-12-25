@@ -1,8 +1,12 @@
 # 机构信息统一接口
 
+> **状态**：活动（契约为目标，当前仅中央机构接入）  
+> **审阅日期**：2026-12-25  
+> **当前基线**：见 [status.md](status.md)。当前真实调用链只有 `central` 适配器；中央机构详情页签已改为读取后端 `sections[].available`。  
+
 ## 目标
 
-机构信息抽屉（`InstitutionDrawer`）只依赖统一机构详情契约，不区分中央与地方。
+机构信息抽屉（`InstitutionDrawer`）只依赖统一机构详情契约，不区分中央与地方。当前只有一个调用方：`DetailPanel.vue` 在 `InstitutionDrawer` 中包裹 `CentralInstitutionDetail`，因此现实调用链仍限于中央机构。
 
 ## 端点
 
@@ -62,13 +66,19 @@ subordinate
 }
 ```
 
-## 前端规则
+## 前端规则（目标契约）
 
 - 只根据 `sections[].available` 决定是否显示分区；
 - 不根据 `entity_type` 写分支；
 - 地方机构缺少 `roster` 时不显示“中央委员会名单”；
 - 下属机构通过 `children` 或机构树的 `parent_id` 进入同一抽屉；
 - 返回时使用抽屉内栈或父机构回退，不重新创建抽屉。
+
+## 现状与已知差距
+
+- 后端 `institution_envelope()` 返回 `sections[]`（含 `key` / `label` / `available`），其中 `history.available` 受统一时态覆盖范围约束；前端 `CentralInstitutionDetail.vue` 已以后端 `sections[].available` 作为页签显示依据，仅在详情尚未返回时保留“概况 / 领导班子”加载态页签。
+- 在统一详情抽屉中，当前 `entity_type=central` 是唯一可用的真实数据路径；`province` 等适配器仍返回 404。不能基于本契约宣传地方机构已接入。
+- 中央机构领导人的 `rank_level` / `rank_label` 由后端按任职日与党内角色解析后返回，前端不再自行判断政治局或军委层级。
 
 ## 地方数据接入要求
 
@@ -112,5 +122,6 @@ GET /api/v1/central/institutions/{id}
 ## 测试
 
 - `test_institution_contract_endpoint`；
+- `test_institution_sections_and_leader_ranks_come_from_backend`；
 - 静态校验 `validate_all.py`；
 - 前端构建。

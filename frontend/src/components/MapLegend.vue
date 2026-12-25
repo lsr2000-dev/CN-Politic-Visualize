@@ -45,7 +45,7 @@ const average = computed(() => {
     class="pointer-events-auto relative w-[210px] rounded-xl glass hairline p-2.5 shadow-panel sm:w-[228px] sm:p-3"
   >
     <div class="flex items-center justify-between">
-      <span class="label-eyebrow">着色指标 / METRIC</span>
+      <span class="label-eyebrow">着色指标</span>
       <button
         class="text-paper-faint transition hover:text-paper"
         :aria-expanded="open"

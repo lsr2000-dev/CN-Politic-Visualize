@@ -3,8 +3,10 @@ import { defineStore } from "pinia";
 import axios from "axios";
 import { getDirectory } from "@/api/client";
 import type { DirectoryResponse } from "@/types";
+import { useTimelineStore } from "./timeline";
 
 export const useDirectoryStore = defineStore("directory", () => {
+  const timeline = useTimelineStore();
   const query = ref("");
   const region = ref("");
   const category = ref("");
@@ -39,6 +41,7 @@ export const useDirectoryStore = defineStore("directory", () => {
           category: category.value || undefined,
           status: status.value || undefined,
           rank: rank.value || undefined,
+          date: timeline.currentDate,
           page: page.value,
           page_size: pageSize.value,
         },
@@ -46,9 +49,12 @@ export const useDirectoryStore = defineStore("directory", () => {
       );
     } catch (caught) {
       if (axios.isCancel(caught)) return;
-      error.value = caught instanceof Error ? caught.message : "名册加载失败";
+      if (controller === current) error.value = caught instanceof Error ? caught.message : "名册加载失败";
     } finally {
-      loading.value = false;
+      if (controller === current) {
+        loading.value = false;
+        controller = null;
+      }
     }
   }
 

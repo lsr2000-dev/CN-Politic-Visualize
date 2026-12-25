@@ -1,8 +1,8 @@
 import { fileURLToPath, URL } from "node:url";
-import { defineConfig } from "vite";
+import { defineConfig, loadEnv } from "vite";
 import vue from "@vitejs/plugin-vue";
 
-export default defineConfig({
+export default defineConfig(({ mode }) => ({
   plugins: [vue()],
   resolve: {
     alias: {
@@ -17,7 +17,7 @@ export default defineConfig({
     },
     proxy: {
       "/api": {
-        target: "http://127.0.0.1:8000",
+        target: loadEnv(mode, ".", "POLVIS_API_").POLVIS_API_TARGET || "http://127.0.0.1:8000",
         changeOrigin: true,
       },
     },
@@ -34,4 +34,4 @@ export default defineConfig({
       },
     },
   },
-});
+}));

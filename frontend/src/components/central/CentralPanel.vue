@@ -20,7 +20,9 @@ function selectInstitution(inst: CentralInstitution): void {
 const teams = [
   { key: "party", label: "党中央" },
   { key: "congress", label: "全国人大" },
+  { key: "president", label: "国家主席" },
   { key: "government", label: "国务院" },
+  { key: "military", label: "中央军委" },
   { key: "cppcc", label: "全国政协" },
   { key: "other", label: "其他中央" },
 ];
@@ -29,6 +31,7 @@ const institutions = computed(() => central.org?.institutions ?? []);
 const tree = computed(() => {
   const map = new Map<string | null, typeof institutions.value>();
   for (const inst of institutions.value) {
+    if (inst.hidden) continue;
     const key = inst.parent_id;
     if (!map.has(key)) map.set(key, []);
     map.get(key)!.push(inst);
@@ -84,11 +87,12 @@ function rankLabel(value: string): string {
         <div class="flex items-center gap-2">
           <span class="seal h-7 w-7 rounded-sm text-[13px]">央</span>
           <div>
-            <div class="label-eyebrow">CENTRAL ORG / 中央组织架构</div>
+            <div class="label-eyebrow">中央组织架构</div>
             <h2 class="font-display text-[18px] leading-tight text-paper">
               {{ central.overview?.teams[central.selectedTeam]?.label ?? "中央机构" }}
             </h2>
             <div class="mt-0.5 text-[9px] text-paper-faint">
+              <span v-if="central.org?.term" class="mr-1 text-gold/80">{{ central.org.term.label }}</span>
               正职覆盖 {{ central.overview?.coverage.filled ?? "—" }} / {{ central.overview?.coverage.required ?? "—" }}
               <span v-if="central.overview?.coverage.missing" class="text-gold">
                 · 待补 {{ central.overview.coverage.missing }}
@@ -112,7 +116,7 @@ function rankLabel(value: string): string {
       </div>
 
       <div class="central-body">
-        <div v-if="central.loading" class="p-6 text-center text-[11px] text-paper-faint">正在装载组织架构…</div>
+        <div v-if="central.loading" class="p-6 text-center text-[11px] text-paper-faint">正在加载组织架构…</div>
         <div v-else-if="central.error" class="p-6 text-center text-[11px] text-vermilion-bright">{{ central.error }}</div>
         <div v-else class="central-tree">
           <div class="mb-2 flex items-center justify-end gap-1">

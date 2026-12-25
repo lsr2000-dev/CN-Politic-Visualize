@@ -1,0 +1,142 @@
+{
+  "officer_id": 25,
+  "source_url": "http://renshi.people.com.cn/n/2013/0130/c139617-20375859.html",
+  "source_publisher": "人民网·中国共产党新闻网（来源：山西日报）",
+  "entries": [
+    {
+      "kind": "work",
+      "reported_text": "湖南省汉寿县公安局干警",
+      "start_date": "1971-10-01",
+      "start_precision": "month",
+      "end_date": "1975-10-31",
+      "end_precision": "month",
+      "locator": "简历 1971.10-1975.10 段"
+    },
+    {
+      "kind": "education",
+      "reported_text": "北京大学法律系法律专业学习，校团委副书记、学生会主席",
+      "start_date": "1977-02-01",
+      "start_precision": "month",
+      "end_date": "1980-01-31",
+      "end_precision": "month",
+      "locator": "简历 1977.02-1980.01 段"
+    },
+    {
+      "kind": "work",
+      "reported_text": "共青团中央学校部部长",
+      "start_date": "1987-03-01",
+      "start_precision": "month",
+      "end_date": "1992-12-31",
+      "end_precision": "month",
+      "locator": "简历 1987.03-1992.12 段"
+    },
+    {
+      "kind": "education",
+      "reported_text": "中国政法大学法律系政治学专业在职研究生学习，获法学硕士学位",
+      "start_date": "1987-09-01",
+      "start_precision": "month",
+      "end_date": "1990-07-31",
+      "end_precision": "month",
+      "locator": "简历 1987.03-1992.12 段（其间）"
+    },
+    {
+      "kind": "work",
+      "reported_text": "共青团中央书记处书记、全国青联副主席",
+      "start_date": "1992-12-01",
+      "start_precision": "month",
+      "end_date": "1997-09-30",
+      "end_precision": "month",
+      "locator": "简历 1992.12-1997.09 段"
+    },
+    {
+      "kind": "education",
+      "reported_text": "湖南大学国际商学院管理科学与工程专业在职研究生学习，获管理学博士学位",
+      "start_date": "1994-09-01",
+      "start_precision": "month",
+      "end_date": "1997-07-31",
+      "end_precision": "month",
+      "locator": "简历 1992.12-1997.09 段（其间）"
+    },
+    {
+      "kind": "work",
+      "reported_text": "中央纪委常委、秘书长",
+      "start_date": "1997-09-01",
+      "start_precision": "month",
+      "end_date": "2001-03-31",
+      "end_precision": "month",
+      "locator": "简历 1997.09-2001.03 段"
+    },
+    {
+      "kind": "education",
+      "reported_text": "北京大学经济学院理论经济学专业博士后研究工作",
+      "start_date": "1999-04-01",
+      "start_precision": "month",
+      "end_date": "2001-05-31",
+      "end_precision": "month",
+      "locator": "简历 2001.03-2004.01 段（其间）"
+    },
+    {
+      "kind": "work",
+      "reported_text": "陕西省委副书记",
+      "start_date": "2001-03-01",
+      "start_precision": "month",
+      "end_date": "2004-01-31",
+      "end_precision": "month",
+      "locator": "简历 2001.03-2004.01 段"
+    },
+    {
+      "kind": "work",
+      "reported_text": "陕西省委副书记，西安市委书记、市人大常委会主任",
+      "start_date": "2004-01-01",
+      "start_precision": "month",
+      "end_date": "2006-06-30",
+      "end_precision": "month",
+      "locator": "简历 2004.01-2006.06 段"
+    },
+    {
+      "kind": "work",
+      "reported_text": "陕西省委副书记、代省长",
+      "start_date": "2006-06-01",
+      "start_precision": "month",
+      "end_date": "2007-02-28",
+      "end_precision": "month",
+      "locator": "简历 2006.06-2007.02 段"
+    },
+    {
+      "kind": "work",
+      "reported_text": "陕西省委副书记、省长",
+      "start_date": "2007-02-01",
+      "start_precision": "month",
+      "end_date": "2010-05-31",
+      "end_precision": "month",
+      "locator": "简历 2007.02-2010.05 段"
+    },
+    {
+      "kind": "work",
+      "reported_text": "山西省委书记",
+      "start_date": "2010-05-01",
+      "start_precision": "month",
+      "end_date": "2010-07-31",
+      "end_precision": "month",
+      "locator": "简历 2010.05-2010.07 段"
+    },
+    {
+      "kind": "work",
+      "reported_text": "山西省委书记，省人大常委会主任",
+      "start_date": "2010-07-01",
+      "start_precision": "month",
+      "end_date": null,
+      "end_precision": null,
+      "locator": "简历 2010.07- 段"
+    },
+    {
+      "kind": "work",
+      "reported_text": "中央农村工作领导小组副组长",
+      "start_date": "2014-09-01",
+      "start_precision": "month",
+      "end_date": "2017-12-31",
+      "end_precision": "month",
+      "locator": "人民网 2014-09-01《袁纯清任中央农村工作领导小组副组长》；中国网 2017-12-05《袁纯清不再担任中央农村工作领导小组副组长》"
+    }
+  ]
+}

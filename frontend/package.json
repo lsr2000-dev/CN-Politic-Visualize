@@ -5,6 +5,7 @@
   "type": "module",
   "packageManager": "pnpm@11.28.5",
   "scripts": {
+    "test": "node --experimental-strip-types --test tests/changes.test.mjs tests/roster.test.mjs tests/quality.test.mjs tests/maintenance.test.mjs tests/dossier.test.mjs tests/organization-history.test.mjs tests/organization-graph.test.mjs tests/committee-evolution.test.mjs tests/charts.test.mjs tests/navigation.test.mjs tests/composition.test.mjs tests/central-terms.test.mjs tests/trajectory.test.mjs tests/timeline.test.mjs tests/meeting-reference.test.mjs tests/component.test.mjs",
     "dev": "vite",
     "build": "vue-tsc --noEmit && vite build",
     "preview": "vite preview --port 4173",

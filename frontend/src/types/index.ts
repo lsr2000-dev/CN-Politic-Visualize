@@ -1,3 +1,5 @@
+import type { IdentityBand } from "@/utils/dossier";
+
 export type CategoryKey = "party" | "congress" | "government" | "cppcc" | "other";
 
 export type ViewMode = "sidebar" | "floating" | "fullscreen";
@@ -20,6 +22,8 @@ export interface OfficerBrief {
 }
 
 export interface Member {
+  source?: CareerSpan["source"];
+  end_source?: CareerSpan["source"];
   tenure_id: number;
   officer: OfficerBrief;
   title: string;
@@ -54,6 +58,7 @@ export interface Team {
   key: CategoryKey;
   label: string;
   members: Member[];
+  vacant?: boolean;
 }
 
 export interface Teams {
@@ -160,6 +165,7 @@ export interface SeatHistoryResponse {
   holder_count: number;
   acting_count: number;
   incumbent: Member | null;
+  vacant: boolean;
 }
 
 export interface Officer {
@@ -168,6 +174,15 @@ export interface Officer {
   name: string;
   gender: string | null;
   birth_year: number | null;
+  birth_year_verified?: boolean;
+  birth_month?: number | null;
+  profile_evidence?: Array<{
+    source_id: number;
+    fields: string[];
+    locator: string;
+    source: { title: string; url: string; publisher: string; published_at?: string };
+  }>;
+  aliases?: string[];
   native_place: string | null;
   ethnicity: string | null;
   party_join_date: string | null;
@@ -196,6 +211,7 @@ export interface OfficerProfileResponse {
   current: Member[];
   previous: Member | null;
   next: Member | null;
+  identity_bands: IdentityBand[];
   events: OfficerEvent[];
   status: string;
   status_label: string;
@@ -211,6 +227,9 @@ export interface OfficerProfileResponse {
 }
 
 export interface CareerSpan extends Member {
+  end_precision: string | null;
+  source: { id: number; title: string; publisher: string | null; url: string | null; confidence: string | null; event_date?: string | null; published_at?: string | null; locator?: string | null } | null;
+  end_source?: CareerSpan["source"];
   lane_key: string;
   officer_name: string;
   officer_id: number;
@@ -235,6 +254,7 @@ export interface CareerResponse {
     requested_to: string | null;
   };
   lanes: CareerLane[];
+  identity_bands: IdentityBand[];
   events: OfficerEvent[];
   context: {
     previous: Member | null;
@@ -282,8 +302,31 @@ export interface DatasetInfo {
   counts: Record<string, number>;
 }
 
+export interface CentralTeamTerm {
+  ordinal: number;
+  label: string;
+  start: string;
+  end: string | null;
+  anchor: string;
+}
+
 export interface Vocabulary {
+  committee_roles: Record<string, string>;
+  committee_actions: Record<string, string>;
+  relation_types: Record<string, string>;
+  relation_start_basis: Record<string, string>;
+  organization_status: Record<string, string>;
+  position_status: Record<string, string>;
+  organization_events: Record<string, string>;
+  verification_status: Record<string, string>;
+  temporal_scope: import("@/utils/dossier").Scope;
+  resume_kinds: Record<string, string>;
+  experience_status: Record<string, string>;
+  evidence_status: Record<string, string>;
+  evidence_stance: Record<string, string>;
   terms: Array<{ ordinal: number; label: string; start: string; end: string }>;
+  central_term_series: Record<string, CentralTeamTerm[]>;
+  central_team_terms: Record<string, string>;
   identity_types: Record<string, { label: string; rank: string }>;
   committee_types: Record<string, { label: string }>;
   party_categories: Record<string, string>;
@@ -311,11 +354,113 @@ export interface CompareResponse {
   regions: RegionSnapshot[];
 }
 
+export interface DiffMemberSummary {
+  officer_id: number;
+  name: string;
+  title: string | null;
+  position_uid?: string | null;
+  tenure_id?: number | null;
+  is_acting?: boolean;
+  is_concurrent?: boolean;
+}
+
+export interface RegionDiffChange {
+  region_code: string;
+  region_name: string;
+  short_name: string;
+  team: "party" | "congress" | "government" | "cppcc";
+  label: string;
+  kind: "filled" | "vacated" | "changed";
+  before: DiffMemberSummary[];
+  after: DiffMemberSummary[];
+  verified: boolean;
+}
+
+export interface CommitteeDiffEvent {
+  mandate_id: string;
+  officer_id: number | null;
+  name: string | null;
+  kind: string;
+  date: string;
+  before: string | null;
+  after: string | null;
+  reason: string | null;
+  refs: { source_id: number; [key: string]: unknown }[];
+  verified: boolean;
+}
+
+export interface OrganizationDiffChange {
+  id: string;
+  organization_id?: string;
+  organization_name?: string;
+  position_id?: number;
+  kind: string;
+  effective_on: string;
+  fields: Record<string, unknown>;
+  source_id: number | null;
+  verified: boolean;
+}
+
+export interface RelationDiffItem {
+  id: string;
+  from_org: string;
+  to_org: string;
+  from_name: string;
+  to_name: string;
+  kind: string | null;
+  start_date: string;
+  end_date: string | null;
+  source_id: number | null;
+  verified: boolean;
+}
+
+export interface TenureDiffChange {
+  tenure_id: number;
+  officer_id: number;
+  officer_name: string;
+  position_uid: string | null;
+  title: string | null;
+  kind: "appointed" | "departed";
+  start_date: string;
+  end_date: string | null;
+  end_precision: string | null;
+  verified: boolean;
+  source_id: number | null;
+  end_source_id: number | null;
+}
+
+export interface TemporalDiff {
+  before: string;
+  after: string;
+  dataset_version: string;
+  scope: { coverage_start: string; coverage_end: string };
+  basis: string;
+  notes: string[];
+  summary: {
+    regions: { changed_regions: number; changed_teams: number; by_team: Record<string, number> };
+    committee: { events: number; by_kind: Record<string, number>; pending: number };
+    organizations: number;
+    relations: { added: number; removed: number };
+    tenures: { events: number; by_kind: Record<string, number>; pending: number };
+  };
+  regions: { changes: RegionDiffChange[] };
+  committee: {
+    groups_before: Record<string, Record<string, number>>;
+    groups_after: Record<string, Record<string, number>>;
+    events: CommitteeDiffEvent[];
+  };
+  organizations: OrganizationDiffChange[];
+  relations: { added: RelationDiffItem[]; removed: RelationDiffItem[] };
+  tenures: { changes: TenureDiffChange[] };
+}
+
 export interface DirectoryItem {
   officer_id: number;
   name: string;
+  aliases?: string[];
   gender: string | null;
   birth_year: number | null;
+  birth_year_verified?: boolean;
   native_place: string | null;
   current_title: string | null;
   region_code: string | null;
@@ -433,7 +578,7 @@ export interface CentralCommittee {
   term: number;
   term_label: string;
   type: "member" | "alternate";
-  status: "active" | "expelled" | "retired" | "deceased" | "resigned" | "term_ended";
+  status: "active" | "expelled" | "retired" | "deceased" | "resigned" | "term_ended" | "review_pending";
   label: string;
   status_label: string;
   status_note?: string;
@@ -455,6 +600,20 @@ export interface CentralPartyRole {
 }
 
 export interface CentralLeader {
+  /** 机构岗位任职状态（按查看时点）；划线与在任人数只取这个字段。 */
+  tenure_status?: "active" | "future" | "ended" | "uncertain";
+  tenure_status_label?: string;
+  is_acting?: boolean;
+  full_title: string;
+  verified?: boolean;
+  is_concurrent?: boolean;
+  is_plural?: boolean;
+  source?: CareerSpan["source"];
+  end_source?: CareerSpan["source"];
+  source_locator?: string | null;
+  end_locator?: string | null;
+  tenure_id?: number;
+  officer_slug?: string;
   name: string;
   title: string;
   seat_id?: string;
@@ -468,17 +627,48 @@ export interface CentralLeader {
   officer_id: number | null;
   birth_year?: number | null;
   native_place?: string | null;
+  rank_level?: string | null;
+  rank_label?: string | null;
   rank_override?: string | null;
   concurrent_titles?: string[];
+  /** 中央委员／候补委员身份变动状态，不是机构岗位离任状态。 */
   member_status?: string;
   member_status_label?: string;
+}
+
+export interface CentralTeamScopeSource {
+  id: number;
+  publisher?: string | null;
+  title: string;
+  url: string;
+  published_at?: string | null;
+  source_type?: string | null;
+}
+
+export interface CentralTeamScope {
+  title: string;
+  term?: string;
+  nature?: string;
+  functions?: string;
+  classification_note?: string;
+  scope_note?: string;
+  budget_note?: string;
+  counts?: Record<string, number>;
+  count_notes?: Record<string, string>;
+  group_notes?: Record<string, string>;
+  sources?: CentralTeamScopeSource[];
+  excluded?: { name: string; reason: string }[];
+  gaps?: string[];
 }
 
 export interface CentralInstitution {
   id: string;
   parent_id: string | null;
-  team: "party" | "congress" | "government" | "cppcc" | "other";
+  team: "party" | "congress" | "president" | "government" | "military" | "cppcc" | "other";
   group_type: string;
+  /** Presentation section within a team; military keeps group_type="military". */
+  section?: string;
+  section_order?: number;
   institution_type: string;
   name: string;
   short_name: string;
@@ -493,6 +683,14 @@ export interface CentralInstitution {
   party_category?: string | null;
   aliases?: string[];
   verification_status?: "verified" | "provisional" | "unverified";
+  nature?: string;
+  counted?: boolean;
+  hidden?: boolean;
+  source_ids?: number[];
+  data_note?: string;
+  pending_fields?: string[];
+  party_organization?: boolean;
+  temporary?: boolean;
   leaders: CentralLeader[];
   elected_members?: CentralLeader[];
   roster_members?: CentralLeader[];
@@ -519,6 +717,9 @@ export interface CentralTeamSummary {
   color: string;
   count: number;
   leader: CentralLeader | null;
+  term?: CentralTeamTerm | null;
+  term_label?: string | null;
+  terms?: CentralTeamTerm[];
 }
 
 export interface CentralOverview {
@@ -526,6 +727,7 @@ export interface CentralOverview {
   coverage_start: string;
   team_coverage?: Record<string, { start: string; end: string; status: string }>;
   teams: Record<string, CentralTeamSummary>;
+  term_anchors?: Record<string, CentralTeamTerm[]>;
   other: Array<{ key: string; label: string; count: number; color: string }>;
   coverage: { required: number; filled: number; missing: number; ratio: number };
 }
@@ -533,10 +735,15 @@ export interface CentralOverview {
 export interface CentralOrgResponse {
   team: string;
   as_of: string;
+  term?: CentralTeamTerm | null;
+  term_label?: string | null;
+  terms?: CentralTeamTerm[];
+  scope?: CentralTeamScope | null;
   institutions: CentralInstitution[];
 }
 
 export interface CentralCommitteeResponse {
+  officer_id: number;
   name: string;
   as_of: string;
   committee: CentralCommittee | null;
@@ -548,6 +755,7 @@ export interface CentralCommitteeStats {
   term_label: string;
   elected_members: number | null;
   elected_alternates: number | null;
+  probation_members: number;
   initial_members: number;
   departed_members: number;
   replacement_members: number;
@@ -561,6 +769,7 @@ export interface CentralCommitteeStats {
   under_investigation_alternates?: number;
   alternate_expelled?: number;
   alternate_removed?: number;
+  alternate_deceased?: number;
   initial_alternates_remaining?: number;
   recorded_members: number;
   recorded_alternates: number;
@@ -574,13 +783,27 @@ export interface CentralCommitteeStats {
   expelled_members: number;
   expelled_alternates: number;
   under_investigation: number;
+  pending_confirmation_members?: number;
+  pending_confirmation_alternates?: number;
   recorded_total: number;
 }
 
 export interface CentralCommitteeMember {
+  evidence: Array<{
+    source_id: number;
+    ordinal?: number;
+    event_date?: string | null;
+    scope: "election" | "promotion" | "resigned" | "expelled" | "removed" | "review" | "suspension" | "deceased" | "probation" | "judicial" | "profile" | "discipline_notice";
+    title: string;
+    publisher: string;
+    published_at: string;
+    url: string;
+    review?: string;
+  }>;
   name: string;
   type: "member" | "alternate";
-  officer_id?: number | null;
+  officer_id: number | null;
+  roster_ref?: string | null;
   initial?: boolean;
   replacement?: boolean;
   status: string;
@@ -595,10 +818,16 @@ export interface CentralCommitteeMember {
 export interface CentralInstitutionDetail extends CentralInstitution {
   schema_version?: number;
   entity_type?: "central" | "province" | "prefecture" | "county" | "subordinate";
+  term?: CentralTeamTerm | null;
+  term_label?: string | null;
   sections?: { key: string; label: string; available: boolean }[];
   children?: Partial<CentralInstitution>[];
   leader_history?: CentralLeader[];
   history: CentralLeader[];
+  seats?: Array<{
+    id: string; title: string; is_principal?: boolean;
+    leaders: CentralLeader[]; history: CentralLeader[];
+  }>;
   committee_stats?: CentralCommitteeStats | null;
   committee_members?: {
     term: number;
@@ -610,4 +839,29 @@ export interface CentralInstitutionDetail extends CentralInstitution {
     term_label: string;
     members: CentralCommitteeMember[];
   } | null;
+}
+export interface QualityReport {
+  dataset: string;
+  verified_tenures: number;
+  terms: { term: number; label: string; total: number; linked: number; documented: number }[];
+  rows: {
+    group: "roster" | "people" | "tenures" | "identities" | "organizations";
+    end_source_id?: number;
+    verified?: boolean; position_uid?: string;
+    key: string; title: string; detail: string; issues: string[]; sources: number[];
+    officer_id: number | null; term: number | null; region: string | null;
+    initial?: boolean; related?: string[];
+  }[];
+  sources: {
+    id: number; title: string; publisher: string; official: boolean;
+    published_at: string | null; url: string | null;
+  }[];
+  total?: number;
+  page?: number;
+  page_size?: number;
+  counts?: Record<string, number>;
+  issues?: string[];
+  regions?: string[];
+  missing?: number;
+  refs?: Record<string, number>;
 }

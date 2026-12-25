@@ -2,6 +2,7 @@ import { computed, onScopeDispose, ref } from "vue";
 import { defineStore } from "pinia";
 import dayjs from "dayjs";
 import { clamp } from "@/utils/format";
+import { shiftTimelineDate } from "@/utils/timeline";
 import type { EventInfo, MetaResponse } from "@/types";
 
 export const useTimelineStore = defineStore("timeline", () => {
@@ -73,11 +74,18 @@ export const useTimelineStore = defineStore("timeline", () => {
   }
 
   function step(days: number): void {
-    setDate(dayjs(currentDate.value).add(days, "day").format("YYYY-MM-DD"));
+    pause();
+    setDate(shiftTimelineDate(currentDate.value, "day", days, rangeStart.value, rangeEnd.value));
   }
 
   function stepMonth(months: number): void {
-    setDate(dayjs(currentDate.value).add(months, "month").format("YYYY-MM-DD"));
+    pause();
+    setDate(shiftTimelineDate(currentDate.value, "month", months, rangeStart.value, rangeEnd.value));
+  }
+
+  function stepYear(years: number): void {
+    pause();
+    setDate(shiftTimelineDate(currentDate.value, "year", years, rangeStart.value, rangeEnd.value));
   }
 
   function animateTo(target: string, duration = 480): void {
@@ -161,6 +169,10 @@ export const useTimelineStore = defineStore("timeline", () => {
     animateTo(rangeEnd.value, 700);
   }
 
+  function goToLatest(): void {
+    animateTo(coverageEnd.value, 700);
+  }
+
   onScopeDispose(() => {
     pause();
     if (raf) cancelAnimationFrame(raf);
@@ -185,6 +197,7 @@ export const useTimelineStore = defineStore("timeline", () => {
     setScrubbing,
     step,
     stepMonth,
+    stepYear,
     animateTo,
     jumpToEvent,
     play,
@@ -193,5 +206,6 @@ export const useTimelineStore = defineStore("timeline", () => {
     setPlaybackSpeed,
     initialize,
     goToToday,
+    goToLatest,
   };
 });

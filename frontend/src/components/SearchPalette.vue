@@ -1,203 +1,192 @@
 <script setup lang="ts">
-import { nextTick, ref, watch } from "vue";
-import { useDebounceFn } from "@vueuse/core";
+import { computed, nextTick, ref, shallowRef, watch } from "vue";
 import AppIcon from "./ui/AppIcon.vue";
 import { useAppStore, useOfficerStore } from "@/stores/app";
 import { useTimelineStore } from "@/stores/timeline";
-import { searchOfficers } from "@/api/client";
-import { initials } from "@/utils/format";
+import { useDirectoryStore } from "@/stores/directory";
+import { getOfficer, getOrganizationGraph, searchOfficers } from "@/api/client";
+import { searchNodes, type GraphSnapshot } from "@/utils/organizationGraph";
 import type { Officer } from "@/types";
 
-const app = useAppStore();
-const officer = useOfficerStore();
-const timeline = useTimelineStore();
-
-const query = ref("");
-const results = ref<Officer[]>([]);
-const loading = ref(false);
-const error = ref<string | null>(null);
-const activeIndex = ref(0);
-const input = ref<HTMLInputElement | null>(null);
-
-const suggestions = ["李强", "陈吉宁", "应勇", "马兴瑞", "蔡奇", "陈敏尔"];
-
-let controller: AbortController | null = null;
-
-const runSearch = useDebounceFn(async (value: string) => {
-  controller?.abort();
-  const current = new AbortController();
-  controller = current;
-  if (!value.trim()) {
-    results.value = [];
-    loading.value = false;
-    return;
+const app=useAppStore();
+const officer=useOfficerStore();
+const timeline=useTimelineStore();
+const directory=useDirectoryStore();
+const dialog=ref<HTMLDialogElement>();
+const input=ref<HTMLInputElement>();
+const query=ref("");
+const institutions=ref(false);
+const people=shallowRef<Officer[]>([]);
+const peopleTotal=ref(0);
+const graph=shallowRef<GraphSnapshot>();
+let graphDay="";
+let graphPromise: Promise<GraphSnapshot>|null=null;
+function loadGraph(day:string):Promise<GraphSnapshot>{
+  if (graph.value?.as_of===day) return Promise.resolve(graph.value);
+  if (graphDay!==day || !graphPromise) {
+    graphDay=day;
+    graphPromise=getOrganizationGraph(day,new AbortController().signal)
+      .then(result=>{if(graphDay===day) graph.value=result;return result;})
+      .catch(error=>{if(graphDay===day){graphDay="";graphPromise=null;}throw error;});
   }
-  loading.value = true;
-  error.value = null;
-  try {
-    const items = await searchOfficers(value.trim(), current.signal);
-    results.value = items;
-    activeIndex.value = 0;
-  } catch (caught) {
-    if ((caught as Error).name === "CanceledError") return;
-    error.value = caught instanceof Error ? caught.message : "检索失败";
-    results.value = [];
-  } finally {
-    loading.value = false;
-  }
-}, 220);
+  return graphPromise!;
+}
+const loading=ref(false);
+const error=ref("");
+const index=ref(0);
+const scope=computed(()=>app.vocabulary?.temporal_scope);
+const supported=computed(()=>scope.value && timeline.currentDate>=scope.value.coverage_start &&
+  timeline.currentDate<=scope.value.coverage_end);
+const results=computed(()=>institutions.value
+  ? searchNodes(graph.value?.as_of===timeline.currentDate ? graph.value.nodes : [],query.value)
+    .slice(0,30).map(n=>({name:n.name,id:n.id,note:n.id}))
+  : people.value.map(p=>({name:p.name,id:p.id,
+      note:[p.birth_year,p.native_place,p.education,
+        p.aliases?.some(alias=>alias.toLowerCase().includes(query.value.trim().toLowerCase())) ? "别名匹配" : null,
+        "#"+p.id].filter(Boolean).join(" · ")})));
 
-watch(query, (value) => {
-  loading.value = Boolean(value.trim());
-  void runSearch(value);
+watch([()=>app.searchOpen,()=>app.graphRequest,()=>officer.overlay],async ([open,graphOpen,detail])=>{
+  if (!open) { dialog.value?.close(); return; }
+  if (graphOpen || detail || dialog.value?.open) return;
+  await nextTick();
+  if (!app.searchOpen || app.graphRequest || officer.overlay) return;
+  dialog.value?.showModal();
+  input.value?.focus();
 });
 
-watch(
-  () => app.searchOpen,
-  async (open) => {
-    if (!open) return;
-    query.value = "";
-    results.value = [];
-    error.value = null;
-    activeIndex.value = 0;
-    await nextTick();
-    input.value?.focus();
-  },
-);
-
-function close(): void {
+watch([query,institutions,()=>timeline.currentDate,()=>app.searchOpen],([text,org,day,open],_,cleanup)=>{
+  index.value=0;
+  error.value="";
+  people.value=[];
+  peopleTotal.value=0;
+  loading.value=false;
+  const value=text.trim();
+  if (!open || !value || (org && (!supported.value || graph.value?.as_of===day))) return;
+  const controller=new AbortController();
+  const signal=controller.signal;
+  loading.value=true;
+  const timer=setTimeout(async ()=>{
+    try {
+      if (org) {
+        await loadGraph(day);
+      } else {
+        const serial=/^#?(\d+)$/.exec(value);
+        if (serial) {
+          const items=[(await getOfficer(Number(serial[1]),day,signal)).officer];
+          if (!signal.aborted) { people.value=items; peopleTotal.value=items.length; }
+        } else {
+          const result=await searchOfficers(value,signal);
+          if (!signal.aborted) { people.value=result.items; peopleTotal.value=result.total; }
+        }
+      }
+    } catch (e) {
+      if (!signal.aborted) error.value=e instanceof Error ? e.message : "检索失败";
+    } finally {
+      if (!signal.aborted || org) loading.value=false;
+    }
+  },200);
+  cleanup(()=>{clearTimeout(timer);controller.abort();});
+});
+function switchTo(org:boolean) {
+  institutions.value=org;
+  input.value?.focus();
+}
+const boundaryDay=computed(()=>{
+  if (!scope.value) return "";
+  return timeline.currentDate < scope.value.coverage_start ? scope.value.coverage_start : scope.value.coverage_end;
+});
+function jumpToBoundary() {
+  if (boundaryDay.value) timeline.setDate(boundaryDay.value);
+}
+function showAllPeople() {
+  directory.query=query.value.trim();
+  directory.page=1;
   app.closeSearch();
+  app.openDirectory();
 }
-
-function choose(person: Officer): void {
-  app.closeSearch();
-  void officer.openOfficer(person.id, timeline.currentDate);
+function choose(i:number) {
+  const item=results.value[i];
+  if (!item || loading.value || !query.value.trim()) return;
+  if (typeof item.id==="number") officer.openOfficer(item.id,timeline.currentDate);
+  else if (supported.value) app.openGraph(item.id);
 }
-
-function move(delta: number): void {
-  if (!results.value.length) return;
-  activeIndex.value = (activeIndex.value + delta + results.value.length) % results.value.length;
-}
-
-function onKeydown(event: KeyboardEvent): void {
-  if (event.key === "ArrowDown") {
-    event.preventDefault();
-    move(1);
-  } else if (event.key === "ArrowUp") {
-    event.preventDefault();
-    move(-1);
-  } else if (event.key === "Enter") {
-    event.preventDefault();
-    const person = results.value[activeIndex.value];
-    if (person) choose(person);
-  } else if (event.key === "Escape") {
-    close();
-  }
+function navigate(e:KeyboardEvent) {
+  if (e.isComposing) return;
+  if (e.key==="Enter") { e.preventDefault(); choose(index.value); return; }
+  const n=results.value.length;
+  if (!n || !["ArrowDown","ArrowUp"].includes(e.key)) return;
+  e.preventDefault();
+  index.value=(index.value+(e.key==="ArrowDown"?1:-1)+n)%n;
+  nextTick(()=>dialog.value?.querySelector(".active")?.scrollIntoView({block:"nearest"}));
 }
 </script>
 
 <template>
-  <Teleport to="body">
-    <Transition name="fade">
-      <div
-        v-if="app.searchOpen"
-        class="fixed inset-0 z-[80] flex items-start justify-center bg-ink-950/70 px-4 pt-[12vh] backdrop-blur-sm"
-        @click.self="close"
-      >
-        <div
-          class="w-full max-w-[560px] overflow-hidden rounded-xl border border-white/10 bg-ink-900/95 shadow-panel"
-          role="dialog"
-          aria-label="检索官员"
-        >
-          <div class="flex items-center gap-2.5 border-b border-white/[0.08] px-4 py-3">
-            <AppIcon name="search" :size="16" class="text-paper-faint" />
-            <input
-              ref="input"
-              v-model="query"
-              class="h-7 flex-1 bg-transparent text-[14px] text-paper outline-none placeholder:text-paper-faint/60"
-              placeholder="输入姓名或籍贯，例如：李强"
-              aria-label="搜索官员"
-              @keydown="onKeydown"
-            />
-            <button class="rounded border border-white/10 px-1.5 py-0.5 text-[9px] text-paper-faint" @click="close">
-              ESC
-            </button>
-          </div>
-
-          <div class="max-h-[52vh] overflow-y-auto p-2">
-            <div v-if="!query.trim()" class="px-2 py-3">
-              <div class="label-eyebrow">试试检索 / SUGGESTIONS</div>
-              <div class="mt-2 flex flex-wrap gap-1.5">
-                <button
-                  v-for="name in suggestions"
-                  :key="name"
-                  class="chip transition hover:border-vermilion/40 hover:text-paper"
-                  @click="query = name"
-                >
-                  {{ name }}
-                </button>
-              </div>
-              <p class="mt-4 text-[10px] leading-relaxed text-paper-faint">
-                支持按姓名与籍贯模糊匹配。选中后打开个人档案与十八大以来跨省履历甘特图。
-              </p>
-            </div>
-
-            <div v-else-if="loading" class="space-y-1 p-1">
-              <div v-for="index in 3" :key="index" class="flex items-center gap-3 rounded-lg px-2 py-2.5">
-                <div class="skeleton h-8 w-8 rounded-md" />
-                <div class="flex-1 space-y-1.5">
-                  <div class="skeleton h-3 w-20 rounded" />
-                  <div class="skeleton h-2 w-32 rounded" />
-                </div>
-              </div>
-            </div>
-
-            <div v-else-if="error" class="px-3 py-6 text-center text-[11px] text-vermilion-bright">
-              {{ error }}
-            </div>
-
-            <div v-else-if="!results.length" class="px-3 py-8 text-center">
-              <p class="text-[12px] text-paper-dim">未找到「{{ query }}」</p>
-              <p class="mt-1 text-[10px] text-paper-faint">试试只输入姓氏，或改用籍贯关键词</p>
-            </div>
-
-            <div v-else class="space-y-0.5">
-              <button
-                v-for="(person, index) in results"
-                :key="person.id"
-                class="flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-left transition"
-                :class="index === activeIndex ? 'bg-vermilion/10' : 'hover:bg-white/[0.05]'"
-                @mouseenter="activeIndex = index"
-                @click="choose(person)"
-              >
-                <span
-                  class="flex h-8 w-8 shrink-0 items-center justify-center rounded-md border border-white/10 bg-white/[0.04] font-display text-[13px] text-paper-dim"
-                >
-                  {{ initials(person.name) }}
-                </span>
-                <span class="min-w-0 flex-1">
-                  <span class="flex items-baseline gap-2">
-                    <span class="text-[13px] text-paper">{{ person.name }}</span>
-                    <span v-if="person.birth_year" class="text-[9px] tabular-nums text-paper-faint">
-                      {{ person.birth_year }}
-                    </span>
-                  </span>
-                  <span class="mt-0.5 block truncate text-[10px] text-paper-faint">
-                    {{ person.native_place || "籍贯待补充" }}
-                    <template v-if="person.education"> · {{ person.education }}</template>
-                  </span>
-                </span>
-                <AppIcon name="arrow-up-right" :size="13" class="shrink-0 text-paper-faint" />
-              </button>
-            </div>
-          </div>
-
-          <div class="flex items-center justify-between border-t border-white/[0.06] px-4 py-2 text-[9px] text-paper-faint">
-            <span>↑↓ 选择 · Enter 打开 · Esc 关闭</span>
-            <span>{{ results.length ? `${results.length} 条结果` : "官员档案" }}</span>
-          </div>
+  <dialog ref="dialog" class="palette chart-surface" aria-label="检索人物或机构"
+    @keydown.stop @keydown.esc.prevent="app.closeSearch()" @cancel.prevent="app.closeSearch()" @click.self="app.closeSearch()">
+    <section>
+      <header>
+        <button :aria-pressed="!institutions" @click="switchTo(false)">人物</button>
+        <button :aria-pressed="institutions" @click="switchTo(true)">机构</button>
+        <time>{{ timeline.currentDate }}</time>
+        <button aria-label="关闭检索" @click="app.closeSearch()"><AppIcon name="close"/></button>
+      </header>
+      <label>
+        <AppIcon name="search" :size="18" />
+        <input ref="input" autofocus v-model="query" type="search" :aria-label="institutions?'搜索机构':'搜索官员'"
+          :placeholder="institutions?'输入机构名称、别名或机构 ID':'输入姓名、籍贯或人员 ID'" @keydown="navigate"/>
+      </label>
+      <div class="results">
+        <p v-if="institutions && !supported">
+          机构检索可查 {{ scope?.coverage_start }} 至 {{ scope?.coverage_end }}。
+          <button v-if="boundaryDay" class="boundary-day" @click="jumpToBoundary">切到 {{ boundaryDay }}</button>
+        </p>
+        <div v-else-if="!query.trim()" class="suggestions">
+          <p>试试检索</p>
+          <button v-for="name in (institutions?['国务院','外交部','全国人大','全国政协']:['李强','陈吉宁','应勇','马兴瑞','蔡奇','陈敏尔'])"
+            :key="name" @click="query=name;input?.focus()">{{ name }}</button>
         </div>
+        <p v-else-if="loading" role="status">检索中…</p>
+        <p v-else-if="error" role="alert">{{ error }}</p>
+        <p v-else-if="!results.length">未找到「{{ query }}」</p>
+        <template v-else>
+          <p v-if="!institutions" class="text-xs text-paper-faint">
+            共匹配 {{ peopleTotal }} 位<template v-if="peopleTotal > results.length">，当前显示前 {{ results.length }} 位</template>
+          </p>
+          <button v-for="(item,i) in results" :key="item.id" :class="{active:index===i}" class="result"
+            :data-officer="institutions?undefined:item.id" :data-organization="institutions?item.id:undefined"
+            @pointermove="index=i" @click="choose(i)">
+            <span>{{ item.name }}<small>{{ item.note }}</small></span>
+            <AppIcon name="arrow-up-right"/>
+          </button>
+          <button v-if="!institutions && peopleTotal > results.length" class="show-all" @click="showAllPeople">
+            在全国名册查看全部 {{ peopleTotal }} 位
+          </button>
+        </template>
       </div>
-    </Transition>
-  </Teleport>
+      <footer>↑ ↓ 选择　回车打开{{ institutions?'图谱':'档案' }}　Esc 关闭</footer>
+    </section>
+  </dialog>
 </template>
+
+<style scoped>
+.palette { margin:0; padding:10dvh 12px 0; width:100%; height:100dvh; max-width:none; max-height:none; background:transparent; color:var(--chart-text) }
+.palette::backdrop { background:#050a11bd; backdrop-filter:blur(4px) }
+section { width:min(580px,100%); margin:auto; border:1px solid var(--chart-line); background:#101a25; border-radius:14px; box-shadow:0 12px 38px #0007; font-size:14px }
+header,label,.result { display:flex; align-items:center; gap:10px; padding:10px 16px }
+header,footer { font-size:12px; color:var(--chart-muted) }
+time { margin-left:auto }
+button { padding:8px 12px; border-radius:7px; min-height:38px }
+button:hover,button[aria-pressed=true],.active { background:var(--chart-highlight); color:var(--chart-accent) }
+label { border-block:1px solid var(--chart-line); background:#0a131c }
+input { flex:1; min-width:0; font-size:16px; background:transparent; padding:4px; outline:none }
+label:focus-within { border-color:var(--chart-accent) }
+.results { max-height:52dvh; overflow:auto; overscroll-behavior:contain; padding:8px }
+.result { width:100%; justify-content:space-between; text-align:left; overflow-wrap:anywhere }
+.show-all { width:100%; margin-top:4px; color:var(--chart-accent); font-size:13px }
+.boundary-day { margin-left:6px; padding:4px 8px; min-height:0; color:var(--chart-accent); font-size:13px }
+small { display:block; color:var(--chart-muted); font-size:12px; margin-top:4px }
+p { padding:12px; color:var(--chart-muted) }
+footer { border-top:1px solid var(--chart-line); padding:12px 18px }
+@media(max-width:560px){ button {min-height:44px} }
+</style>

@@ -4,6 +4,8 @@ import * as echarts from "echarts/core";
 import { MapChart } from "echarts/charts";
 import { TooltipComponent } from "echarts/components";
 import { CanvasRenderer } from "echarts/renderers";
+import { memberText } from "@/utils/changes";
+import { useChangesStore } from "@/stores/changes";
 import { useMapStore } from "@/stores/map";
 import { formatDuration } from "@/utils/format";
 import { metricColor, metricDomain, metricRankMap, metricValue } from "@/utils/mapColor";
@@ -13,9 +15,12 @@ echarts.use([MapChart, TooltipComponent, CanvasRenderer]);
 
 const props = defineProps<{ geo: GeoJson }>();
 const map = useMapStore();
+const changes = useChangesStore();
 
 const container = ref<HTMLDivElement | null>(null);
 const chart = shallowRef<ReturnType<typeof echarts.init> | null>(null);
+let narrowLayout=false;
+let manuallyPositioned=false;
 
 const regions = computed(() => map.regions);
 const byName = computed(() => {
@@ -52,11 +57,11 @@ function escapeHtml(value: string): string {
   });
 }
 
-function memberRow(label: string, color: string, member: Member | null): string {
+function memberRow(label: string, color: string, member: Member | null, empty = "未收录"): string {
   if (!member) {
-    return `<div style="display:flex;align-items:center;gap:8px;padding:3px 0;color:#6e7681;font-size:11px">
+    return `<div style="display:flex;align-items:center;gap:8px;padding:3px 0;color:${empty === "空缺" ? "#b08a4a" : "#6e7681"};font-size:11px">
       <span style="width:5px;height:5px;border-radius:50%;background:${color};opacity:.45"></span>
-      <span style="width:28px">${label}</span><span>未收录</span></div>`;
+      <span style="width:28px">${label}</span><span>${empty}</span></div>`;
   }
   const acting = member.is_acting
     ? '<span style="margin-left:4px;padding:0 4px;border:1px solid rgba(200,73,47,.55);border-radius:3px;color:#e07a5f;font-size:9px">代</span>'
@@ -70,16 +75,23 @@ function memberRow(label: string, color: string, member: Member | null): string 
 }
 
 function tooltipHtml(region: RegionSnapshot): string {
+  if (changes.enabled) {
+    const row = changes.rows?.get(region.region_code);
+    if (!row) return escapeHtml(changes.issue || (changes.failed ? "基准日加载失败" : "正在加载…"));
+    return `<strong>${escapeHtml(region.region_name)} · ${row.label}</strong>
+      <div style="margin-top:6px">${changes.start}　${escapeHtml(memberText(row.before))}</div>
+      <div>${map.snapshot?.as_of}　${escapeHtml(memberText(row.after))}</div>`;
+  }
   const head = `<div style="display:flex;align-items:baseline;gap:8px;margin-bottom:6px">
     <span style="font-family:'Noto Serif SC',serif;font-size:15px;color:#f5f0e4">${escapeHtml(region.region_name)}</span>
     <span style="font-size:9px;letter-spacing:.12em;color:#6e7681">${region.region_code}</span>
     <span style="margin-left:auto;font-size:10px;color:${region.filled === 4 ? "#8fbfa5" : "#b08a4a"}">${region.filled}/4 收录</span>
   </div>`;
   return `<div style="min-width:238px">${head}
-    ${memberRow("党委", "#c8492f", region.teams.party.members[0] ?? null)}
-    ${memberRow("政府", "#b08a4a", region.teams.government.members[0] ?? null)}
-    ${memberRow("人大", "#4d7ea8", region.teams.congress.members[0] ?? null)}
-    ${memberRow("政协", "#5c8a76", region.teams.cppcc.members[0] ?? null)}
+    ${memberRow("党委", "#c8492f", region.teams.party.members[0] ?? null, region.teams.party.vacant ? "空缺" : "未收录")}
+    ${memberRow("政府", "#b08a4a", region.teams.government.members[0] ?? null, region.teams.government.vacant ? "空缺" : "未收录")}
+    ${memberRow("人大", "#4d7ea8", region.teams.congress.members[0] ?? null, region.teams.congress.vacant ? "空缺" : "未收录")}
+    ${memberRow("政协", "#5c8a76", region.teams.cppcc.members[0] ?? null, region.teams.cppcc.vacant ? "空缺" : "未收录")}
     <div style="margin-top:6px;padding-top:6px;border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;font-size:9px;color:#6e7681">
       <span>点击省份下探</span><span>${region.metrics.party_count} 任书记 / ${region.metrics.governor_count} 任省长</span>
     </div></div>`;
@@ -90,13 +102,15 @@ function buildData() {
   const ranks = metricRankMap(regions.value, map.metric);
   return regions.value.map((region) => {
     const value = metricValue(region, map.metric);
+    const fill = changes.enabled
+      ? changes.rows?.get(region.region_code)?.color ?? "#202b36"
+      : metricColor(value, map.metric, domain, ranks.get(region.region_code));
     return {
       name: region.region_name,
       value,
       code: region.region_code,
-      itemStyle: {
-        areaColor: metricColor(value, map.metric, domain, ranks.get(region.region_code)),
-      },
+      itemStyle: { areaColor: fill },
+      select: { itemStyle: { areaColor: changes.enabled ? fill : "#b9432c" } },
     };
   });
 }
@@ -120,6 +134,7 @@ function buildMarkPoint() {
 
 function buildOption(): echarts.EChartsCoreOption {
   const narrow = (container.value?.clientWidth ?? 1000) < 640;
+  narrowLayout=narrow;
   return {
     backgroundColor: "transparent",
     tooltip: {
@@ -145,9 +160,9 @@ function buildOption(): echarts.EChartsCoreOption {
         map: "china",
         roam: true,
         selectedMode: "single",
-        zoom: narrow ? 1.06 : 1.42,
+        zoom: narrow ? 0.9 : 1.22,
         center: narrow ? [104.4, 36.0] : [104.2, 35.8],
-        scaleLimit: { min: 0.85, max: 6 },
+        scaleLimit: { min: 0.7, max: 6 },
         label: {
           show: true,
           color: "rgba(232,224,205,.6)",
@@ -195,6 +210,7 @@ function initChart(): void {
   chart.value = echarts.init(container.value, undefined, { renderer: "canvas" });
   echarts.registerMap("china", props.geo as never);
   chart.value.setOption(buildOption());
+  chart.value.on("georoam",()=>{ manuallyPositioned=true; });
 
   chart.value.on("click", (params: { name?: string }) => {
     const region = params.name ? byName.value.get(params.name) : undefined;
@@ -239,7 +255,14 @@ onMounted(async () => {
   if (container.value) {
     resizeObserver = new ResizeObserver(() => {
       window.clearTimeout(resizeTimer);
-      resizeTimer = window.setTimeout(() => chart.value?.resize(), 80);
+      resizeTimer = window.setTimeout(() => {
+        if (!chart.value || !container.value?.clientWidth) return;
+        chart.value.resize();
+        if (!manuallyPositioned && (container.value.clientWidth<640)!==narrowLayout) {
+          chart.value.setOption(buildOption());
+          applySelection(map.selectedRegionCode);
+        }
+      }, 80);
     });
     resizeObserver.observe(container.value);
   }
@@ -263,7 +286,7 @@ watch(
   },
 );
 
-watch([regions, () => map.metric], updateData);
+watch([regions, () => map.metric, () => changes.enabled, () => changes.rows], updateData);
 watch(
   () => map.selectedRegionCode,
   (code) => applySelection(code),

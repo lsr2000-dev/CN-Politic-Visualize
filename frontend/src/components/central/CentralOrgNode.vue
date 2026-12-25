@@ -56,13 +56,15 @@ function rankLabel(value: string): string {
       <div class="flex items-start justify-between gap-2">
         <div class="min-w-0">
           <div class="truncate text-[11px] font-medium text-paper">{{ node.name }}</div>
-          <div class="mt-0.5 text-[8px] tracking-wider text-paper-faint">{{ rankLabel(node.institution_rank) }}</div>
+          <div class="mt-0.5 text-[8px] tracking-wider text-paper-faint">
+            {{ rankLabel(node.institution_rank) }}<template v-if="node.nature"> · {{ node.nature }}</template>
+          </div>
         </div>
         <span class="text-[8px] text-paper-faint/60">{{ String(depth).padStart(2, "0") }}</span>
       </div>
 
       <div v-if="node.leaders.length" class="mt-1.5 space-y-1.5">
-        <div v-for="leader in node.leaders" :key="leader.name + leader.title" class="flex flex-wrap items-center gap-1">
+        <div v-for="leader in node.leaders" :key="leader.officer_id + ':' + leader.seat_id" class="flex flex-wrap items-center gap-1">
           <span class="text-[10px] text-paper-dim">{{ leader.name }}</span>
           <span class="text-[9px] text-paper-faint">{{ fullTitle(leader.title) }}</span>
           <PartyRoleBadge :roles="visiblePartyRoles(leader.party_roles, node.id)" compact />
@@ -76,7 +78,9 @@ function rankLabel(value: string): string {
           </div>
         </div>
       </div>
-      <div v-else class="mt-1.5 text-[9px] text-paper-faint/70">待收录</div>
+      <div v-else class="mt-1.5 text-[9px] leading-snug text-paper-faint/70">
+        {{ node.data_note || "负责人／成员待收录" }}
+      </div>
     </button>
 
     <div v-if="children.length" class="central-children">

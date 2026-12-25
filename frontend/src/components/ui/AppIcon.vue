@@ -22,7 +22,8 @@ type IconName =
   | "arrow-left"
   | "minus"
   | "plus"
-  | "check";
+  | "check"
+  | "flag";
 
 const props = withDefaults(
   defineProps<{ name: IconName; size?: number | string; strokeWidth?: number }>(),
@@ -58,6 +59,7 @@ const paths: Record<IconName, string[]> = {
   minus: ["M5 12h14"],
   plus: ["M12 5v14", "M5 12h14"],
   check: ["M20 6L9 17l-5-5"],
+  flag: ["M4 21V4", "M4 5h13l-2 4 2 4H4"],
 };
 </script>
 

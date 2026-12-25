@@ -5,7 +5,7 @@ BEGIN;
 TRUNCATE polvis.tenure_sources, polvis.officer_events, polvis.change_log, polvis.tenures, polvis.positions, polvis.officers, polvis.regions, polvis.dataset_versions RESTART IDENTITY CASCADE;
 
 INSERT INTO polvis.dataset_versions (id, coverage_start, coverage_end, status, notes, published_at)
-VALUES ('2026.10', '2012-11-08', '2026-10-29', 'published', '本项目内置数据为产品演示用样例，月份级精度，部分日期依据公开报道推定，不构成权威人事档案。用于生产前须逐条核对官方来源并在 sources 表中留痕。', now());
+VALUES ('2026.10', '2012-11-08', '2026-12-24', 'published', '本项目内置数据为产品演示用样例，月份级精度，部分日期依据公开报道推定，不构成权威人事档案。用于生产前须逐条核对官方来源并在 sources 表中留痕。', now());
 
 INSERT INTO polvis.regions (code, name, short_name, level, parent_code, sort_order) VALUES
 ('100000', '中华人民共和国', '全国', 'country', NULL, 0),

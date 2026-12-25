@@ -1,8 +1,14 @@
-# 数据库设计
+# 数据库设计（SQL 路径与原型）
 
-PostgreSQL 16 + PostGIS 3.4 + `btree_gist` + `pg_trgm`。完整 DDL 见
-[`infra/initdb/01_schema.sql`](../infra/initdb/01_schema.sql)，演示种子见 `02_seed.sql`，
-31 省边界见 `03_geometry.sql`。
+> **状态**：活动（SQL 设计参考）  
+> **审阅日期**：2026-12-25  
+> **当前运行时**：默认 `POLVIS_DATA_MODE=json`，唯一运行时主数据是 `backend/app/data/dataset.json`，统一时态/中央机构/质量/维护/关系能力均在 JSON 路径实现。本文描述的是 PostgreSQL 16 + PostGIS 3.4 + `btree_gist` + `pg_trgm` 的**旧省级表结构**与目标设计，`infra/initdb/01_schema.sql` 尚未覆盖统一时态模型；不能假设 `docker-compose.yml` 的 PostgreSQL 模式与 JSON 运行时等价。当前基线见 [status.md](status.md)。  
+> **一句话**：记录旧 SQL 表结构、排他约束、查询与未来若恢复 SQL 运行时的设计边界。  
+> **适用场景**：理解 `infra/initdb/`、评估 SQL 对齐任务、查看旧 ER/DDL 参考。  
+> **不适用/边界**：不是当前生产部署指南；`v_officer_directory` 等视图仅 SQL 路径使用，当前 `/directory` 由 Python/JSON 计算。  
+> **相关文档**：[unified-data-model.md](unified-data-model.md)、[architecture.md](architecture.md)、[deployment.md](deployment.md)、[temporal-model.sql](temporal-model.sql)。
+
+完整 DDL 见 [`infra/initdb/01_schema.sql`](../infra/initdb/01_schema.sql)，旧演示种子见 `02_seed.sql`，31 省边界见 `03_geometry.sql`，中央机构表与数据见 `04_central.sql`（由中央构建/导入脚本生成，仅保存 `central_institutions`、`central_committee_terms`、`central_committee_memberships` 等早期中央结构）。统一时态逻辑模型另见 [unified-data-model.md](unified-data-model.md) 与历史设计夹具 [temporal-model.sql](temporal-model.sql)。
 
 ## 1. ER 模型
 
@@ -98,7 +104,7 @@ erDiagram
 
 ### `tenures` 任职事实表
 
-**一行 = 一人一岗一段连续任职**，是系统唯一的时间事实来源。
+**在旧 SQL 原型中一行 = 一人一岗一段连续任职；当前 JSON 运行时中 `tenures` 只是统一主数据的一部分。** 二十届委员资格、机构沿革、机构关系、简历条目等还要读 `dataset.json` 的 `temporal` 集合（见 [unified-data-model.md](unified-data-model.md)），不能把 `tenures` 当作全库唯一事实来源。
 
 ```sql
 start_date date NOT NULL,
@@ -109,7 +115,7 @@ period daterange GENERATED ALWAYS AS
 
 - 使用**半开区间** `[start, end+1)`，避免“同一天交接”被判定为重叠。
 - `title` / `category` / `region_code` 冗余保存写入时的快照：机构改名或区划调整后，旧记录仍能正确展示。
-- `start_precision` / `end_precision` 记录日期精度（day/month/year）。演示数据全部为 `month`。
+- `start_precision` / `end_precision` 记录日期精度，DDL 枚举为 `day` / `month` / `year` / `snapshot`（`snapshot` 表示仅据现任名单，起始日待考，不反推历史）。当前 `dataset.json` 实测 `start_precision` 全为 `day`，`end_precision` 有 `day` / `month` / 空，并非“演示数据全部为 `month`”。
 - `appointment_type` 区分 elected / appointed / acting / co_opted / concurrent；`appointment_basis` 记录“省人大常委会第 N 次会议决定”等依据。
 - `dataset_version` 外键到 `dataset_versions`，支持按版本回溯与缓存命名空间。
 - `verified` 表示人工复核状态；未复核数据在 UI 中带免责声明。
@@ -141,7 +147,7 @@ officer_events (
 ### `v_officer_directory` 名册视图
 
 一行一个官员，包含当前/最后职务、地区、类别、行政级别、任职起止、状态、
-状态日期、来源数。API `/directory` 与人工 SQL 查询共用同一口径。
+状态日期、来源数。该视图只定义在 `infra/initdb/01_schema.sql` 的旧 SQL 路径中；当前 `/api/v1/directory` 由 Python 服务读取 JSON 计算，**不查询此视图**。若恢复 SQL 运行时，需要先对齐两者的状态、来源数与排序口径。
 
 ## 3. 为什么用 GiST 排他约束
 
@@ -161,13 +167,12 @@ ALTER TABLE polvis.tenures
 ```sql
 CREATE UNIQUE INDEX tenures_one_open_uk
   ON polvis.tenures (position_id)
-  WHERE end_date IS NULL AND is_acting = false AND is_concurrent = false;
+  WHERE end_date IS NULL AND is_acting = false AND is_concurrent = false AND is_plural = false;
 ```
 
 - 这比应用层“先查再写”更可靠：并发导入时数据库直接拒绝重叠区间。
 
-> 注意：中央政治局常委这类**多人同时任职**的岗位不是排他席位。本项目为每个
-> 人物生成独立 `seat_key`，避免被误判为“同一席位的时间重叠”。
+> 注意：中央政治局常委这类**多人同时任职**的岗位不是排他席位。多个人同时占据同一多成员岗位时应共用同一个 `position_id` / `seat_key`，并通过 `tenures.is_plural=true` 排除排他约束；**不要**为每个人物生成独立 `seat_key`，否则会破坏稳定岗位标识与后续岗位沿革。
 
 ## 4. 索引策略
 
@@ -222,7 +227,9 @@ FROM polvis.regions
 WHERE ST_Contains(geom, ST_SetSRID(ST_Point(121.47, 31.23), 4326));
 ```
 
-## 6. 导入流水线
+## 6. 导入流水线（早期 SQL 设计 / 尚未接入运行时）
+
+> 当前主流程是：编辑来源/种子 → `scripts/build_central.py` / `import_central_officers.py` → `validate_all.py` → 原子替换 `dataset.json`；二十届补充事实走 [term20-maintenance.md](term20-maintenance.md)。下图保留为若恢复 SQL 运行时需要的设计参考。
 
 ```mermaid
 flowchart LR
@@ -251,41 +258,44 @@ CREATE TABLE polvis.import_rows (
 校验 SQL：
 
 ```sql
--- 1) 正式任职区间重叠
+-- 1) 正式任职区间重叠（排除代理、兼任与多成员岗位）
 SELECT a.id, b.id
 FROM polvis.tenures a
 JOIN polvis.tenures b
   ON a.position_id = b.position_id AND a.id < b.id
  AND a.period && b.period
-WHERE NOT a.is_acting AND NOT b.is_acting;
+WHERE NOT a.is_acting AND NOT b.is_acting
+  AND NOT a.is_concurrent AND NOT b.is_concurrent
+  AND NOT a.is_plural AND NOT b.is_plural;
 
 -- 2) 同一席位多条在任
 SELECT position_id, count(*)
 FROM polvis.tenures
-WHERE end_date IS NULL AND NOT is_acting AND NOT is_concurrent
+WHERE end_date IS NULL AND NOT is_acting AND NOT is_concurrent AND NOT is_plural
 GROUP BY 1 HAVING count(*) > 1;
 
 -- 3) 结束早于开始
 SELECT id FROM polvis.tenures WHERE end_date < start_date;
 
--- 4) 代理期与正式期完全重合（通常为录入错误）
+-- 4) 代理期与正式期完全重合（通常为录入错误；多成员岗位不适用）
 SELECT t.id
 FROM polvis.tenures t
 JOIN polvis.tenures s
   ON t.position_id = s.position_id AND t.is_acting AND NOT s.is_acting
- AND t.period @> lower(s.period) AND t.period <@ s.period;
+ AND t.period @> lower(s.period) AND t.period <@ s.period
+WHERE NOT t.is_plural AND NOT s.is_plural;
 ```
 
 ## 7. 版本与审计
 
-- `dataset_versions`：`draft → published → archived`；API 只读 `published`。
-- `tenures` 上的 `AFTER INSERT/UPDATE/DELETE` 触发器写 `change_log`，保存 before/after JSONB。
-- `tenure_sources` 多对多关联公开来源，`sources.reliability` 分 1–3 级。
-- 回滚：保留旧版本行，发布新版本；缓存 key 含版本号，无需逐条失效。
+- 当前 JSON 运行时：数据变更通过 `dataset.json` 原子替换与校验；历史检查基线保存在独立快照（如 [term20-current.json](term20-current.json)、[archive/baselines/](archive/baselines)），维护发布凭据保存在本机 `.scrape/term20-history/`。
+- `SqlRepository` 只读取 `dataset_versions.status='published'` 的最新版本；JSON 路径直接读取 `dataset.json` 并根据 mtime 热加载，没有 `draft/published` 版本表。“API 只读 published 版本”这一约束目前只对旧 SQL 路径成立。
+- 若恢复 SQL 运行时：设计为 `dataset_versions`（`draft → published → archived`）、`change_log`、`tenure_sources`，回滚保留旧版本行并发布新版本；缓存 key 含版本号自然失效。该机制尚未在 `infra/initdb` 完整落地。
 
 ## 8. 边界与后续
 
-- **地市级**：`regions` 与 `positions` 已支持 `parent_code`/`level`；需要补 330+ 地市数据与 `?level=prefecture` 参数。
-- **历史区划**：`valid_from/valid_to` 已预留，复杂撤并需增加 `region_lineage` 表。
-- **全文检索**：官员 bio 可加 `tsvector` + GIN；当前数据量用 `pg_trgm` 足够。
-- **分区**：`tenures` 单表在 10 万级无需分区；若扩到县级（百万级），按 `start_date` 范围分区。
+- **与 JSON 运行时对齐（前置）**：在把 SQL 作为生产路径前，至少需补齐统一时态集合（`resume_entries`、`position_versions`、`organization_lives`、`organization_relations`、`committee_terms/actions`、`field_evidence` 等）、中央机构、质量与维护能力，并用双读测试证明与 JSON 查询结果一致。
+- **地市级**：`regions` 与 `positions` 设计预留 `parent_code`/`level`；需要补 330+ 地市数据与班子模型，当前未实现。
+- **历史区划**：`valid_from/valid_to` 为设计预留，复杂撤并需增加 `region_lineage` 表。
+- **全文检索**：JSON 运行时使用内存检索；若恢复 SQL，可用 `pg_trgm` / `tsvector`。
+- **分区**：`tenures` 单表在 10 万级无需分区；若扩到县级（百万级），可按 `start_date` 范围分区。

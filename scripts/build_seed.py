@@ -1,9 +1,12 @@
-"""Generate the demo dataset (JSON) and PostgreSQL seed SQL from seed_source.py.
+"""Legacy demo seed generator retained as an isolated, explicit tool.
 
 Run:  python scripts/build_seed.py
 Outputs:
-  backend/app/data/dataset.json
-  infra/initdb/02_seed.sql
+  scripts/_legacy_seed/dataset.legacy.json
+  scripts/_legacy_seed/02_seed.legacy.sql
+
+This script predates the unified-temporal dataset and must not overwrite the
+published ``backend/app/data/dataset.json`` or ``infra/initdb/02_seed.sql``.
 """
 
 from __future__ import annotations
@@ -18,6 +21,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
+from atomic_json import write_bytes_atomic  # noqa: E402
 from seed_source import (  # noqa: E402
     CENTRAL,
     CLOSE_TENURES,
@@ -52,7 +56,7 @@ MINORITY = {
     "嘎玛泽登": "藏族", "仁青加": "藏族", "多杰热旦": "藏族",
     "公保扎西": "藏族", "王正伟": "回族", "咸辉": "回族", "张雨浦": "回族",
 }
-COVERAGE_END = "2026-10-29"
+COVERAGE_END = "2026-12-24"
 DATASET_ID = "2026.10"
 PLENUM_DATE = "2026-10-29"
 
@@ -541,17 +545,12 @@ class Builder:
             tenure.pop("_end_month", None)
             tenure.pop("seat_key", None)
 
-        # 补全官员基础字段；缺失性别/民族按公开履历的绝对多数处理，
-        # 已识别的少数民族按 MINORITY 覆盖。
+        # 只补入有明确字段依据的摘记，缺失值保持为空，不按多数或姓名推断。
         for officer in self.officers:
             fields = ENRICHMENT.get(officer["name"], {})
             for key in ("birth_year", "native_place", "gender", "ethnicity", "party_join_date"):
                 if not officer.get(key) and fields.get(key):
                     officer[key] = fields[key]
-            if not officer.get("gender"):
-                officer["gender"] = "M"
-            if not officer.get("ethnicity"):
-                officer["ethnicity"] = MINORITY.get(officer["name"], "汉族")
 
         meta = {
             "id": DATASET_ID,
@@ -704,22 +703,23 @@ def write_sql(dataset: dict, path: Path) -> None:
             f" COALESCE((SELECT MAX(id) FROM polvis.{table}), 1));"
         )
     lines += ["", "COMMIT;", "", "ANALYZE polvis.tenures;", "ANALYZE polvis.positions;"]
-    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    write_bytes_atomic(path, ("\n".join(lines) + "\n").encode("utf-8"))
 
 
 def main() -> None:
     dataset = Builder().build()
-    data_path = ROOT / "backend" / "app" / "data" / "dataset.json"
-    data_path.parent.mkdir(parents=True, exist_ok=True)
-    data_path.write_text(
-        json.dumps(dataset, ensure_ascii=False, separators=(",", ":")),
-        encoding="utf-8",
-    )
-    write_sql(dataset, ROOT / "infra" / "initdb" / "02_seed.sql")
+    output_dir = ROOT / "scripts" / "_legacy_seed"
+    output_dir.mkdir(parents=True, exist_ok=True)
+    data_path = output_dir / "dataset.legacy.json"
+    sql_path = output_dir / "02_seed.legacy.sql"
+    payload = json.dumps(dataset, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    write_bytes_atomic(data_path, payload)
+    write_sql(dataset, sql_path)
     counts = dataset["meta"]["counts"]
     print(f"dataset: {counts}")
     print(f"wrote {data_path}")
-    print(f"wrote {ROOT / 'infra' / 'initdb' / '02_seed.sql'}")
+    print(f"wrote {sql_path}")
+    print("legacy only: main dataset.json and infra/initdb/02_seed.sql were not touched")
 
 
 if __name__ == "__main__":

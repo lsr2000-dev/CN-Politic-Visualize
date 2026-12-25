@@ -1,14 +1,10 @@
 import { computed, ref, shallowRef } from "vue";
 import { defineStore } from "pinia";
-import axios from "axios";
-import { getCareer, getMeta, getOfficer, getSeatHistory, getVocabulary } from "@/api/client";
+import { visitDetail, type Detail, type SeatContext } from "@/utils/navigation";
+import { getMeta, getVocabulary } from "@/api/client";
 import type {
-  CareerResponse,
-  CategoryKey,
   GeoJson,
   MetaResponse,
-  OfficerProfileResponse,
-  SeatHistoryResponse,
   Vocabulary,
 } from "@/types";
 import { useMapStore } from "./map";
@@ -22,8 +18,21 @@ export const useAppStore = defineStore("app", () => {
   const booting = ref(false);
   const bootError = ref<string | null>(null);
   const searchOpen = ref(false);
+  const qualityOpen = ref(false);
   const helpOpen = ref(false);
+  const feedbackOpen = ref(false);
   const directoryOpen = ref(false);
+  const graphRequest = ref<{ root?: string; team?: string } | null>(null);
+  const evolutionOpen = ref(false);
+  const diffOpen = ref(false);
+  function openEvolution() {
+    useTimelineStore().pause();
+    evolutionOpen.value = true;
+  }
+  function openGraph(root?: string, team?: string) {
+    useTimelineStore().pause();
+    graphRequest.value = { root, team };
+  }
 
   async function loadGeo(): Promise<GeoJson> {
     const response = await fetch(`${import.meta.env.BASE_URL}geo/china-provinces.json`);
@@ -57,8 +66,6 @@ export const useAppStore = defineStore("app", () => {
       const requestedRegion = params.get("region");
       if (requestedRegion && map.regionByCode(requestedRegion)) {
         map.selectRegion(requestedRegion);
-      } else if (!map.selectedRegionCode) {
-        map.selectRegion("110000");
       }
       const requestedView = params.get("view");
       if (requestedView === "sidebar" || requestedView === "floating" || requestedView === "fullscreen") {
@@ -66,11 +73,16 @@ export const useAppStore = defineStore("app", () => {
       }
       ready.value = true;
 
+      const scope = vocabResponse.temporal_scope;
+      if (timeline.currentDate>=scope.coverage_start && timeline.currentDate<=scope.coverage_end) {
+        if (params.get("panel")==="graph") openGraph(params.get("root") || undefined,params.get("team") || undefined);
+        if (params.get("panel")==="evolution") openEvolution();
+      }
       const officerParam = params.get("officer");
       if (officerParam && Number.isFinite(Number(officerParam))) {
         void useOfficerStore().openOfficer(Number(officerParam), timeline.currentDate);
       }
-      if (params.get("compare") === "1") {
+      if (!graphRequest.value && !evolutionOpen.value && params.get("compare") === "1") {
         map.openCompare();
       }
       if (params.get("directory") === "1") {
@@ -84,6 +96,7 @@ export const useAppStore = defineStore("app", () => {
   }
 
   function openSearch(): void {
+    useTimelineStore().pause();
     searchOpen.value = true;
   }
 
@@ -91,7 +104,16 @@ export const useAppStore = defineStore("app", () => {
     searchOpen.value = false;
   }
 
+  function openFeedback(): void {
+    feedbackOpen.value = true;
+  }
+
+  function closeFeedback(): void {
+    feedbackOpen.value = false;
+  }
+
   function openDirectory(): void {
+    useTimelineStore().pause();
     directoryOpen.value = true;
   }
 
@@ -108,167 +130,33 @@ export const useAppStore = defineStore("app", () => {
     bootError,
     searchOpen,
     helpOpen,
+    feedbackOpen,
+    qualityOpen,
     directoryOpen,
+    graphRequest,
+    evolutionOpen,
+    diffOpen,
+    openEvolution,
+    openGraph,
     bootstrap,
     openSearch,
     closeSearch,
     openDirectory,
     closeDirectory,
+    openFeedback,
+    closeFeedback,
   };
 });
 
-interface SeatContext {
-  regionCode: string;
-  regionName: string;
-  seatKey: string;
-  title: string;
-  category: CategoryKey;
-}
-
 export const useOfficerStore = defineStore("officer", () => {
-  const activeOfficerId = ref<number | null>(null);
-  const profile = ref<OfficerProfileResponse | null>(null);
-  const career = ref<CareerResponse | null>(null);
-  const loadingProfile = ref(false);
-  const loadingCareer = ref(false);
-  const error = ref<string | null>(null);
-
-  const activeSeat = ref<SeatContext | null>(null);
-  const seatHistory = ref<SeatHistoryResponse | null>(null);
-  const loadingSeat = ref(false);
-  const seatError = ref<string | null>(null);
-
-  let profileAbort: AbortController | null = null;
-  let careerAbort: AbortController | null = null;
-  let seatAbort: AbortController | null = null;
-
-  const overlay = computed<"officer" | "seat" | null>(() => {
-    if (activeOfficerId.value !== null) return "officer";
-    if (activeSeat.value) return "seat";
-    return null;
-  });
-
-  async function openOfficer(id: number, date: string): Promise<void> {
-    closeSeat();
-    activeOfficerId.value = id;
-    profile.value = null;
-    career.value = null;
-    error.value = null;
-    loadingProfile.value = true;
-    loadingCareer.value = true;
-
-    profileAbort?.abort();
-    careerAbort?.abort();
-    const profileController = new AbortController();
-    const careerController = new AbortController();
-    profileAbort = profileController;
-    careerAbort = careerController;
-
-    const [profileResult, careerResult] = await Promise.allSettled([
-      getOfficer(id, date, profileController.signal),
-      getCareer(id, {}, careerController.signal),
-    ]);
-
-    if (activeOfficerId.value !== id) return;
-    if (profileResult.status === "fulfilled") {
-      profile.value = profileResult.value;
-    } else if (!axios.isCancel(profileResult.reason)) {
-      error.value = profileResult.reason instanceof Error ? profileResult.reason.message : "档案加载失败";
-    }
-    if (careerResult.status === "fulfilled") {
-      career.value = careerResult.value;
-    } else if (!axios.isCancel(careerResult.reason)) {
-      error.value = error.value ?? (careerResult.reason instanceof Error
-        ? careerResult.reason.message
-        : "履历加载失败");
-    }
-    loadingProfile.value = false;
-    loadingCareer.value = false;
+  const trail = shallowRef<Detail[]>([]);
+  const overlay = computed(()=>trail.value.at(-1)?.kind ?? null);
+  function visit(item:Detail) {
+    useTimelineStore().pause();
+    trail.value = visitDetail(trail.value,item);
   }
-
-  async function refreshProfile(date: string): Promise<void> {
-    if (activeOfficerId.value === null) return;
-    profileAbort?.abort();
-    const controller = new AbortController();
-    profileAbort = controller;
-    try {
-      profile.value = await getOfficer(activeOfficerId.value, date, controller.signal);
-    } catch (caught) {
-      if (!axios.isCancel(caught)) {
-        error.value = caught instanceof Error ? caught.message : "档案加载失败";
-      }
-    }
-  }
-
-  function closeOfficer(): void {
-    profileAbort?.abort();
-    careerAbort?.abort();
-    activeOfficerId.value = null;
-    profile.value = null;
-    career.value = null;
-    error.value = null;
-    loadingProfile.value = false;
-    loadingCareer.value = false;
-  }
-
-  async function openSeat(
-    context: SeatContext,
-    date: string,
-  ): Promise<void> {
-    closeOfficer();
-    activeSeat.value = context;
-    seatHistory.value = null;
-    seatError.value = null;
-    loadingSeat.value = true;
-    seatAbort?.abort();
-    const controller = new AbortController();
-    seatAbort = controller;
-    try {
-      seatHistory.value = await getSeatHistory(
-        context.regionCode,
-        context.seatKey,
-        date,
-        controller.signal,
-      );
-    } catch (caught) {
-      if (!axios.isCancel(caught)) {
-        seatError.value = caught instanceof Error ? caught.message : "席位履历加载失败";
-      }
-    } finally {
-      loadingSeat.value = false;
-    }
-  }
-
-  function closeSeat(): void {
-    seatAbort?.abort();
-    activeSeat.value = null;
-    seatHistory.value = null;
-    seatError.value = null;
-    loadingSeat.value = false;
-  }
-
-  function closeAll(): void {
-    closeOfficer();
-    closeSeat();
-  }
-
-  return {
-    activeOfficerId,
-    profile,
-    career,
-    loadingProfile,
-    loadingCareer,
-    error,
-    activeSeat,
-    seatHistory,
-    loadingSeat,
-    seatError,
-    overlay,
-    openOfficer,
-    refreshProfile,
-    closeOfficer,
-    openSeat,
-    closeSeat,
-    closeAll,
-  };
+  function openOfficer(id:number,date:string) { visit({kind:"officer",id,date}); }
+  function openSeat(context:SeatContext,date:string) { visit({kind:"seat",context,date}); }
+  function back() { trail.value = trail.value.slice(0,-1); }
+  return {trail,overlay,openOfficer,openSeat,back};
 });

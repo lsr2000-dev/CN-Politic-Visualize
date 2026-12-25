@@ -62,6 +62,99 @@ function normalizeError(error: unknown): never {
 const snapshotCache = new Map<string, { data: SnapshotResponse; etag?: string }>();
 const MAX_CACHED_SNAPSHOTS = 48;
 
+export interface QualityQuery {
+  page?: number;
+  page_size?: number;
+  group?: string;
+  term?: number;
+  region?: string;
+  issue?: string;
+  search?: string;
+  source?: number;
+}
+
+export async function getQuality(query: QualityQuery = {}, signal?: AbortSignal) {
+  try {
+    const { data } = await http.get<import("@/types").QualityReport>("/quality", {
+      params: query,
+      signal,
+    });
+    return data;
+  } catch (error) {
+    throw normalizeError(error);
+  }
+}
+
+export async function getDossier(id: number, day: string, knownAt: string | undefined, signal: AbortSignal) {
+  try {
+    const { data } = await http.get<import("@/utils/dossier").Dossier>(`/temporal/officers/${id}/dossier`, {
+      params: { as_of: day, known_at: knownAt }, signal,
+    });
+    return data;
+  } catch (error) { return normalizeError(error); }
+}
+
+export async function getCommitteeEvolution(day: string, published: boolean, term: string | undefined, signal: AbortSignal) {
+  try {
+    const { data } = await http.get<import("@/utils/committeeEvolution").Evolution>("/temporal/committee/evolution", {
+      params: { as_of: day, known_at: published ? day : undefined, term_id: term }, signal,
+    });
+    return data;
+  } catch (e) { return normalizeError(e); }
+}
+
+export async function getOrganizationGraph(day: string, signal: AbortSignal) {
+  try {
+    const { data } = await http.get<import("@/utils/organizationGraph").GraphSnapshot>(
+      "/temporal/organization-graph", { params: { as_of: day }, signal });
+    return data;
+  } catch (error) { return normalizeError(error); }
+}
+
+export async function getOrganizationHistory(id: string, day: string, signal: AbortSignal, version?: string) {
+  try {
+    const { data } = await http.get<import("@/utils/organizationHistory").OrganizationHistory>(
+      `/temporal/organizations/${encodeURIComponent(id)}/history`,
+      { params: { as_of: day, dataset_version: version }, signal });
+    return data;
+  } catch (error) { return normalizeError(error); }
+}
+
+export async function getRegionalDirectory(code: string, day: string, signal: AbortSignal) {
+  try {
+    const { data } = await http.get<import("@/utils/organizationHistory").RegionalDirectory>(
+      `/temporal/regions/${encodeURIComponent(code)}/organizations`, { params: { as_of: day }, signal });
+    return data;
+  } catch (error) { return normalizeError(error); }
+}
+
+export async function getTemporalDiff(
+  before: string,
+  after: string,
+  signal?: AbortSignal,
+) {
+  try {
+    const { data } = await http.get<import("@/types").TemporalDiff>("/temporal/diff", {
+      params: { before, after },
+      signal,
+    });
+    return data;
+  } catch (error) {
+    throw normalizeError(error);
+  }
+}
+
+export async function getTermQuality(asOf?: string, signal?: AbortSignal) {
+  try {
+    const { data } = await http.get<import("@/utils/quality").TermQuality>("/quality/term20", {
+      params: { as_of: asOf }, signal,
+    });
+    return data;
+  } catch (error) {
+    throw normalizeError(error);
+  }
+}
+
 export async function getSnapshot(
   date: string,
   options: { signal?: AbortSignal; force?: boolean } = {},
@@ -187,13 +280,14 @@ export async function getCareer(
   }
 }
 
-export async function searchOfficers(q: string, signal?: AbortSignal): Promise<Officer[]> {
+export async function searchOfficers(q: string, signal?: AbortSignal): Promise<{ items: Officer[]; total: number }> {
   try {
-    const { data } = await http.get<Officer[]>("/officers", {
+    const response = await http.get<Officer[]>("/officers", {
       params: { q, limit: 12 },
       signal,
     });
-    return data;
+    const total = Number(response.headers["x-total-count"] ?? response.data.length);
+    return { items: response.data, total: Number.isFinite(total) ? total : response.data.length };
   } catch (error) {
     throw normalizeError(error);
   }
@@ -294,13 +388,13 @@ export async function getCentralOrg(
 }
 
 export async function getCentralCommittee(
-  name: string,
+  officerId: number,
   date: string,
   signal?: AbortSignal,
 ): Promise<import("@/types").CentralCommitteeResponse> {
   try {
     const { data } = await http.get<import("@/types").CentralCommitteeResponse>("/central/committee", {
-      params: { name, date }, signal,
+      params: { officer_id: officerId, date }, signal,
     });
     return data;
   } catch (error) {

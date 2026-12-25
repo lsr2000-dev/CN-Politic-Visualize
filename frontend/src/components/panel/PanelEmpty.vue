@@ -21,7 +21,7 @@ const timeline = useTimelineStore();
     </p>
 
     <div class="mt-6 w-full max-w-[300px] rounded-lg border border-white/[0.07] bg-white/[0.02] p-3">
-      <div class="label-eyebrow text-left">已钉住 / PINNED</div>
+      <div class="label-eyebrow text-left">已钉住</div>
       <div v-if="map.pinnedRegionObjects.length" class="mt-2 space-y-1">
         <button
           v-for="region in map.pinnedRegionObjects"
@@ -41,7 +41,7 @@ const timeline = useTimelineStore();
 
     <div class="mt-5 flex items-center gap-1.5 text-[10px] text-paper-faint/70">
       <AppIcon name="map-pin" :size="11" />
-      支持 31 个省级行政区 · 可下探地级市（接口预留）
+      点击地图省份切换 · 图钉可固定常用省份
     </div>
   </div>
 </template>
